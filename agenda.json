@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:14:05Z",
+  "updatedAt": "2026-12-06T18:21:01.519Z",
   "sources": {
     "ge": {
       "label": "ge — Agenda",
@@ -40,6 +40,18 @@
     "footballgb": {
       "label": "Football on TV — Reino Unido",
       "url": "https://footballontv.today/football-on-tv-this-week"
+    },
+    "goal07": {
+      "label": "Goal — programação de 07/12",
+      "url": "https://www.goal.com/br/listas/futebol-programacao-jogos-tv-aberta-fechada-onde-assistir-online-app/bltc0a7361374657315"
+    },
+    "futebol07": {
+      "label": "Futebol.tv — agenda de 07/12",
+      "url": "https://futebol.tv.br/jogos/2026-12-07"
+    },
+    "nhlbr": {
+      "label": "Sportune — agenda NHL",
+      "url": "https://sportune.com.br/onde-assistir/nhl"
     }
   },
   "rows": [
@@ -503,6 +515,24 @@
     ],
     [
       "2026-12-06",
+      "17:00",
+      "Hóquei",
+      "NHL",
+      "Pittsburgh Penguins × San Jose Sharks",
+      [
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "antenados",
+        "nhlbr"
+      ]
+    ],
+    [
+      "2026-12-06",
       "17:30",
       "Basquete",
       "NBA",
@@ -642,6 +672,24 @@
     ],
     [
       "2026-12-06",
+      "19:00",
+      "Hóquei",
+      "NHL",
+      "St. Louis Blues × Nashville Predators",
+      [
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "antenados",
+        "nhlbr"
+      ]
+    ],
+    [
+      "2026-12-06",
       "21:00",
       "Basquete",
       "NBA",
@@ -656,6 +704,78 @@
         "onde",
         "gf",
         "antenados"
+      ]
+    ],
+    [
+      "2026-12-06",
+      "21:00",
+      "Hóquei",
+      "NHL",
+      "Montréal Canadiens × Ottawa Senators",
+      [
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "antenados",
+        "nhlbr"
+      ]
+    ],
+    [
+      "2026-12-06",
+      "21:00",
+      "Hóquei",
+      "NHL",
+      "Chicago Blackhawks × Edmonton Oilers",
+      [
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "antenados",
+        "nhlbr"
+      ]
+    ],
+    [
+      "2026-12-06",
+      "22:00",
+      "Hóquei",
+      "NHL",
+      "Anaheim Ducks × Winnipeg Jets",
+      [
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "antenados",
+        "nhlbr"
+      ]
+    ],
+    [
+      "2026-12-06",
+      "22:00",
+      "Hóquei",
+      "NHL",
+      "Seattle Kraken × Buffalo Sabres",
+      [
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "antenados",
+        "nhlbr"
       ]
     ],
     [
@@ -700,6 +820,204 @@
     ],
     [
       "2026-12-07",
+      "10:45",
+      "Futebol",
+      "AFC Champions League Elite",
+      "Pakhtakor × Tractor",
+      [
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "futebol07"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "13:00",
+      "Futebol",
+      "Futebol asiático",
+      "Al Qadsiah × Al Shamal",
+      [
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "futebol07"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "13:00",
+      "Futebol",
+      "AFC Champions League Elite",
+      "Al Wasl × Al Ittihad",
+      [
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "futebol07"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "14:30",
+      "Futebol",
+      "Serie A",
+      "Venezia × Sassuolo",
+      [
+        [
+          "ESPN Brasil (YouTube)",
+          "unknown",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "futebol07"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "15:15",
+      "Futebol",
+      "Futebol asiático",
+      "Al Hilal × Al Ain",
+      [
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "futebol07"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "15:15",
+      "Futebol",
+      "AFC Champions League Elite",
+      "Al Sadd × Air Force SC",
+      [
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "futebol07"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "15:15",
+      "Futebol",
+      "AFC Champions League Elite",
+      "Esteghlal × Neftchi Fergana",
+      [
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "futebol07"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "16:30",
+      "Futebol",
+      "FA Cup",
+      "Guiseley × Notts County",
+      [
+        [
+          "TNT Sports 1",
+          "unknown",
+          "GB"
+        ],
+        [
+          "TNT Sports Ultimate",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "footballgb"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "17:00",
+      "Futebol",
+      "LaLiga",
+      "Sevilla × Málaga",
+      [
+        [
+          "CazéTV",
+          "unknown",
+          "BR"
+        ],
+        [
+          "Premier Sports",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "futebol07",
+        "footballgb"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "17:00",
+      "Futebol",
+      "Scottish Premiership",
+      "Hibernian × Rangers",
+      [
+        [
+          "Sky Sports Football",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "footballgb"
+      ]
+    ],
+    [
+      "2026-12-07",
       "22:15",
       "Futebol americano",
       "NFL",
@@ -718,6 +1036,142 @@
       ],
       [
         "nfl"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "16:45",
+      "Futebol",
+      "Championship",
+      "Blackburn Rovers × Norwich City",
+      [
+        [
+          "Sky Sports+",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "footballgb"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "16:45",
+      "Futebol",
+      "Championship",
+      "Millwall × Sheffield United",
+      [
+        [
+          "Sky Sports+",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "footballgb"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "16:45",
+      "Futebol",
+      "Championship",
+      "Queens Park Rangers × Wolverhampton Wanderers",
+      [
+        [
+          "Sky Sports+",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "footballgb"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "16:45",
+      "Futebol",
+      "Championship",
+      "Swansea City × Bolton Wanderers",
+      [
+        [
+          "Sky Sports+",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "footballgb"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "16:45",
+      "Futebol",
+      "Championship",
+      "West Bromwich Albion × Cardiff City",
+      [
+        [
+          "Sky Sports+",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "footballgb"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "16:45",
+      "Futebol",
+      "Championship",
+      "Wrexham × Charlton Athletic",
+      [
+        [
+          "Sky Sports+",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "footballgb"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "17:00",
+      "Futebol",
+      "Championship",
+      "Birmingham City × Watford",
+      [
+        [
+          "Sky Sports+",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "footballgb"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "17:00",
+      "Futebol",
+      "Championship",
+      "West Ham United × Middlesbrough",
+      [
+        [
+          "Sky Sports Main Event",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "footballgb"
       ]
     ]
   ]
