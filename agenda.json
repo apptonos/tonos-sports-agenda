@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:21:01.519Z",
+  "updatedAt": "2026-12-06T18:34:33.288Z",
   "sources": {
     "ge": {
       "label": "ge — Agenda",
@@ -52,6 +52,50 @@
     "nhlbr": {
       "label": "Sportune — agenda NHL",
       "url": "https://sportune.com.br/onde-assistir/nhl"
+    },
+    "futebol08": {
+      "label": "Futebol.tv — agenda 08/12",
+      "url": "https://futebol.tv.br/jogos/2026-12-08"
+    },
+    "futebol09": {
+      "label": "Futebol.tv — agenda 09/12",
+      "url": "https://futebol.tv.br/jogos/2026-12-09"
+    },
+    "score09": {
+      "label": "ScoreFut — agenda 09/12",
+      "url": "https://scorefut.com/agenda-tv/2026-12-09"
+    },
+    "score10": {
+      "label": "ScoreFut — agenda 10/12",
+      "url": "https://scorefut.com/agenda-tv/2026-12-10"
+    },
+    "futebol10": {
+      "label": "Futebol.tv — agenda 10/12",
+      "url": "https://futebol.tv.br/jogos/2026-12-10"
+    },
+    "futebol11": {
+      "label": "Futebol.tv — agenda 11/12",
+      "url": "https://futebol.tv.br/jogos/2026-12-11"
+    },
+    "futebol12": {
+      "label": "Futebol.tv — agenda 12/12",
+      "url": "https://futebol.tv.br/jogos/2026-12-12"
+    },
+    "nbacup": {
+      "label": "NBA — calendário oficial da Copa NBA",
+      "url": "https://www.nba.com/news/emirates-nba-cup-key-dates-schedule"
+    },
+    "hoopsprime": {
+      "label": "Hoops Brasil — calendário Prime Video",
+      "url": "https://hoopsbrasil.com.br/nba-2026-27-calendario-de-transmissoes-do-prime-video/"
+    },
+    "nfl14": {
+      "label": "NFL — semana 14 calendário oficial",
+      "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/news/05%2014%2026%20-%202026%20NFL%20Schedule%20-%20By%20Week.pdf#page=14"
+    },
+    "uk12": {
+      "label": "Okscores — TV UK 12/12",
+      "url": "https://okscores.com/en/tv-schedule/uk/2026-12-12"
     }
   },
   "rows": [
@@ -1040,6 +1084,50 @@
     ],
     [
       "2026-12-08",
+      "14:45",
+      "Futebol",
+      "UEFA Champions League",
+      "Villarreal × Sabah FK",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ],
+        [
+          "TNT",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol08"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "14:45",
+      "Futebol",
+      "UEFA Champions League",
+      "Viking FK × Feyenoord",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ],
+        [
+          "Space",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol08"
+      ]
+    ],
+    [
+      "2026-12-08",
       "16:45",
       "Futebol",
       "Championship",
@@ -1172,6 +1260,886 @@
       ],
       [
         "footballgb"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "17:00",
+      "Futebol",
+      "UEFA Champions League",
+      "Barcelona × Manchester City",
+      [
+        [
+          "SBT",
+          "free",
+          "BR"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ],
+        [
+          "TNT",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol08"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "17:00",
+      "Futebol",
+      "UEFA Champions League",
+      "Aston Villa × Paris Saint-Germain",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ],
+        [
+          "TNT Sports YouTube",
+          "unknown",
+          "BR"
+        ]
+      ],
+      [
+        "futebol08"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "17:00",
+      "Futebol",
+      "UEFA Champions League",
+      "Bayern de Munique × Slavia Praha",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol08"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "17:00",
+      "Futebol",
+      "UEFA Champions League",
+      "Roma × Sporting CP",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol08"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "21:00",
+      "Basquete",
+      "NBA Cup — semifinal",
+      "Atlanta Hawks × Boston Celtics",
+      [
+        [
+          "Prime Video",
+          "paid",
+          "BR"
+        ],
+        [
+          "Prime Video",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "nbacup",
+        "hoopsprime"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "23:30",
+      "Basquete",
+      "NBA Cup — semifinal",
+      "Memphis Grizzlies × San Antonio Spurs",
+      [
+        [
+          "Prime Video",
+          "paid",
+          "BR"
+        ],
+        [
+          "Prime Video",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "nbacup",
+        "hoopsprime"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "14:00",
+      "Futebol",
+      "Copa Intercontinental da FIFA",
+      "Palmeiras × Toluca",
+      [
+        [
+          "ge TV",
+          "unknown",
+          "BR"
+        ]
+      ],
+      [
+        "score09"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "14:45",
+      "Futebol",
+      "UEFA Champions League",
+      "Real Betis × Como",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol09",
+        "score09"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "14:45",
+      "Futebol",
+      "UEFA Champions League",
+      "Slovan Bratislava × Shakhtar Donetsk",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol09",
+        "score09"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "17:00",
+      "Futebol",
+      "UEFA Champions League",
+      "Arsenal × Real Madrid",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol09",
+        "score09"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "17:00",
+      "Futebol",
+      "UEFA Champions League",
+      "Borussia Dortmund × Inter de Milão",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol09",
+        "score09"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "17:00",
+      "Futebol",
+      "UEFA Champions League",
+      "LASK Linz × Fenerbahçe",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol09",
+        "score09"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "17:00",
+      "Futebol",
+      "UEFA Champions League",
+      "Lens × Bodø/Glimt",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol09",
+        "score09"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "17:00",
+      "Futebol",
+      "UEFA Champions League",
+      "Liverpool × Porto",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ],
+        [
+          "TNT Sports YouTube",
+          "unknown",
+          "BR"
+        ]
+      ],
+      [
+        "futebol09",
+        "score09"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "17:00",
+      "Futebol",
+      "UEFA Champions League",
+      "PSV × Atlético de Madrid",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol09",
+        "score09"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "17:00",
+      "Futebol",
+      "UEFA Champions League",
+      "Stuttgart × Lille",
+      [
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol09",
+        "score09"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "12:30",
+      "Futebol",
+      "UEFA Conference League",
+      "Kairat Almaty × Universitatea Craiova",
+      [
+        [
+          "CazéTV",
+          "unknown",
+          "BR"
+        ]
+      ],
+      [
+        "score10"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "14:45",
+      "Futebol",
+      "UEFA Conference League",
+      "Brann × Braga",
+      [
+        [
+          "CazéTV",
+          "unknown",
+          "BR"
+        ]
+      ],
+      [
+        "score10"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "14:45",
+      "Futebol",
+      "UEFA Conference League",
+      "FC Copenhagen × FC Lugano",
+      [
+        [
+          "CazéTV",
+          "unknown",
+          "BR"
+        ]
+      ],
+      [
+        "score10"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "14:45",
+      "Futebol",
+      "UEFA Conference League",
+      "Freiburg × Panathinaikos",
+      [
+        [
+          "CazéTV",
+          "unknown",
+          "BR"
+        ]
+      ],
+      [
+        "score10"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "14:45",
+      "Futebol",
+      "UEFA Conference League",
+      "Getafe × Inter Club d'Escaldes",
+      [
+        [
+          "CazéTV",
+          "unknown",
+          "BR"
+        ]
+      ],
+      [
+        "score10"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "22:15",
+      "Futebol americano",
+      "NFL",
+      "New England Patriots × Minnesota Vikings",
+      [
+        [
+          "Prime Video",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:30",
+      "Futebol",
+      "2. Liga Austríaca",
+      "First Vienna × Rapid Wien II",
+      [
+        [
+          "OneFootball PPV",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol11"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:30",
+      "Futebol",
+      "2. Liga Austríaca",
+      "Amstetten × KSV 1919",
+      [
+        [
+          "OneFootball PPV",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol11"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:30",
+      "Futebol",
+      "2. Liga Austríaca",
+      "Admira Wacker × FAC Wien",
+      [
+        [
+          "OneFootball PPV",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol11"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "22:00",
+      "Basquete",
+      "NBA Cup — final",
+      "Final da NBA Cup — equipes a definir",
+      [
+        [
+          "Prime Video",
+          "paid",
+          "BR"
+        ],
+        [
+          "Prime Video",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "nbacup",
+        "hoopsprime"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "01:00",
+      "Futebol",
+      "A-League",
+      "Auckland × Sydney FC",
+      [
+        [
+          "TNT Sports 2",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "uk12"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "03:00",
+      "Futebol",
+      "A-League",
+      "Central Coast Mariners × Brisbane Roar",
+      [
+        [
+          "TNT Sports 2",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "uk12"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "05:40",
+      "Futebol",
+      "A-League",
+      "Melbourne Victory × Newcastle Jets",
+      [
+        [
+          "TNT Sports 2",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "uk12"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "09:30",
+      "Futebol",
+      "Championship",
+      "Stoke City × West Bromwich Albion",
+      [
+        [
+          "Sky Sports Main Event",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "uk12"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "10:00",
+      "Futebol",
+      "LaLiga",
+      "Levante × Alavés",
+      [
+        [
+          "CazéTV YouTube",
+          "unknown",
+          "BR"
+        ]
+      ],
+      [
+        "futebol12"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "11:00",
+      "Futebol",
+      "Serie A",
+      "Cagliari × Venezia",
+      [
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol12"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "12:00",
+      "Futebol",
+      "Premier League",
+      "Fulham × Brentford",
+      [
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol12"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "14:30",
+      "Futebol",
+      "Premier League",
+      "Manchester City × Chelsea",
+      [
+        [
+          "Sky Sports Main Event",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "uk12"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
+      "Futebol americano",
+      "NFL",
+      "Baltimore Ravens × Tampa Bay Buccaneers",
+      [
+        [
+          "FOX",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
+      "Futebol americano",
+      "NFL",
+      "Carolina Panthers × New Orleans Saints",
+      [
+        [
+          "CBS",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
+      "Futebol americano",
+      "NFL",
+      "Cleveland Browns × Atlanta Falcons",
+      [
+        [
+          "CBS",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
+      "Futebol americano",
+      "NFL",
+      "Detroit Lions × Tennessee Titans",
+      [
+        [
+          "FOX",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
+      "Futebol americano",
+      "NFL",
+      "Miami Dolphins × Chicago Bears",
+      [
+        [
+          "CBS",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
+      "Futebol americano",
+      "NFL",
+      "New York Jets × Denver Broncos",
+      [
+        [
+          "CBS",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
+      "Futebol americano",
+      "NFL",
+      "Philadelphia Eagles × Indianapolis Colts",
+      [
+        [
+          "FOX",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
+      "Futebol americano",
+      "NFL",
+      "Washington Commanders × Houston Texans",
+      [
+        [
+          "CBS",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "18:05",
+      "Futebol americano",
+      "NFL",
+      "Las Vegas Raiders × Los Angeles Chargers",
+      [
+        [
+          "CBS",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "18:25",
+      "Futebol americano",
+      "NFL",
+      "Cincinnati Bengals × Kansas City Chiefs",
+      [
+        [
+          "FOX",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "18:25",
+      "Futebol americano",
+      "NFL",
+      "Seattle Seahawks × New York Giants",
+      [
+        [
+          "FOX",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "18:25",
+      "Futebol americano",
+      "NFL",
+      "San Francisco 49ers × Los Angeles Rams",
+      [
+        [
+          "FOX",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "20:00",
+      "Basquete",
+      "NBA",
+      "Houston Rockets × Chicago Bulls",
+      [
+        [
+          "Prime Video",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "hoopsprime"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "22:20",
+      "Futebol americano",
+      "NFL",
+      "Green Bay Packers × Buffalo Bills",
+      [
+        [
+          "NBC",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "22:15",
+      "Futebol americano",
+      "NFL",
+      "Jacksonville Jaguars × Pittsburgh Steelers",
+      [
+        [
+          "ESPN",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "nfl14"
       ]
     ]
   ]
