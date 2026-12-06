@@ -1,0 +1,29 @@
+{
+ "updatedAt":"2026-12-06T17:50:00Z",
+ "sources":{
+  "ge":{"label":"ge — Agenda","url":"https://ge.globo.com/agenda/"},
+  "veja":{"label":"VEJA","url":"https://veja.abril.com.br/esporte/jogos-de-hoje-domingo-6-de-dezembro-onde-assistir-futebol-ao-vivo-e-horarios/"},
+  "auvaro":{"label":"Auvaro Maia","url":"https://auvaromaia.com/2026/12/06/agenda-esportiva-deste-domingo-06-onde-assistir-na-tv-e-streaming-2/"},
+  "antenados":{"label":"Antenados na TV","url":"https://www.antenadosnatvestreaming.com/2026/12/agenda-esportiva-tv-streaming-06-12-2026.html"},
+  "onde":{"label":"OndeAssistir","url":"https://ondeassistir.net.br/page/11/?oa_dia=2026-12-06"},
+  "gf":{"label":"GF Esporte","url":"https://www.gfesporte.com.br/noticias/outros-esportes/programa-o-esportiva-para-este-domingo-6-de-dezembro-de-2026/30230/"},
+  "sportune":{"label":"Sportune","url":"https://sportune.com.br/jogos-de-hoje-na-tv"}
+ },
+ "rows":[
+ ["2026-12-06","10:00","Automobilismo","Fórmula 1","GP de Abu Dhabi",[["Globo","free"],["SporTV 3","paid"]],["antenados","sportune"]],
+ ["2026-12-06","11:30","Futebol","Bundesliga","Schalke 04 × Borussia Dortmund",[["CazéTV","free"],["SportyNet","unknown"],["XSports","free"]],["ge","veja","sportune"]],
+ ["2026-12-06","13:30","Futebol","Premier League","Tottenham × Arsenal",[["ESPN","paid"],["Disney+","paid"]],["ge","veja"]],
+ ["2026-12-06","14:00","Futebol","Serie A","Juventus × Udinese",[["SportyNet","unknown"],["Disney+ Premium","paid"]],["ge","auvaro","veja"]],
+ ["2026-12-06","14:10","Motovelocidade","Moto1000GP","GP1000",[["YouTube Moto1000GP","unknown"]],["antenados"]],
+ ["2026-12-06","14:30","Futebol","LaLiga","Getafe × Valencia",[["CazéTV","unknown"]],["ge","auvaro","veja"]],
+ ["2026-12-06","15:05","Motovelocidade","Moto1000GP","GP Light",[["YouTube Moto1000GP","unknown"]],["antenados"]],
+ ["2026-12-06","16:00","Futebol","Copa do Brasil","Grêmio × Palmeiras",[["Globo","free"],["ge TV","free"],["SporTV","paid"],["Premiere","paid"],["Prime Video","paid"]],["ge","veja","sportune"]],
+ ["2026-12-06","16:00","Vôlei","Superliga Masculina","Bauru × Goiás",[["SporTV 2","paid"]],["auvaro","gf"]],
+ ["2026-12-06","16:45","Futebol","Serie A","Milan × Parma",[["ESPN","paid"]],["ge","auvaro","veja"]],
+ ["2026-12-06","17:00","Futebol","LaLiga","Atlético de Madrid × Betis",[["CazéTV","unknown"]],["ge","auvaro","veja"]],
+ ["2026-12-06","17:30","Basquete","NBA","Houston Rockets × Phoenix Suns",[["NBA League Pass","paid"]],["onde","gf"]],
+ ["2026-12-06","19:00","Futsal","Campeonato Brasileiro","Traipu × Atlético Piauiense",[["CBFS TV","unknown"],["Canal GOL BR","unknown"],["BandSports","unknown"]],["auvaro","onde"]],
+ ["2026-12-06","21:00","Basquete","NBA","Oklahoma City Thunder × Los Angeles Lakers",[["Prime Video","paid"]],["onde","gf","antenados"]],
+ ["2026-12-06","23:00","Basquete","NBA","Denver Nuggets × Sacramento Kings",[["NBA League Pass","paid"]],["onde","gf"]]
+ ]
+}
