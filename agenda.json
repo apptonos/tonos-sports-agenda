@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:02:36Z",
+  "updatedAt": "2026-12-09T21:06:18Z",
   "sources": {
     "ge": {
       "label": "ge — Agenda",
@@ -1544,6 +1544,170 @@
     "hbomax0912es": {
       "label": "HBO Max Espanha — programação 9–16/12",
       "url": "https://press-spain.max.com/post/destacados-de-hbo-max-deportes-del-9-al-16-de-diciembre"
+    },
+    "fifa0912eve": {
+      "label": "FIFA — resultado Palmeiras/Toluca",
+      "url": "https://www.fifa.com/pt/tournaments/mens/intercontinentalcup/2026/articles/palmeiras-toluca-copa-intercontinental-resumo-melhores-momentos-gols"
+    },
+    "cnn0912eve": {
+      "label": "CNN Brasil — Palmeiras/Mamelodi",
+      "url": "https://simnoticias.com.br/cnn-brasil/palmeiras-x-mamelodi-sundowns-horario-e-onde-assistir-ao-intercontinental/"
+    },
+    "bein0912eve": {
+      "label": "beIN SPORTS EUA — Copa Intercontinental",
+      "url": "https://prod.beinsports.com/en-us/soccer/fifa-intercontinental-cup/articles/how-and-where-to-watch-the-2026-fifa-intercontinental-cup-live-on-bein-sports-2026-12-02?competition=23&season=2024&team=449"
+    },
+    "caze0912eve": {
+      "label": "Agenda CazéTV — transmissões",
+      "url": "https://www.agendacazetv.com.br/"
+    },
+    "wtt0912eve": {
+      "label": "O Hoje — Calderano x Zhou",
+      "url": "https://ohoje.com/2026/12/09/hugo-calderano-estreia-no-simples-do-wtt-finals-na-madrugada-desta-quinta-feira-10-veja-horario-e-onde-assistir/"
+    },
+    "cbtm0912eve": {
+      "label": "CBTM — semifinal duplas mistas",
+      "url": "https://cbtm.blocks-cms.com/noticias/bruna-takahashi-e-hugo-calderano-vencem-lideres-do-ranking-mundial-e-avancam-a-semifinal-do-wtt-finals"
+    },
+    "nfl0912eve": {
+      "label": "NFL — mudança de horário da semana 14",
+      "url": "https://media.nfl.com/news-and-releases/week-14-schedule-change--chiefs-bengals-to-1-p-m--et"
+    },
+    "bengals0912eve": {
+      "label": "Cincinnati Bengals — como assistir",
+      "url": "https://www.bengals.com/news/how-to-watch-listen-stream-chiefs-bengals-week-14-2026"
+    },
+    "rtl0912eve": {
+      "label": "RTL — transmissões NFL semana 14",
+      "url": "https://media.rtl.com/pressemappe/Die-National-Football-League-bei-RTL-Deutschland-00001/"
+    },
+    "skynfl0912eve": {
+      "label": "Sky Sports — agenda NFL",
+      "url": "https://www.skysports.com/watch/nfl-on-sky"
+    },
+    "ufcus0912eve": {
+      "label": "UFC — horários e transmissão dos EUA",
+      "url": "https://www.ufc.com/news/how-watch-and-stream-ufc"
+    },
+    "ufcbr0912eve": {
+      "label": "UFC Brasil — agenda do evento",
+      "url": "https://www.ufc.com.br/events"
+    },
+    "cbsuwcl0912eve": {
+      "label": "CBS Sports — programação UWCL 16/12",
+      "url": "https://www.cbssports.com/soccer/uefa-womens-champions-league/schedule/20261216/"
+    },
+    "paramountuwcl0912eve": {
+      "label": "Paramount+ EUA — jogos UWCL",
+      "url": "https://www.paramountplus.com/shows/uefa-womens-champions-league/"
+    },
+    "rfef0912eve": {
+      "label": "RFEF — calendário Liga Prime Futsal",
+      "url": "https://futsal.rfef.es/competicion/liga-prime-futsal/2027/calendario/1"
+    },
+    "rfef0912eve2": {
+      "label": "RFEF — horários e DAZN por jogo",
+      "url": "https://futsal.rfef.es/noticia/horarios-de-las-jornadas-11-a-15-del-torneo-apertura/69740"
+    },
+    "rfef0912eve3": {
+      "label": "RFEF — jogos Teledeporte dezembro",
+      "url": "https://rfef.es/es/noticias/el-mes-de-diciembre-decidira-el-torneo-apertura"
+    },
+    "rfef0912eve4": {
+      "label": "RFEF — Segunda División, programação YouTube",
+      "url": "https://rfef.es/es/noticias/la-segunda-division-cierra-el-ano-con-tres-partidos-televisados-de-gran-nivel"
+    },
+    "cyc0912eve": {
+      "label": "Wielerflits — programação ciclismo Países Baixos e Bélgica",
+      "url": "https://www.wielerflits.nl/nieuws/veldrijden-op-tv-de-volledige-veldritkalender-2026-2027/"
+    },
+    "fpp0912eve": {
+      "label": "FPP TV — jogos ao vivo",
+      "url": "https://tv.fpp.pt/hp"
+    },
+    "hp0912eve": {
+      "label": "HoqueiPatins — horários jornada 7",
+      "url": "https://www.hoqueipatins.pt/evento/110417/"
+    },
+    "lnv0912eve": {
+      "label": "LNV — jogos Saforelle VOLSTAR televisados",
+      "url": "https://www.lnv.fr/d1f/actualites/2026-11-16/programmation-tv-saforelle-volstar-x-sport-en-france-j12-j15"
+    },
+    "sef0912eve": {
+      "label": "Sport en France — programação ao vivo",
+      "url": "https://sportenfrance.com/"
+    },
+    "ukfoot0912eve": {
+      "label": "Live Football On TV — futebol britânico",
+      "url": "https://www.live-footballontv.com/mens-football-on-tv.html"
+    },
+    "dfb0912eve": {
+      "label": "Bundesliga — programação televisiva",
+      "url": "https://www.bundesliga.com/de/bundesliga/news/bundesliga-spiele-im-fernsehen-tv-sender-rtl-dazn-sky-prime-363"
+    },
+    "dfb0912eve2": {
+      "label": "Bundesliga — partidas com horários confirmados",
+      "url": "https://www.bundesliga.com/de/bundesliga/news/ansetzungen-spieltage-termine-zeitgenau-fans-24024"
+    },
+    "sk19eve": {
+      "label": "Sky Sport — partidas de 19/12",
+      "url": "https://videos.sport.sky.de/fussball/spielplan-ergebnisse/2026-12-19"
+    },
+    "dfbwomen0912eve": {
+      "label": "DFB — Werder/Frankfurt, canais",
+      "url": "https://datencenter.dfb.de/datencenter/google-pixel-frauen-bundesliga/google-pixel-frauen-bundesliga-2026-2027/12-spieltag/sv-werder-bremen-eintracht-frankfurt-2426890"
+    },
+    "fdf0912eve": {
+      "label": "Fussballgucken — Freiburg/Wolfsburg",
+      "url": "https://fussballgucken.info/match/199089/frauen-bundesliga/sc-freiburg-frauen-vfl-wolfsburg-frauen"
+    },
+    "kol0912eve": {
+      "label": "LiveImTV — Köln/Stuttgart",
+      "url": "https://liveimtv.de/live/fussball/1-fc-koeln---vfb-stuttgart-67554"
+    },
+    "pdc0912eve": {
+      "label": "PDC — horários por sessão",
+      "url": "https://w.pdc.tv/wcfaq"
+    },
+    "pdcsky0912eve": {
+      "label": "Sky Sports — transmissão integral do Mundial",
+      "url": "https://www.skysports.com/darts/news/13621127/world-darts-championship-2026-27-dates-format-schedule-how-to-watch-and-favourites-to-stop-luke-littler-at-alexandra-palace"
+    },
+    "virgilio0912eve": {
+      "label": "Virgilio Sport — programação 11–15/12",
+      "url": "https://www.virgilio.it/sport/guida-tv/"
+    },
+    "legab0912eve": {
+      "label": "Lega B — calendário 2026/27",
+      "url": "https://www.legab.it/seriebkt/calendario/2026-2027/stagione-regolare"
+    },
+    "skyserieC0912eve": {
+      "label": "Sky Sport — calendário Serie C",
+      "url": "https://sport.sky.it/calcio/serie-c/risultati"
+    },
+    "acmilan0912eve": {
+      "label": "AC Milan — jogos de dezembro",
+      "url": "https://www.acmilan.com/it/news/articoli/agenda/2026-12-01/a-dicembre-gli-ultimi-appuntamenti-del-2026"
+    },
+    "fisbeaver0912eve": {
+      "label": "FIS — calendário Beaver Creek feminino",
+      "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=62811&racecodex=5009&seasoncode=2027&sectorcode=AL"
+    },
+    "fisval0912eve": {
+      "label": "FIS — horários Val d'Isère",
+      "url": "https://assets.fis-ski.com/f/252177/x/1cfe168a97/2627_coursemen_18_08_2026_updated_names.pdf"
+    },
+    "atp0912eve": {
+      "label": "Next Gen ATP Finals — horários oficiais Reggio Calabria",
+      "url": "https://www.nextgenatpfinals.com/it/event/tournament-schedule"
+    },
+    "es0912eve": {
+      "label": "Dónde ver hoy — programação 9/12 Espanha",
+      "url": "https://dondeverhoy.es/agenda/2026-12-09/"
+    },
+    "cxes0912eve": {
+      "label": "Fútbol en la TV — ciclocross Espanha",
+      "url": "https://www.futbolenlatv.es/deporte/ciclismo"
     }
   },
   "rows": [
@@ -6883,13 +7047,24 @@
           "DAZN",
           "free",
           "IT"
+        ],
+        [
+          "beIN SPORTS",
+          "paid",
+          "US"
+        ],
+        [
+          "beIN SPORTS CONNECT",
+          "paid",
+          "US"
         ]
       ],
       [
         "score09",
         "pal812",
         "palgame812",
-        "itmedia812"
+        "itmedia812",
+        "bein0912eve"
       ]
     ],
     [
@@ -7415,6 +7590,11 @@
           "Sky Sport",
           "paid",
           "DE"
+        ],
+        [
+          "M+ Deportes 2",
+          "paid",
+          "ES"
         ]
       ],
       [
@@ -7432,7 +7612,9 @@
         "frten2e",
         "itmedia812",
         "atpde812e",
-        "atpof812e"
+        "atpof812e",
+        "atp0912eve",
+        "es0912eve"
       ]
     ],
     [
@@ -8376,6 +8558,11 @@
           "Prime Video",
           "paid",
           "IT"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "DE"
         ]
       ],
       [
@@ -8387,7 +8574,8 @@
         "espt0712",
         "escl0712",
         "frcl0712",
-        "itvir0712"
+        "itvir0712",
+        "dfb0912eve"
       ]
     ],
     [
@@ -8679,6 +8867,11 @@
           "NOW",
           "paid",
           "IT"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "DE"
         ]
       ],
       [
@@ -8691,7 +8884,8 @@
         "escl0712",
         "frcl0712",
         "itvir0712",
-        "itmedia812"
+        "itmedia812",
+        "dfb0912eve"
       ]
     ],
     [
@@ -9344,12 +9538,19 @@
           "CazéTV (YouTube)",
           "free",
           "BR"
+        ],
+        [
+          "SporTV 2",
+          "paid",
+          "BR"
         ]
       ],
       [
         "caze0912s",
         "wtt0912s",
-        "wtt0912t"
+        "wtt0912t",
+        "wtt0912eve",
+        "cbtm0912eve"
       ]
     ],
     [
@@ -10114,6 +10315,11 @@
           "RTL+",
           "paid",
           "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
         ]
       ],
       [
@@ -10121,7 +10327,8 @@
         "gbtnt0612",
         "deeuropa0712",
         "dedfb0712",
-        "dertl0712"
+        "dertl0712",
+        "dfb0912eve"
       ]
     ],
     [
@@ -10178,6 +10385,11 @@
           "RTL+",
           "paid",
           "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
         ]
       ],
       [
@@ -10186,7 +10398,8 @@
         "itvir0712",
         "deeuropa0712",
         "dedfb0712",
-        "dertl0712"
+        "dertl0712",
+        "dfb0912eve"
       ]
     ],
     [
@@ -10256,12 +10469,18 @@
           "Sky Sport 1",
           "paid",
           "IT"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "gbtnt0612",
         "espt0712",
-        "itvir0712"
+        "itvir0712",
+        "caze0912eve"
       ]
     ],
     [
@@ -10313,13 +10532,19 @@
           "CANAL+ Foot",
           "paid",
           "FR"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "gbtnt0612",
         "espt0712",
         "itvir0712",
-        "freuropa0712"
+        "freuropa0712",
+        "caze0912eve"
       ]
     ],
     [
@@ -10632,10 +10857,16 @@
           "CANAL+ Foot",
           "paid",
           "FR"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
-        "freuropa0712"
+        "freuropa0712",
+        "caze0912eve"
       ]
     ],
     [
@@ -10669,6 +10900,16 @@
           "RTL+",
           "paid",
           "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ],
+        [
+          "Sky Sport Top Event",
+          "paid",
+          "DE"
         ]
       ],
       [
@@ -10677,7 +10918,8 @@
         "itvir0712",
         "deeuropa0712",
         "dedfb0712",
-        "dertl0712"
+        "dertl0712",
+        "dfb0912eve"
       ]
     ],
     [
@@ -10731,11 +10973,17 @@
           "Sky Sport Mix",
           "paid",
           "IT"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "espt0712",
-        "itvir0712"
+        "itvir0712",
+        "caze0912eve"
       ]
     ],
     [
@@ -10857,12 +11105,18 @@
           "DAZN 2",
           "paid",
           "PT"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "espt0712",
         "itvir0712",
-        "ptonde0712pm"
+        "ptonde0712pm",
+        "caze0912eve"
       ]
     ],
     [
@@ -11388,11 +11642,34 @@
           "Prime Video",
           "paid",
           "US"
+        ],
+        [
+          "Sky Sports NFL",
+          "paid",
+          "GB"
+        ],
+        [
+          "Sky Sports Main Event",
+          "paid",
+          "GB"
+        ],
+        [
+          "RTL",
+          "free",
+          "DE"
+        ],
+        [
+          "Sky Sport",
+          "paid",
+          "DE"
         ]
       ],
       [
         "nfl14",
-        "usnfl0612"
+        "usnfl0612",
+        "nfl0912eve",
+        "skynfl0912eve",
+        "rtl0912eve"
       ]
     ],
     [
@@ -11479,6 +11756,31 @@
       ],
       [
         "sf0912tv"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "01:00",
+      "Tênis de mesa",
+      "WTT Finals Hong Kong",
+      "Hugo Calderano / Bruna Takahashi × Wang Chuqin / Sun Yingsha",
+      [
+        [
+          "Now TV 631",
+          "paid",
+          "HK"
+        ],
+        [
+          "Dyn",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "wttvenue0612",
+        "hknow0612",
+        "dyntt0712pm",
+        "cbtm0912eve"
       ]
     ],
     [
@@ -11768,6 +12070,23 @@
     ],
     [
       "2026-12-11",
+      "08:00",
+      "Futebol",
+      "Primavera 1",
+      "Cagliari U20 × Atalanta U20",
+      [
+        [
+          "Sportitalia",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve"
+      ]
+    ],
+    [
+      "2026-12-11",
       "08:55",
       "Patinação artística",
       "ISU Grand Prix Final — Chongqing",
@@ -11866,6 +12185,23 @@
       ],
       [
         "fippad812n"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "10:00",
+      "Futebol",
+      "Primavera 1",
+      "Albinoleffe U20 × Monza U20",
+      [
+        [
+          "Sportitalia",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve"
       ]
     ],
     [
@@ -12126,6 +12462,50 @@
       "2026-12-11",
       "14:30",
       "Futebol",
+      "2. Bundesliga",
+      "Arminia Bielefeld × Kaiserslautern",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:30",
+      "Futebol",
+      "2. Bundesliga",
+      "Magdeburg × Nürnberg",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:30",
+      "Futebol",
       "2. Liga Austríaca",
       "Admira Wacker × FAC Wien",
       [
@@ -12251,6 +12631,29 @@
       [
         "cbvsuper0712pm",
         "deveneta0712pm"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "15:00",
+      "Esqui alpino",
+      "Copa do Mundo FIS",
+      "Beaver Creek — downhill feminino 1",
+      [
+        [
+          "Eurosport",
+          "paid",
+          "IT"
+        ],
+        [
+          "Rai 2",
+          "free",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "fisbeaver0912eve"
       ]
     ],
     [
@@ -12582,6 +12985,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -12591,7 +12999,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -12753,11 +13163,40 @@
           "RTL",
           "paid",
           "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ],
+        [
+          "Sky Sport Bundesliga Top Event",
+          "paid",
+          "DE"
         ]
       ],
       [
         "dewer0612",
-        "defootball0612"
+        "defootball0612",
+        "dfb0912eve"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "16:30",
+      "Futebol",
+      "Serie C",
+      "Salernitana × Audace Cerignola",
+      [
+        [
+          "Sky Sport 1",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "skyserieC0912eve"
       ]
     ],
     [
@@ -13618,6 +14057,29 @@
     [
       "2026-12-12",
       "06:00",
+      "Esqui alpino",
+      "Copa do Mundo FIS",
+      "Val d’Isère — slalom gigante masculino, 1ª manga",
+      [
+        [
+          "Eurosport",
+          "paid",
+          "IT"
+        ],
+        [
+          "Rai 2",
+          "free",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "fisval0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "06:00",
       "Futebol",
       "A-League Women",
       "Perth Glory Women × Melbourne City Women",
@@ -13703,6 +14165,24 @@
         "isutv812n",
         "isuyt812n",
         "nbcisu812n"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "07:00",
+      "Futebol",
+      "Primavera 1",
+      "Sassuolo U20 × Milan U20",
+      [
+        [
+          "Sportitalia",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "acmilan0912eve"
       ]
     ],
     [
@@ -13815,10 +14295,21 @@
           "DAZN",
           "paid",
           "GB"
+        ],
+        [
+          "MagentaSport",
+          "paid",
+          "DE"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "DE"
         ]
       ],
       [
-        "uk0912women"
+        "uk0912women",
+        "dfbwomen0912eve"
       ]
     ],
     [
@@ -13920,6 +14411,142 @@
     [
       "2026-12-12",
       "09:00",
+      "Esqui alpino",
+      "Copa do Mundo FIS",
+      "Val d’Isère — slalom gigante masculino, 2ª manga",
+      [
+        [
+          "Eurosport",
+          "paid",
+          "IT"
+        ],
+        [
+          "Rai Sport",
+          "free",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "fisval0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "09:00",
+      "Futebol",
+      "2. Bundesliga",
+      "Eintracht Braunschweig × Karlsruher SC",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "09:00",
+      "Futebol",
+      "2. Bundesliga",
+      "Hertha Berlin × Darmstadt",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ],
+        [
+          "Sky Sport 1",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "dfb0912eve",
+        "virgilio0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "09:00",
+      "Futebol",
+      "2. Bundesliga",
+      "Holstein Kiel × Hannover 96",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "09:00",
+      "Futebol",
+      "Primavera 1",
+      "Juventus U20 × Roma U20",
+      [
+        [
+          "Sportitalia",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "09:00",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Palma Futsal × Barcelona",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ],
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2",
+        "rfef0912eve3"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "09:00",
       "Rúgbi",
       "Celtic Challenge",
       "Brython Thunder × Clovers",
@@ -14016,6 +14643,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -14025,7 +14657,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -14337,6 +14971,24 @@
     ],
     [
       "2026-12-12",
+      "10:30",
+      "Futebol",
+      "Serie C",
+      "Cavese × Inter U23",
+      [
+        [
+          "Sky Sport Calcio",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "skyserieC0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
       "10:45",
       "Biatlo",
       "Copa do Mundo IBU — Le Grand-Bornand",
@@ -14412,6 +15064,23 @@
       "2026-12-12",
       "11:00",
       "Futebol",
+      "Primavera 1",
+      "Bologna U20 × Genoa U20",
+      [
+        [
+          "Sportitalia",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "11:00",
+      "Futebol",
       "Serie A",
       "Cagliari × Venezia",
       [
@@ -14451,6 +15120,60 @@
     ],
     [
       "2026-12-12",
+      "11:00",
+      "Futebol",
+      "Serie B",
+      "Juve Stabia × Padova",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "11:00",
+      "Futebol",
+      "Serie B",
+      "Mantova × Benevento",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "11:00",
+      "Futebol",
+      "Serie B",
+      "Pisa × Ascoli",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
       "11:30",
       "Futebol",
       "Bundesliga",
@@ -14465,12 +15188,23 @@
           "Sky Sport Arena",
           "paid",
           "IT"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ],
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
         ]
       ],
       [
         "dewer0612",
         "defootball0612",
-        "itvir0712"
+        "itvir0712",
+        "dfb0912eve"
       ]
     ],
     [
@@ -14484,11 +15218,22 @@
           "Sky",
           "paid",
           "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ],
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
         ]
       ],
       [
         "dewer0612",
-        "defootball0612"
+        "defootball0612",
+        "dfb0912eve"
       ]
     ],
     [
@@ -14502,11 +15247,22 @@
           "Sky",
           "paid",
           "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ],
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
         ]
       ],
       [
         "dewer0612",
-        "defootball0612"
+        "defootball0612",
+        "dfb0912eve"
       ]
     ],
     [
@@ -14520,11 +15276,22 @@
           "Sky",
           "paid",
           "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ],
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
         ]
       ],
       [
         "dewer0612",
-        "defootball0612"
+        "defootball0612",
+        "dfb0912eve"
       ]
     ],
     [
@@ -14779,6 +15546,24 @@
     [
       "2026-12-12",
       "13:00",
+      "Futsal",
+      "Liga Prime Futsal",
+      "ElPozo Murcia × Valdepeñas",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "13:00",
       "Vôlei",
       "Serie A2 Feminina",
       "Trentino × Busto Arsizio",
@@ -14813,6 +15598,42 @@
       ],
       [
         "frligue0612"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "13:15",
+      "Futebol",
+      "Serie B",
+      "Cesena × Palermo",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "13:30",
+      "Futebol",
+      "Serie C",
+      "Foggia × Altamura",
+      [
+        [
+          "Sky Sport Calcio",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "skyserieC0912eve"
       ]
     ],
     [
@@ -14864,6 +15685,55 @@
       ],
       [
         "ussec812"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "14:00",
+      "Futebol",
+      "Copa Intercontinental da FIFA",
+      "Palmeiras × Mamelodi Sundowns",
+      [
+        [
+          "TV Globo",
+          "free",
+          "BR"
+        ],
+        [
+          "SporTV",
+          "paid",
+          "BR"
+        ],
+        [
+          "ge TV",
+          "free",
+          "BR"
+        ],
+        [
+          "CazéTV",
+          "free",
+          "BR"
+        ],
+        [
+          "Globoplay",
+          "unknown",
+          "BR"
+        ],
+        [
+          "beIN SPORTS",
+          "paid",
+          "US"
+        ],
+        [
+          "beIN SPORTS CONNECT",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "fifa0912eve",
+        "cnn0912eve",
+        "bein0912eve"
       ]
     ],
     [
@@ -14936,12 +15806,23 @@
           "Sky Sports Football",
           "paid",
           "GB"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ],
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
         ]
       ],
       [
         "dewer0612",
         "defootball0612",
-        "gbsky0712"
+        "gbsky0712",
+        "dfb0912eve"
       ]
     ],
     [
@@ -15033,6 +15914,24 @@
     ],
     [
       "2026-12-12",
+      "14:45",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Jaén × Peñíscola",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
+      ]
+    ],
+    [
+      "2026-12-12",
       "15:00",
       "Basquete",
       "La Boulangère Wonderligue",
@@ -15048,6 +15947,29 @@
         "ffbb0912tv",
         "frtv0912basket",
         "villeneuve1212"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "15:00",
+      "Esqui alpino",
+      "Copa do Mundo FIS",
+      "Beaver Creek — downhill feminino 2",
+      [
+        [
+          "Eurosport",
+          "paid",
+          "IT"
+        ],
+        [
+          "Rai 2",
+          "free",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "fisbeaver0912eve"
       ]
     ],
     [
@@ -15207,6 +16129,41 @@
     ],
     [
       "2026-12-12",
+      "15:30",
+      "Futebol",
+      "Serie B",
+      "Sampdoria × Vicenza",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "15:30",
+      "Futsal",
+      "Segunda División Espanhola",
+      "Leganés × Móstoles",
+      [
+        [
+          "Futsal RFEF (YouTube)",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve4"
+      ]
+    ],
+    [
+      "2026-12-12",
       "16:00",
       "Basquete",
       "NBB",
@@ -15299,6 +16256,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -15306,7 +16268,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -15469,6 +16433,34 @@
       "2026-12-12",
       "16:30",
       "Futebol",
+      "2. Bundesliga",
+      "Dynamo Dresden × Energie Cottbus",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ],
+        [
+          "NITRO",
+          "free",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve",
+        "dfb0912eve2"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "16:30",
+      "Futebol",
       "Liga F",
       "Alavés Feminino × Real Madrid Feminino",
       [
@@ -15510,6 +16502,42 @@
       [
         "ptfutsal0712pm",
         "ptfutsal2pm"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "16:30",
+      "Futsal",
+      "Liga Prime Futsal",
+      "O Parrulo Ferrol × Jimbee Cartagena",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "16:30",
+      "Vôlei",
+      "Saforelle VOLSTAR",
+      "Bordeaux Mérignac × Béziers",
+      [
+        [
+          "Sport en France",
+          "free",
+          "FR"
+        ]
+      ],
+      [
+        "lnv0912eve",
+        "sef0912eve"
       ]
     ],
     [
@@ -15904,6 +16932,24 @@
     [
       "2026-12-12",
       "18:30",
+      "Hóquei",
+      "Campeonato Placard — Hóquei em patins",
+      "Juventude Viana × SC Tomar",
+      [
+        [
+          "FPP TV",
+          "unknown",
+          "PT"
+        ]
+      ],
+      [
+        "fpp0912eve",
+        "hp0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "18:30",
       "Vôlei",
       "Superliga Masculina",
       "Guarulhos × São José",
@@ -15983,10 +17029,27 @@
           "Paramount+",
           "paid",
           "BR"
+        ],
+        [
+          "Paramount+",
+          "paid",
+          "US"
+        ],
+        [
+          "UFC Fight Pass",
+          "paid",
+          "US"
+        ],
+        [
+          "UFC Fight Pass",
+          "paid",
+          "CA"
         ]
       ],
       [
-        "ufcbrcard0712"
+        "ufcbrcard0712",
+        "ufcus0912eve",
+        "ufcbr0912eve"
       ]
     ],
     [
@@ -16138,6 +17201,39 @@
     [
       "2026-12-12",
       "21:00",
+      "MMA",
+      "UFC 335",
+      "Segunda parte do card preliminar",
+      [
+        [
+          "Paramount+",
+          "paid",
+          "BR"
+        ],
+        [
+          "Paramount+",
+          "paid",
+          "US"
+        ],
+        [
+          "Sportsnet+",
+          "paid",
+          "CA"
+        ],
+        [
+          "TVA Sports Direct",
+          "paid",
+          "CA"
+        ]
+      ],
+      [
+        "ufcus0912eve",
+        "ufcbr0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "21:00",
       "Vôlei",
       "Superliga Feminina",
       "Pinheiros × Minas",
@@ -16230,13 +17326,20 @@
           "HBO Max",
           "paid",
           "ES"
+        ],
+        [
+          "PPV",
+          "paid",
+          "CA"
         ]
       ],
       [
         "ufcbr0712",
         "ufcbrcard0712",
         "ufcus0712",
-        "espt0712"
+        "espt0712",
+        "ufcus0912eve",
+        "ufcbr0912eve"
       ]
     ],
     [
@@ -16365,6 +17468,29 @@
         "euroxcpt0912",
         "euroxces0912",
         "euroxcstream0912"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "06:00",
+      "Esqui alpino",
+      "Copa do Mundo FIS",
+      "Val d’Isère — slalom masculino, 1ª manga",
+      [
+        [
+          "Eurosport",
+          "paid",
+          "IT"
+        ],
+        [
+          "Rai 2",
+          "free",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "fisval0912eve"
       ]
     ],
     [
@@ -16809,6 +17935,24 @@
     [
       "2026-12-13",
       "09:00",
+      "Esqui alpino",
+      "Copa do Mundo FIS",
+      "Val d’Isère — slalom masculino, 2ª manga",
+      [
+        [
+          "Eurosport",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "fisval0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "09:00",
       "Futebol",
       "Women's Super League",
       "Crystal Palace Women × Manchester City Women",
@@ -16860,6 +18004,24 @@
       [
         "gbsky0712",
         "uk0912wsl"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "09:00",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Manzanares × Inter Movistar",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
       ]
     ],
     [
@@ -16970,6 +18132,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -16979,7 +18146,75 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "09:30",
+      "Futebol",
+      "2. Bundesliga",
+      "Bochum × Heidenheim",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "09:30",
+      "Futebol",
+      "2. Bundesliga",
+      "Greuther Fürth × Wolfsburg",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "09:30",
+      "Futebol",
+      "2. Bundesliga",
+      "Osnabrück × St. Pauli",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve"
       ]
     ],
     [
@@ -17038,6 +18273,16 @@
           "HBO Max",
           "paid",
           "ES"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "NL"
+        ],
+        [
+          "NOS online",
+          "free",
+          "NL"
         ]
       ],
       [
@@ -17052,7 +18297,8 @@
         "floof812e",
         "uci812e",
         "rtveweek0912",
-        "hbomax0912es"
+        "hbomax0912es",
+        "cyc0912eve"
       ]
     ],
     [
@@ -17386,6 +18632,60 @@
       "2026-12-13",
       "11:00",
       "Futebol",
+      "Serie B",
+      "Cremonese × Carrarese",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "11:00",
+      "Futebol",
+      "Serie B",
+      "Südtirol × Hellas Verona",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "11:00",
+      "Futebol",
+      "Serie B",
+      "Virtus Entella × Arezzo",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "11:00",
+      "Futebol",
       "Women's Super League",
       "Birmingham City Women × Liverpool Women",
       [
@@ -17502,6 +18802,16 @@
           "HBO Max",
           "paid",
           "ES"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "NL"
+        ],
+        [
+          "NOS online",
+          "free",
+          "NL"
         ]
       ],
       [
@@ -17515,7 +18825,8 @@
         "floof812e",
         "uci812e",
         "rtveweek0912",
-        "hbomax0912es"
+        "hbomax0912es",
+        "cyc0912eve"
       ]
     ],
     [
@@ -17561,6 +18872,24 @@
     ],
     [
       "2026-12-13",
+      "11:45",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Córdoba × Magna Xota",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
+      ]
+    ],
+    [
+      "2026-12-13",
       "12:00",
       "Futebol",
       "Frauen-Bundesliga",
@@ -17570,10 +18899,21 @@
           "DAZN",
           "paid",
           "GB"
+        ],
+        [
+          "MagentaSport",
+          "paid",
+          "DE"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "DE"
         ]
       ],
       [
-        "uk0912women"
+        "uk0912women",
+        "fdf0912eve"
       ]
     ],
     [
@@ -17886,6 +19226,24 @@
     [
       "2026-12-13",
       "13:00",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Catgas Energia × Noia",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "13:00",
       "Tênis",
       "Next Gen ATP Finals",
       "Final — finalistas a definir",
@@ -18051,6 +19409,24 @@
     ],
     [
       "2026-12-13",
+      "13:15",
+      "Futebol",
+      "Serie B",
+      "Avellino × Empoli",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
       "13:30",
       "Futebol",
       "Bundesliga",
@@ -18105,6 +19481,24 @@
       [
         "gbpl0712",
         "gbsky0712"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "13:30",
+      "Futebol",
+      "Serie C",
+      "Bari × Monopoli",
+      [
+        [
+          "Sky Sport 1",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "skyserieC0912eve"
       ]
     ],
     [
@@ -18420,6 +19814,29 @@
     [
       "2026-12-13",
       "15:00",
+      "Esqui alpino",
+      "Copa do Mundo FIS",
+      "Beaver Creek — super-G feminino",
+      [
+        [
+          "Eurosport",
+          "paid",
+          "IT"
+        ],
+        [
+          "Rai 2",
+          "free",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "fisbeaver0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
       "Futebol",
       "Liga Portugal",
       "Vitória SC × Alverca",
@@ -18475,17 +19892,70 @@
       "15:00",
       "Futebol americano",
       "NFL",
+      "Cincinnati Bengals × Kansas City Chiefs",
+      [
+        [
+          "FOX",
+          "unknown",
+          "US"
+        ],
+        [
+          "FOX One",
+          "paid",
+          "US"
+        ],
+        [
+          "NFL+",
+          "paid",
+          "US"
+        ],
+        [
+          "NFL Sunday Ticket",
+          "paid",
+          "US"
+        ],
+        [
+          "Sky Sports NFL",
+          "paid",
+          "GB"
+        ],
+        [
+          "RTL",
+          "free",
+          "DE"
+        ]
+      ],
+      [
+        "nfl14",
+        "nfl0912eve",
+        "bengals0912eve",
+        "skynfl0912eve",
+        "rtl0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
+      "Futebol americano",
+      "NFL",
       "Cleveland Browns × Atlanta Falcons",
       [
         [
           "CBS",
           "unknown",
           "US"
+        ],
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
         ]
       ],
       [
         "nfl14",
-        "usnfl0612"
+        "usnfl0612",
+        "nfl0912eve",
+        "skynfl0912eve"
       ]
     ],
     [
@@ -18499,11 +19969,18 @@
           "FOX",
           "unknown",
           "US"
+        ],
+        [
+          "Sky Sport",
+          "paid",
+          "DE"
         ]
       ],
       [
         "nfl14",
-        "usnfl0612"
+        "usnfl0612",
+        "nfl0912eve",
+        "rtl0912eve"
       ]
     ],
     [
@@ -18571,11 +20048,36 @@
           "CBS",
           "unknown",
           "US"
+        ],
+        [
+          "RTL+",
+          "paid",
+          "DE"
         ]
       ],
       [
         "nfl14",
-        "usnfl0612"
+        "usnfl0612",
+        "nfl0912eve",
+        "rtl0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
+      "Hóquei",
+      "Campeonato Placard — Hóquei em patins",
+      "HC Braga × Riba d'Ave",
+      [
+        [
+          "FPP TV",
+          "unknown",
+          "PT"
+        ]
+      ],
+      [
+        "fpp0912eve",
+        "hp0912eve"
       ]
     ],
     [
@@ -18594,6 +20096,58 @@
       [
         "ncaa0712e",
         "espnus0712e"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:30",
+      "Futebol",
+      "Bundesliga",
+      "Werder Bremen × Bayer Leverkusen",
+      [
+        [
+          "DAZN",
+          "paid",
+          "DE"
+        ],
+        [
+          "Amazon Prime PPV",
+          "paid",
+          "GB"
+        ],
+        [
+          "Sky Sport Mix",
+          "paid",
+          "IT"
+        ],
+        [
+          "Sky Sport Arena",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "dfb0912eve",
+        "ukfoot0912eve",
+        "virgilio0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:30",
+      "Futebol",
+      "Serie B",
+      "Modena × Catanzaro",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
       ]
     ],
     [
@@ -18671,6 +20225,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -18680,7 +20239,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -18734,6 +20295,24 @@
     ],
     [
       "2026-12-13",
+      "16:00",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Wanapix × El Ejido",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
+      ]
+    ],
+    [
+      "2026-12-13",
       "16:30",
       "Futsal",
       "Liga Placard",
@@ -18749,6 +20328,24 @@
         "zero0912futsal",
         "quemjoga0912futsal",
         "benfica0912agenda"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "16:30",
+      "Hóquei",
+      "Campeonato Placard — Hóquei em patins",
+      "Sporting CP × FC Porto",
+      [
+        [
+          "FPP TV",
+          "unknown",
+          "PT"
+        ]
+      ],
+      [
+        "fpp0912eve",
+        "hp0912eve"
       ]
     ],
     [
@@ -18923,28 +20520,18 @@
           "CBS",
           "unknown",
           "US"
+        ],
+        [
+          "Sky Sports NFL",
+          "paid",
+          "GB"
         ]
       ],
       [
         "nfl14",
-        "usnfl0612"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "18:25",
-      "Futebol americano",
-      "NFL",
-      "Cincinnati Bengals × Kansas City Chiefs",
-      [
-        [
-          "FOX",
-          "unknown",
-          "US"
-        ]
-      ],
-      [
-        "nfl14"
+        "usnfl0612",
+        "nfl0912eve",
+        "skynfl0912eve"
       ]
     ],
     [
@@ -18958,11 +20545,24 @@
           "FOX",
           "unknown",
           "US"
+        ],
+        [
+          "Sky Sports NFL",
+          "paid",
+          "GB"
+        ],
+        [
+          "RTL",
+          "free",
+          "DE"
         ]
       ],
       [
         "nfl14",
-        "usnfl0612"
+        "usnfl0612",
+        "nfl0912eve",
+        "skynfl0912eve",
+        "rtl0912eve"
       ]
     ],
     [
@@ -18976,11 +20576,24 @@
           "FOX",
           "unknown",
           "US"
+        ],
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ],
+        [
+          "Sky Sport",
+          "paid",
+          "DE"
         ]
       ],
       [
         "nfl14",
-        "usnfl0612"
+        "usnfl0612",
+        "nfl0912eve",
+        "skynfl0912eve",
+        "rtl0912eve"
       ]
     ],
     [
@@ -19063,11 +20676,23 @@
           "NBC",
           "unknown",
           "US"
+        ],
+        [
+          "Sky Sports Main Event",
+          "paid",
+          "GB"
+        ],
+        [
+          "Sky Sports NFL",
+          "paid",
+          "GB"
         ]
       ],
       [
         "nfl14",
-        "usnfl0612"
+        "usnfl0612",
+        "nfl0912eve",
+        "skynfl0912eve"
       ]
     ],
     [
@@ -19346,6 +20971,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -19355,7 +20985,77 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "16:00",
+      "Futebol",
+      "Premier League 2",
+      "Birmingham City U21 × Manchester City U21",
+      [
+        [
+          "CITY+",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "ukfoot0912eve"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "16:00",
+      "Futebol",
+      "Premier League 2",
+      "Chelsea U21 × Wolves U21",
+      [
+        [
+          "CFC+",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "ukfoot0912eve"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "16:00",
+      "Futebol",
+      "Premier League 2",
+      "Crystal Palace U21 × Burnley U21",
+      [
+        [
+          "Palace TV",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "ukfoot0912eve"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "16:00",
+      "Futebol",
+      "Premier League 2",
+      "Leeds United U21 × Brentford U21",
+      [
+        [
+          "LUTV",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "ukfoot0912eve"
       ]
     ],
     [
@@ -19612,10 +21312,22 @@
           "ESPN",
           "paid",
           "US"
+        ],
+        [
+          "Sky Sports Main Event",
+          "paid",
+          "GB"
+        ],
+        [
+          "Sky Sports NFL",
+          "paid",
+          "GB"
         ]
       ],
       [
-        "nfl14"
+        "nfl14",
+        "nfl0912eve",
+        "skynfl0912eve"
       ]
     ],
     [
@@ -19728,6 +21440,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -19737,7 +21454,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -19868,6 +21587,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -19875,7 +21599,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -19959,6 +21685,24 @@
         "asvel812e",
         "asveltv812e",
         "asvelfan812e"
+      ]
+    ],
+    [
+      "2026-12-15",
+      "16:30",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Barcelona × Jaén",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
       ]
     ],
     [
@@ -20527,6 +22271,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -20536,7 +22285,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -20585,12 +22336,46 @@
           "Globo",
           "free",
           "BR"
+        ],
+        [
+          "beIN SPORTS",
+          "paid",
+          "US"
+        ],
+        [
+          "beIN SPORTS CONNECT",
+          "paid",
+          "US"
+        ],
+        [
+          "CazéTV",
+          "free",
+          "BR"
         ]
       ],
       [
         "fifa0712",
         "globodec0712",
-        "brfifa0712"
+        "brfifa0712",
+        "bein0912eve",
+        "caze0912eve"
+      ]
+    ],
+    [
+      "2026-12-16",
+      "14:00",
+      "Futebol",
+      "Primavera 1",
+      "Milan U20 × Parma U20",
+      [
+        [
+          "Sportitalia",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "acmilan0912eve"
       ]
     ],
     [
@@ -20791,6 +22576,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -20798,7 +22588,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -20833,6 +22625,24 @@
       ],
       [
         "gbsky0712"
+      ]
+    ],
+    [
+      "2026-12-16",
+      "16:30",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Jimbee Cartagena × ElPozo Murcia",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
       ]
     ],
     [
@@ -21091,6 +22901,11 @@
           "Disney+",
           "paid",
           "DE"
+        ],
+        [
+          "Paramount+",
+          "paid",
+          "US"
         ]
       ],
       [
@@ -21102,7 +22917,9 @@
         "uwclfr812",
         "uwclfr2812",
         "uwclpt812",
-        "uwclde812"
+        "uwclde812",
+        "cbsuwcl0912eve",
+        "paramountuwcl0912eve"
       ]
     ],
     [
@@ -21201,6 +23018,11 @@
           "Disney+",
           "paid",
           "PT"
+        ],
+        [
+          "Paramount+",
+          "paid",
+          "US"
         ]
       ],
       [
@@ -21211,7 +23033,9 @@
         "uwclit812",
         "uwclfr812",
         "uwclfr2812",
-        "uwclpt812"
+        "uwclpt812",
+        "cbsuwcl0912eve",
+        "paramountuwcl0912eve"
       ]
     ],
     [
@@ -21250,6 +23074,11 @@
           "Disney+",
           "paid",
           "PT"
+        ],
+        [
+          "Paramount+",
+          "paid",
+          "US"
         ]
       ],
       [
@@ -21260,7 +23089,9 @@
         "uwclit812",
         "uwclfr812",
         "uwclfr2812",
-        "uwclpt812"
+        "uwclpt812",
+        "cbsuwcl0912eve",
+        "paramountuwcl0912eve"
       ]
     ],
     [
@@ -21299,6 +23130,11 @@
           "Disney+",
           "paid",
           "PT"
+        ],
+        [
+          "Paramount+",
+          "paid",
+          "US"
         ]
       ],
       [
@@ -21309,7 +23145,9 @@
         "uwclit812",
         "uwclfr812",
         "uwclfr2812",
-        "uwclpt812"
+        "uwclpt812",
+        "cbsuwcl0912eve",
+        "paramountuwcl0912eve"
       ]
     ],
     [
@@ -21348,6 +23186,11 @@
           "Disney+",
           "paid",
           "PT"
+        ],
+        [
+          "Paramount+",
+          "paid",
+          "US"
         ]
       ],
       [
@@ -21358,7 +23201,9 @@
         "uwclit812",
         "uwclfr812",
         "uwclfr2812",
-        "uwclpt812"
+        "uwclpt812",
+        "cbsuwcl0912eve",
+        "paramountuwcl0912eve"
       ]
     ],
     [
@@ -21402,6 +23247,11 @@
           "L'Équipe",
           "free",
           "FR"
+        ],
+        [
+          "Paramount+",
+          "paid",
+          "US"
         ]
       ],
       [
@@ -21412,7 +23262,9 @@
         "uwclit812",
         "uwclfr812",
         "uwclfr2812",
-        "uwclpt812"
+        "uwclpt812",
+        "cbsuwcl0912eve",
+        "paramountuwcl0912eve"
       ]
     ],
     [
@@ -21451,6 +23303,11 @@
           "Disney+",
           "paid",
           "PT"
+        ],
+        [
+          "Paramount+",
+          "paid",
+          "US"
         ]
       ],
       [
@@ -21461,7 +23318,9 @@
         "uwclit812",
         "uwclfr812",
         "uwclfr2812",
-        "uwclpt812"
+        "uwclpt812",
+        "cbsuwcl0912eve",
+        "paramountuwcl0912eve"
       ]
     ],
     [
@@ -21500,6 +23359,11 @@
           "Disney+",
           "paid",
           "PT"
+        ],
+        [
+          "Paramount+",
+          "paid",
+          "US"
         ]
       ],
       [
@@ -21510,7 +23374,9 @@
         "uwclit812",
         "uwclfr812",
         "uwclfr2812",
-        "uwclpt812"
+        "uwclpt812",
+        "cbsuwcl0912eve",
+        "paramountuwcl0912eve"
       ]
     ],
     [
@@ -21840,6 +23706,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -21849,7 +23720,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -21892,11 +23765,27 @@
           "Eurosport 1",
           "paid",
           "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "NL"
+        ],
+        [
+          "VRT 1",
+          "free",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "BE"
         ]
       ],
       [
         "cxmol0712pm",
-        "cxnl0712"
+        "cxnl0712",
+        "cyc0912eve"
       ]
     ],
     [
@@ -21915,11 +23804,27 @@
           "Eurosport 1",
           "paid",
           "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "NL"
+        ],
+        [
+          "VRT Canvas",
+          "free",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "BE"
         ]
       ],
       [
         "cxmol0712pm",
-        "cxnl0712"
+        "cxnl0712",
+        "cyc0912eve"
       ]
     ],
     [
@@ -22081,6 +23986,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -22090,7 +24000,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -22857,10 +24769,17 @@
           "Prime Video",
           "paid",
           "US"
+        ],
+        [
+          "Sky Sports NFL",
+          "paid",
+          "GB"
         ]
       ],
       [
-        "usnfl150712"
+        "usnfl150712",
+        "nfl0912eve",
+        "skynfl0912eve"
       ]
     ],
     [
@@ -22985,6 +24904,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -22994,7 +24918,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -23049,6 +24975,23 @@
       [
         "dyntt0712pm",
         "ttbl0712pm"
+      ]
+    ],
+    [
+      "2026-12-18",
+      "14:15",
+      "Futsal",
+      "Segunda División Espanhola",
+      "Unión África Ceutí × Melistar",
+      [
+        [
+          "Futsal RFEF (YouTube)",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve4"
       ]
     ],
     [
@@ -23128,6 +25071,24 @@
     ],
     [
       "2026-12-18",
+      "15:30",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Peñíscola × Catgas Energia",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
+      ]
+    ],
+    [
+      "2026-12-18",
       "16:00",
       "Basquete",
       "Basketball Bundesliga",
@@ -23180,6 +25141,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -23187,7 +25153,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -23552,6 +25520,24 @@
     ],
     [
       "2026-12-18",
+      "17:15",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Inter Movistar × O Parrulo Ferrol",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
+      ]
+    ],
+    [
+      "2026-12-18",
       "19:00",
       "Basquete",
       "NBB",
@@ -23808,10 +25794,21 @@
           "DAZN",
           "paid",
           "GB"
+        ],
+        [
+          "MagentaSport",
+          "paid",
+          "DE"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "DE"
         ]
       ],
       [
-        "uk0912women"
+        "uk0912women",
+        "kol0912eve"
       ]
     ],
     [
@@ -23829,6 +25826,30 @@
       ],
       [
         "ptliga1340712"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "08:00",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Jimbee Cartagena × Palma Futsal",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ],
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2",
+        "rfef0912eve3"
       ]
     ],
     [
@@ -23852,6 +25873,23 @@
       [
         "cricket812n",
         "bcci812n"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "09:00",
+      "Futebol",
+      "2. Bundesliga",
+      "St. Pauli × Hertha Berlin",
+      [
+        [
+          "Sky",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve2"
       ]
     ],
     [
@@ -23913,6 +25951,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -23922,7 +25965,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -24100,6 +26145,31 @@
           "FloBikes",
           "paid",
           "CA"
+        ],
+        [
+          "Eurosport 1",
+          "paid",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "NL"
+        ],
+        [
+          "NOS online",
+          "free",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
         ]
       ],
       [
@@ -24109,7 +26179,9 @@
         "flo812n",
         "floreg812n",
         "floof812e",
-        "uci812e"
+        "uci812e",
+        "cyc0912eve",
+        "cxes0912eve"
       ]
     ],
     [
@@ -24294,6 +26366,31 @@
           "FloBikes",
           "paid",
           "CA"
+        ],
+        [
+          "Eurosport 1",
+          "paid",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "NL"
+        ],
+        [
+          "NOS online",
+          "free",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
         ]
       ],
       [
@@ -24303,7 +26400,81 @@
         "flo812n",
         "floreg812n",
         "floof812e",
-        "uci812e"
+        "uci812e",
+        "cyc0912eve",
+        "cxes0912eve"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "11:30",
+      "Futebol",
+      "Bundesliga",
+      "Augsburg × Paderborn",
+      [
+        [
+          "Sky",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "sk19eve",
+        "dfb0912eve2"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "11:30",
+      "Futebol",
+      "Bundesliga",
+      "Bayer Leverkusen × Eintracht Frankfurt",
+      [
+        [
+          "Sky",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "sk19eve",
+        "dfb0912eve2"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "11:30",
+      "Futebol",
+      "Bundesliga",
+      "Elversberg × Hamburger SV",
+      [
+        [
+          "Sky",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "sk19eve",
+        "dfb0912eve2"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "11:30",
+      "Futebol",
+      "Bundesliga",
+      "Mainz × Köln",
+      [
+        [
+          "Sky",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "sk19eve",
+        "dfb0912eve2"
       ]
     ],
     [
@@ -24551,6 +26722,24 @@
       ],
       [
         "top812n"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "13:00",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Noia × Córdoba",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
       ]
     ],
     [
@@ -24836,6 +27025,24 @@
     ],
     [
       "2026-12-19",
+      "14:45",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Valdepeñas × Jaén",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
+      ]
+    ],
+    [
+      "2026-12-19",
       "15:00",
       "Futebol",
       "Liga Portugal",
@@ -25025,6 +27232,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -25032,7 +27244,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -25097,6 +27311,24 @@
     ],
     [
       "2026-12-19",
+      "16:00",
+      "Vôlei",
+      "Saforelle VOLSTAR",
+      "Mariannes 92 Levallois × Évreux",
+      [
+        [
+          "Sport en France",
+          "free",
+          "FR"
+        ]
+      ],
+      [
+        "lnv0912eve",
+        "sef0912eve"
+      ]
+    ],
+    [
+      "2026-12-19",
       "16:30",
       "Basquete",
       "Serie A",
@@ -25129,6 +27361,24 @@
       [
         "lba812e",
         "lbareg812e"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "16:30",
+      "Futsal",
+      "Liga Prime Futsal",
+      "El Ejido × Manzanares",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
       ]
     ],
     [
@@ -25734,6 +27984,24 @@
     ],
     [
       "2026-12-20",
+      "08:30",
+      "Futsal",
+      "Liga Prime Futsal",
+      "Barcelona × Wanapix",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
+      ]
+    ],
+    [
+      "2026-12-20",
       "09:00",
       "Futebol",
       "Scottish Premiership",
@@ -25853,6 +28121,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -25862,7 +28135,26 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "09:30",
+      "Futebol",
+      "2. Bundesliga",
+      "Hannover 96 × Kaiserslautern",
+      [
+        [
+          "Sky",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve2"
       ]
     ],
     [
@@ -25891,6 +28183,36 @@
           "FloBikes",
           "paid",
           "CA"
+        ],
+        [
+          "Eurosport 1",
+          "paid",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "NL"
+        ],
+        [
+          "NOS online",
+          "free",
+          "NL"
+        ],
+        [
+          "VRT 1",
+          "free",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
         ]
       ],
       [
@@ -25899,7 +28221,9 @@
         "flo812n",
         "floreg812n",
         "floof812e",
-        "uci812e"
+        "uci812e",
+        "cyc0912eve",
+        "cxes0912eve"
       ]
     ],
     [
@@ -26359,6 +28683,36 @@
           "FloBikes",
           "paid",
           "CA"
+        ],
+        [
+          "Eurosport 1",
+          "paid",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "NL"
+        ],
+        [
+          "NOS online",
+          "free",
+          "NL"
+        ],
+        [
+          "VRT 1",
+          "free",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
         ]
       ],
       [
@@ -26367,7 +28721,9 @@
         "flo812n",
         "floreg812n",
         "floof812e",
-        "uci812e"
+        "uci812e",
+        "cyc0912eve",
+        "cxes0912eve"
       ]
     ],
     [
@@ -26727,6 +29083,24 @@
       [
         "lba812e",
         "lbareg812e"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "13:00",
+      "Futsal",
+      "Liga Prime Futsal",
+      "ElPozo Murcia × Magna Xota",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef0912eve",
+        "rfef0912eve2"
       ]
     ],
     [
@@ -27503,6 +29877,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -27510,7 +29889,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -27914,10 +30295,22 @@
           "NBC",
           "free",
           "US"
+        ],
+        [
+          "Sky Sports Main Event",
+          "paid",
+          "GB"
+        ],
+        [
+          "Sky Sports NFL",
+          "paid",
+          "GB"
         ]
       ],
       [
-        "usnfl150712"
+        "usnfl150712",
+        "nfl0912eve",
+        "skynfl0912eve"
       ]
     ],
     [
@@ -28019,6 +30412,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -28026,7 +30424,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -28156,6 +30556,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -28163,7 +30568,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -28575,6 +30982,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -28584,7 +30996,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -28603,12 +31017,38 @@
           "FloBikes",
           "paid",
           "US"
+        ],
+        [
+          "VRT 1",
+          "free",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "NL"
+        ],
+        [
+          "Eurosport 1",
+          "paid",
+          "BE"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "BE"
+        ],
+        [
+          "VRT 1",
+          "free",
+          "BE"
         ]
       ],
       [
         "flo812n",
         "hof812n",
-        "hof2812n"
+        "hof2812n",
+        "cyc0912eve"
       ]
     ],
     [
@@ -28627,12 +31067,38 @@
           "FloBikes",
           "paid",
           "US"
+        ],
+        [
+          "VRT 1",
+          "free",
+          "NL"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "NL"
+        ],
+        [
+          "Eurosport 1",
+          "paid",
+          "BE"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "BE"
+        ],
+        [
+          "VRT 1",
+          "free",
+          "BE"
         ]
       ],
       [
         "flo812n",
         "hof812n",
-        "hof2812n"
+        "hof2812n",
+        "cyc0912eve"
       ]
     ],
     [
@@ -28950,6 +31416,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -28959,7 +31430,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -29013,6 +31486,24 @@
       [
         "hbl812n",
         "dyn812n"
+      ]
+    ],
+    [
+      "2026-12-22",
+      "16:00",
+      "Vôlei",
+      "Saforelle VOLSTAR",
+      "Neptunes de Nantes × Virtus Le Cannet",
+      [
+        [
+          "Sport en France",
+          "free",
+          "FR"
+        ]
+      ],
+      [
+        "lnv0912eve",
+        "sef0912eve"
       ]
     ],
     [
@@ -29387,6 +31878,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -29395,7 +31891,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
@@ -29454,13 +31952,24 @@
           "HBO Max",
           "paid",
           "NL"
+        ],
+        [
+          "Eurosport 1",
+          "paid",
+          "BE"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "BE"
         ]
       ],
       [
         "loen0912",
         "loenreg0912",
         "loentv0912",
-        "loenflo0912"
+        "loenflo0912",
+        "cyc0912eve"
       ]
     ],
     [
@@ -29519,13 +32028,24 @@
           "HBO Max",
           "paid",
           "NL"
+        ],
+        [
+          "Eurosport 1",
+          "paid",
+          "BE"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "BE"
         ]
       ],
       [
         "loen0912",
         "loenreg0912",
         "loentv0912",
-        "loenflo0912"
+        "loenflo0912",
+        "cyc0912eve"
       ]
     ],
     [
@@ -29789,6 +32309,11 @@
           "PDCTV",
           "paid",
           "FR"
+        ],
+        [
+          "Sky Sports Darts",
+          "paid",
+          "GB"
         ]
       ],
       [
@@ -29797,7 +32322,9 @@
         "dazndarts0912",
         "daznfree0912",
         "pdcworld0912",
-        "pdcvideo0912"
+        "pdcvideo0912",
+        "pdc0912eve",
+        "pdcsky0912eve"
       ]
     ],
     [
