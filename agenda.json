@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:12:19Z",
+  "updatedAt": "2026-12-10T21:07:45Z",
   "sources": {
     "ge": {
       "label": "ge — Agenda",
@@ -2016,6 +2016,166 @@
     "rtvelive1012pm": {
       "label": "RTVE — programação de transmissões em direto",
       "url": "https://www.rtve.es/play/teledeporte/directo/"
+    },
+    "wtt1012eve2": {
+      "label": "O Hoje — semifinal Calderano/Takahashi",
+      "url": "https://ohoje.com/2026/12/10/hugo-calderano-e-bruna-takahashi-enfrentam-chineses-na-semifinal-do-wtt-finals-nesta-madrugada-veja-onde-assistir/"
+    },
+    "caze1012eve2": {
+      "label": "CazéTV — programação de mesa",
+      "url": "https://www.agendacazetv.com.br/watch/81tQirofJkU"
+    },
+    "fpfmaria1012eve": {
+      "label": "FPF — tabela oficial Copa Maria Bonita",
+      "url": "https://www.fpf-pe.com.br/assets/uploads/179642447012.pdf?v=179647566832#page=1"
+    },
+    "maria1012eve": {
+      "label": "Maranhão Esportes — transmissões da Copa Maria Bonita",
+      "url": "https://www.maranhaoesportes.com/copa-maria-bonita-petrobras-divulga-tabela-oficial-de-jogos-da-edicao-2026/"
+    },
+    "gemundvol1012eve": {
+      "label": "ge — tabela Mundial de Clubes Feminino",
+      "url": "https://ge.globo.com/google/amp/sp/tem-esporte/volei/noticia/2026/12/08/mundial-de-clubes-de-volei-feminino-comeca-nesta-terca-veja-onde-assistir-aos-jogos.ghtml"
+    },
+    "mundvoltv1012eve": {
+      "label": "O Universo da TV — agenda de transmissões",
+      "url": "https://www.ouniversodatv.com/2026/12/sportv2-e-ge-tv-exibem-todos-os-jogos.html"
+    },
+    "vworld1012eve": {
+      "label": "Volleyball World — calendário",
+      "url": "https://www.volleyballworld.com/volleyball/competitions/club-world-championship-women/schedule"
+    },
+    "sportune1012eve": {
+      "label": "Sportune — agenda de jogos e canais",
+      "url": "https://sportune.com.br/jogos-de-hoje-na-tv"
+    },
+    "cbsnba1012eve": {
+      "label": "CBS Sports — NBA 10/12 (ET)",
+      "url": "https://www.cbssports.com/nba/schedule/20261210/"
+    },
+    "cbsnba1212eve": {
+      "label": "CBS Sports — NBA 12/12 (ET)",
+      "url": "https://www.cbssports.com/nba/schedule/20261212/"
+    },
+    "disney1012eve": {
+      "label": "Disney+ Brasil — ESPN em dezembro",
+      "url": "https://www.disneyplus.com/pt-br/explore/articles/unlocked-espn-games-disney-plus"
+    },
+    "magic1012eve": {
+      "label": "Orlando Magic — calendário NBA",
+      "url": "https://www.nba.com/magic/schedule?SeasonYear=2026-27"
+    },
+    "wolves1012eve": {
+      "label": "Minnesota Timberwolves — calendário NBA",
+      "url": "https://www.nba.com/timberwolves/schedule"
+    },
+    "nbasbugle1012eve": {
+      "label": "Sports Bugle — calendário NBA (ET)",
+      "url": "https://sportsbugle.com/nba/schedule?date=2026-12-14"
+    },
+    "sky2212eve": {
+      "label": "Sky Sports — calendário e canais 21–22/12",
+      "url": "https://www.skysports.com/watch/liveonsky/more/football/20261221"
+    },
+    "skynfl1012eve": {
+      "label": "Sky Deutschland — programação NFL",
+      "url": "https://sport.sky.de/nfl/spielplan-ergebnisse"
+    },
+    "f41012eve": {
+      "label": "Tomada de Tempo — F4 Brasil Interlagos",
+      "url": "https://www.tomadadetempo.com.br/2026/12/10/f4-brasil-programacao-horarios-e-transmissao-interlagos-final-2026/"
+    },
+    "gpF41012eve": {
+      "label": "Grande Prêmio — programação Interlagos",
+      "url": "https://grandepremio.com/br/stock-car/final-da-stock-car-em-interlagos-veja-a-programacao-de-11-a-13-de-dezembro/"
+    },
+    "tur1012eve": {
+      "label": "Tomada de Tempo — Turismo Nacional",
+      "url": "https://www.tomadadetempo.com.br/2026/12/10/turismo-nacional-programacao-horarios-e-transmissao-interlagos-final-2026/"
+    },
+    "mot1012eve": {
+      "label": "Motorsport.com — programação Interlagos",
+      "url": "https://br-uol-proxy.motorsport.com/stockcar-br/news/stock-car-confira-horarios-e-como-assistir-a-final-em-interlagos-com-turismo-nacional-stock-light-e/10881860/"
+    },
+    "vsports1012eve": {
+      "label": "VSPORTS — agenda Portugal",
+      "url": "https://vsports.pt/vsports/agenda/"
+    },
+    "fotmobpt1012eve": {
+      "label": "FotMob Portugal — Sport TV 1",
+      "url": "https://www.fotmob.com/pt-PT/tv-guide/pt/sport-tv-1"
+    },
+    "diaPT1012eve": {
+      "label": "Dia de Jogo — canais portugueses",
+      "url": "https://diadejogo.pt/onde-da-a-bola"
+    },
+    "chaves1012eve": {
+      "label": "Liga Portugal — GD Chaves × Porto B",
+      "url": "https://www.ligaportugal.pt/match/20262027/ligaportugalmeusuper/14/3"
+    },
+    "rugfr1012eve": {
+      "label": "Rugby Scope — programação Pro D2",
+      "url": "https://www.rugbyscope.fr/matchs/?date=2026-12-11"
+    },
+    "lnr1012eve": {
+      "label": "LNR — calendário e canais Pro D2",
+      "url": "https://prod2.lnr.fr/calendrier-et-resultats"
+    },
+    "rtve1112eve": {
+      "label": "RTVE — grade Teledeporte sexta",
+      "url": "https://www.rtve.es/tve/b/teledeporte/modulos/tdp_table_parrilla.php?dia=viernes"
+    },
+    "vall1012eve": {
+      "label": "Atlético Valladolid — calendário oficial",
+      "url": "https://www.atleticovalladolid.es/calendario"
+    },
+    "asobal1012eve": {
+      "label": "PartidosTV — Liga Asobal",
+      "url": "https://www.partidostv.com/competiciones/liga-asobal"
+    },
+    "asobalcal1012eve": {
+      "label": "MiBalonmano — calendário ASOBAL",
+      "url": "https://www.mibalonmano.com/liga/liga-asobal/26-27/calendario"
+    },
+    "fifau171012eve": {
+      "label": "FIFA — horário da final Sub-17",
+      "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/match-schedule-revealed"
+    },
+    "fifau17result1012eve": {
+      "label": "FIFA — Espanha classificada",
+      "url": "https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/semi-final-round-up-doha"
+    },
+    "tvu171012eve": {
+      "label": "Fútbol en la TV — final Sub-17",
+      "url": "https://www.futbolenlatv.es/competicion/mundial-sub-17"
+    },
+    "stancx1012eve": {
+      "label": "Stan Sport — agenda UCI Cyclo-cross Austrália",
+      "url": "https://www.stan.com.au/watch/sport/cycling/uci-cyclo-cross-world-cup"
+    },
+    "uciglas1012eve": {
+      "label": "UCI Cyclo-cross — Glasgow horários locais",
+      "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/glasgow"
+    },
+    "waw1012eve": {
+      "label": "Palexpo — despedida Stan Wawrinka",
+      "url": "https://www.palexpo.ch/en/evenement/one-last-backhand-stan-wawrinkas-farewell-night-en/"
+    },
+    "wawticket1012eve": {
+      "label": "Ticketmeo — programa oficial da despedida",
+      "url": "https://www.ticketmeo.com/e/ONE-LAST-BACKHAND---Stan-Wawrinka%27s-farewell-night-3311/4259"
+    },
+    "wheretennis1012eve": {
+      "label": "Where's The Match — Sky Sports Tennis",
+      "url": "https://www.wheresthematch.com/live-tennis-on-tv/"
+    },
+    "oasportwinter1012eve": {
+      "label": "OA Sport — calendário esportes de inverno",
+      "url": "https://www.oasport.it/2026/12/calendario-sport-invernali-orari-settimana-7-13-dicembre-tv-streaming/amp/"
+    },
+    "skydeplan1012eve": {
+      "label": "Sky Deutschland — calendário NFL 17–20/12",
+      "url": "https://www.sky.de/sport/nfl/sendeplan"
     }
   },
   "rows": [
@@ -2244,6 +2404,40 @@
       "2026-12-06",
       "11:00",
       "Futebol",
+      "Liga Portugal 2",
+      "Vizela × Farense",
+      [
+        [
+          "Sport TV+",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "ptliga1080712"
+      ]
+    ],
+    [
+      "2026-12-06",
+      "11:00",
+      "Futebol",
+      "Ligue 1",
+      "Troyes × Lyon",
+      [
+        [
+          "Ligue 1+",
+          "paid",
+          "FR"
+        ]
+      ],
+      [
+        "frligue0612"
+      ]
+    ],
+    [
+      "2026-12-06",
+      "11:00",
+      "Futebol",
       "Premier League",
       "Everton × Fulham",
       [
@@ -2255,30 +2449,6 @@
       ],
       [
         "gbtoday0612"
-      ]
-    ],
-    [
-      "2026-12-06",
-      "11:00",
-      "Futebol",
-      "Serie A",
-      "Lazio × Atalanta",
-      [
-        [
-          "Sport TV 4",
-          "paid",
-          "PT"
-        ],
-        [
-          "DAZN",
-          "paid",
-          "IT"
-        ]
-      ],
-      [
-        "ptonde0612",
-        "itserieall0612",
-        "itserie0612"
       ]
     ],
     [
@@ -2308,34 +2478,24 @@
       "2026-12-06",
       "11:00",
       "Futebol",
-      "Ligue 1",
-      "Troyes × Lyon",
+      "Serie A",
+      "Lazio × Atalanta",
       [
         [
-          "Ligue 1+",
-          "paid",
-          "FR"
-        ]
-      ],
-      [
-        "frligue0612"
-      ]
-    ],
-    [
-      "2026-12-06",
-      "11:00",
-      "Futebol",
-      "Liga Portugal 2",
-      "Vizela × Farense",
-      [
-        [
-          "Sport TV+",
+          "Sport TV 4",
           "paid",
           "PT"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "IT"
         ]
       ],
       [
-        "ptliga1080712"
+        "ptonde0612",
+        "itserieall0612",
+        "itserie0612"
       ]
     ],
     [
@@ -2375,23 +2535,6 @@
       ],
       [
         "gbguide0612"
-      ]
-    ],
-    [
-      "2026-12-06",
-      "11:30",
-      "Futebol",
-      "FA Cup",
-      "AFC Fylde × Luton",
-      [
-        [
-          "TNT Sports 1",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbtoday0612"
       ]
     ],
     [
@@ -2438,6 +2581,23 @@
     [
       "2026-12-06",
       "11:30",
+      "Futebol",
+      "FA Cup",
+      "AFC Fylde × Luton",
+      [
+        [
+          "TNT Sports 1",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbtoday0612"
+      ]
+    ],
+    [
+      "2026-12-06",
+      "11:30",
       "Handebol",
       "EHF Euro feminino",
       "Suécia × Eslováquia",
@@ -2478,29 +2638,6 @@
       "2026-12-06",
       "12:15",
       "Futebol",
-      "LaLiga",
-      "Athletic Bilbao × Real Madrid",
-      [
-        [
-          "DAZN 2",
-          "paid",
-          "PT"
-        ],
-        [
-          "Movistar LaLiga",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "ptonde0612",
-        "esmov0612"
-      ]
-    ],
-    [
-      "2026-12-06",
-      "12:15",
-      "Futebol",
       "FA Cup",
       "Crewe Alexandra × Plymouth Argyle",
       [
@@ -2518,6 +2655,29 @@
       [
         "footballgb",
         "fotmobgb"
+      ]
+    ],
+    [
+      "2026-12-06",
+      "12:15",
+      "Futebol",
+      "LaLiga",
+      "Athletic Bilbao × Real Madrid",
+      [
+        [
+          "DAZN 2",
+          "paid",
+          "PT"
+        ],
+        [
+          "Movistar LaLiga",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "ptonde0612",
+        "esmov0612"
       ]
     ],
     [
@@ -2708,6 +2868,23 @@
       "2026-12-06",
       "14:30",
       "Futebol",
+      "FA Cup",
+      "Plymouth Parkway × Barnet",
+      [
+        [
+          "TNT Sports 1",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbtoday0612"
+      ]
+    ],
+    [
+      "2026-12-06",
+      "14:30",
+      "Futebol",
       "LaLiga",
       "Getafe × Valencia",
       [
@@ -2743,19 +2920,19 @@
     ],
     [
       "2026-12-06",
-      "14:30",
+      "15:00",
       "Futebol",
-      "FA Cup",
-      "Plymouth Parkway × Barnet",
+      "Liga Portugal",
+      "Estoril × Vitória SC",
       [
         [
-          "TNT Sports 1",
+          "Sport TV 2",
           "paid",
-          "GB"
+          "PT"
         ]
       ],
       [
-        "gbtoday0612"
+        "ptliga107"
       ]
     ],
     [
@@ -2773,23 +2950,6 @@
       ],
       [
         "ptliga1080712"
-      ]
-    ],
-    [
-      "2026-12-06",
-      "15:00",
-      "Futebol",
-      "Liga Portugal",
-      "Estoril × Vitória SC",
-      [
-        [
-          "Sport TV 2",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "ptliga107"
       ]
     ],
     [
@@ -3519,23 +3679,6 @@
       "2026-12-07",
       "08:00",
       "Futebol",
-      "Primera Federación",
-      "Atlético Madrid B × Rayo Majadahonda",
-      [
-        [
-          "FanPlay TV",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "espt0712"
-      ]
-    ],
-    [
-      "2026-12-07",
-      "08:00",
-      "Futebol",
       "Campeonato Ucraniano",
       "Veres Rivne × Livyi Bereg",
       [
@@ -3564,6 +3707,23 @@
       ],
       [
         "brmaia0712"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "08:00",
+      "Futebol",
+      "Primera Federación",
+      "Atlético Madrid B × Rayo Majadahonda",
+      [
+        [
+          "FanPlay TV",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "espt0712"
       ]
     ],
     [
@@ -3640,23 +3800,6 @@
       "2026-12-07",
       "11:00",
       "Futebol",
-      "Primavera 1",
-      "Cesena Sub-19 × Juventus Sub-19",
-      [
-        [
-          "Sportitalia",
-          "free",
-          "IT"
-        ]
-      ],
-      [
-        "itmedia0712pm"
-      ]
-    ],
-    [
-      "2026-12-07",
-      "11:00",
-      "Futebol",
       "Copa do Mundo Sub-17",
       "Itália Sub-17 × Brasil Sub-17",
       [
@@ -3685,6 +3828,23 @@
     [
       "2026-12-07",
       "11:00",
+      "Futebol",
+      "Primavera 1",
+      "Cesena Sub-19 × Juventus Sub-19",
+      [
+        [
+          "Sportitalia",
+          "free",
+          "IT"
+        ]
+      ],
+      [
+        "itmedia0712pm"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "11:00",
       "Xadrez",
       "Mundial FIDE",
       "Gukesh × Sindarov — partida 11",
@@ -3703,23 +3863,6 @@
       "2026-12-07",
       "12:00",
       "Futebol",
-      "Primera Federación",
-      "Mérida × Zamora",
-      [
-        [
-          "DAZN",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "espt0712"
-      ]
-    ],
-    [
-      "2026-12-07",
-      "12:00",
-      "Futebol",
       "Campeonato Albanês",
       "Skënderbeu × Teuta",
       [
@@ -3731,6 +3874,23 @@
       ],
       [
         "brmaia0712"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "12:00",
+      "Futebol",
+      "Primera Federación",
+      "Mérida × Zamora",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "espt0712"
       ]
     ],
     [
@@ -3800,24 +3960,6 @@
       "2026-12-07",
       "13:00",
       "Futebol",
-      "Futebol asiático",
-      "Al Qadsiah × Al Shamal",
-      [
-        [
-          "Disney+",
-          "paid",
-          "BR"
-        ]
-      ],
-      [
-        "goal07",
-        "futebol07"
-      ]
-    ],
-    [
-      "2026-12-07",
-      "13:00",
-      "Futebol",
       "AFC Champions League Elite",
       "Al Wasl × Al Ittihad",
       [
@@ -3853,6 +3995,24 @@
       ],
       [
         "espt0712"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "13:00",
+      "Futebol",
+      "Futebol asiático",
+      "Al Qadsiah × Al Shamal",
+      [
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "futebol07"
       ]
     ],
     [
@@ -3953,23 +4113,6 @@
       "2026-12-07",
       "14:30",
       "Futebol",
-      "Segunda División",
-      "Córdoba × Las Palmas",
-      [
-        [
-          "LaLiga TV Multi 2",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "espt0712"
-      ]
-    ],
-    [
-      "2026-12-07",
-      "14:30",
-      "Futebol",
       "Campeonato Albanês",
       "Dinamo City × Vllaznia",
       [
@@ -3981,6 +4124,23 @@
       ],
       [
         "brmaia0712"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "14:30",
+      "Futebol",
+      "Segunda División",
+      "Córdoba × Las Palmas",
+      [
+        [
+          "LaLiga TV Multi 2",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "espt0712"
       ]
     ],
     [
@@ -4100,35 +4260,6 @@
       "2026-12-07",
       "15:15",
       "Futebol",
-      "Futebol asiático",
-      "Al Hilal × Al Ain",
-      [
-        [
-          "ESPN 4",
-          "paid",
-          "BR"
-        ],
-        [
-          "Disney+",
-          "paid",
-          "BR"
-        ],
-        [
-          "Canal 11",
-          "unknown",
-          "PT"
-        ]
-      ],
-      [
-        "goal07",
-        "futebol07",
-        "ptonde0712pm"
-      ]
-    ],
-    [
-      "2026-12-07",
-      "15:15",
-      "Futebol",
       "AFC Champions League Elite",
       "Al Sadd × Air Force SC",
       [
@@ -4159,6 +4290,35 @@
       [
         "goal07",
         "futebol07"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "15:15",
+      "Futebol",
+      "Futebol asiático",
+      "Al Hilal × Al Ain",
+      [
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ],
+        [
+          "Canal 11",
+          "unknown",
+          "PT"
+        ]
+      ],
+      [
+        "goal07",
+        "futebol07",
+        "ptonde0712pm"
       ]
     ],
     [
@@ -4423,29 +4583,6 @@
       "2026-12-07",
       "17:00",
       "Futebol",
-      "Scottish Premiership",
-      "Hibernian × Rangers",
-      [
-        [
-          "Sky Sports Football",
-          "unknown",
-          "GB"
-        ],
-        [
-          "Canal GOL Brasil (YouTube)",
-          "free",
-          "BR"
-        ]
-      ],
-      [
-        "footballgb",
-        "brmaia0712"
-      ]
-    ],
-    [
-      "2026-12-07",
-      "17:00",
-      "Futebol",
       "LaLiga",
       "Sevilla × Málaga",
       [
@@ -4488,6 +4625,29 @@
         "esmov0612",
         "usguide0712",
         "itmedia0712pm"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "17:00",
+      "Futebol",
+      "Scottish Premiership",
+      "Hibernian × Rangers",
+      [
+        [
+          "Sky Sports Football",
+          "unknown",
+          "GB"
+        ],
+        [
+          "Canal GOL Brasil (YouTube)",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "footballgb",
+        "brmaia0712"
       ]
     ],
     [
@@ -4621,40 +4781,6 @@
       "2026-12-07",
       "21:00",
       "Basquete",
-      "NCAA",
-      "Indiana Hoosiers × Iowa Hawkeyes",
-      [
-        [
-          "FS1",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "uswatch0612"
-      ]
-    ],
-    [
-      "2026-12-07",
-      "21:00",
-      "Basquete",
-      "NCAA feminino",
-      "Maryland Terrapins × Lehigh Mountain Hawks",
-      [
-        [
-          "B1G+",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "uswatch0612"
-      ]
-    ],
-    [
-      "2026-12-07",
-      "21:00",
-      "Basquete",
       "NBA",
       "Miami Heat × Indiana Pacers",
       [
@@ -4684,6 +4810,40 @@
         "usww0712",
         "itmedia0712pm",
         "espnbr0712e"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "21:00",
+      "Basquete",
+      "NCAA",
+      "Indiana Hoosiers × Iowa Hawkeyes",
+      [
+        [
+          "FS1",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "uswatch0612"
+      ]
+    ],
+    [
+      "2026-12-07",
+      "21:00",
+      "Basquete",
+      "NCAA feminino",
+      "Maryland Terrapins × Lehigh Mountain Hawks",
+      [
+        [
+          "B1G+",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "uswatch0612"
       ]
     ],
     [
@@ -5212,23 +5372,6 @@
       "2026-12-08",
       "12:00",
       "Futebol",
-      "Liga F",
-      "Atlético Madrid Feminino × Costa Adeje Tenerife",
-      [
-        [
-          "DAZN",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "espt0712"
-      ]
-    ],
-    [
-      "2026-12-08",
-      "12:00",
-      "Futebol",
       "Coppa Italia Serie C",
       "Campobasso × Spezia",
       [
@@ -5240,6 +5383,23 @@
       ],
       [
         "it0712e"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "12:00",
+      "Futebol",
+      "Liga F",
+      "Atlético Madrid Feminino × Costa Adeje Tenerife",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "espt0712"
       ]
     ],
     [
@@ -5818,6 +5978,30 @@
       "2026-12-08",
       "16:30",
       "Handebol",
+      "EHF Euro feminino",
+      "Sérvia × Suécia",
+      [
+        [
+          "ARD Mediathek",
+          "free",
+          "DE"
+        ],
+        [
+          "beIN Sports",
+          "paid",
+          "FR"
+        ]
+      ],
+      [
+        "dehand0612",
+        "frh0712pm",
+        "ehf0712pm"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "16:30",
+      "Handebol",
       "Europeu feminino de handebol",
       "Croácia × Países Baixos",
       [
@@ -5835,30 +6019,6 @@
       [
         "dehball0712",
         "dehballcal0712",
-        "frh0712pm",
-        "ehf0712pm"
-      ]
-    ],
-    [
-      "2026-12-08",
-      "16:30",
-      "Handebol",
-      "EHF Euro feminino",
-      "Sérvia × Suécia",
-      [
-        [
-          "ARD Mediathek",
-          "free",
-          "DE"
-        ],
-        [
-          "beIN Sports",
-          "paid",
-          "FR"
-        ]
-      ],
-      [
-        "dehand0612",
         "frh0712pm",
         "ehf0712pm"
       ]
@@ -5992,6 +6152,46 @@
       ],
       [
         "footballgb"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "17:00",
+      "Futebol",
+      "Championship",
+      "Birmingham City × Watford",
+      [
+        [
+          "Sky Sports+",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "footballgb"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "17:00",
+      "Futebol",
+      "Championship",
+      "West Ham United × Middlesbrough",
+      [
+        [
+          "Sky Sports Main Event",
+          "unknown",
+          "GB"
+        ],
+        [
+          "ESPN",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "footballgb",
+        "bronde0812"
       ]
     ],
     [
@@ -6213,23 +6413,6 @@
       "2026-12-08",
       "17:00",
       "Futebol",
-      "Championship",
-      "Birmingham City × Watford",
-      [
-        [
-          "Sky Sports+",
-          "unknown",
-          "GB"
-        ]
-      ],
-      [
-        "footballgb"
-      ]
-    ],
-    [
-      "2026-12-08",
-      "17:00",
-      "Futebol",
       "UEFA Champions League",
       "Manchester United × RB Leipzig",
       [
@@ -6375,29 +6558,6 @@
     [
       "2026-12-08",
       "17:00",
-      "Futebol",
-      "Championship",
-      "West Ham United × Middlesbrough",
-      [
-        [
-          "Sky Sports Main Event",
-          "unknown",
-          "GB"
-        ],
-        [
-          "ESPN",
-          "paid",
-          "BR"
-        ]
-      ],
-      [
-        "footballgb",
-        "bronde0812"
-      ]
-    ],
-    [
-      "2026-12-08",
-      "17:00",
       "Vôlei",
       "Mundial de Clubes Feminino",
       "Sesi Bauru × Al Ahly",
@@ -6444,6 +6604,23 @@
       "2026-12-08",
       "18:30",
       "Vôlei",
+      "Superliga Feminina",
+      "Mackenzie × Pinheiros",
+      [
+        [
+          "ge TV",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "cbvf0712e"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "18:30",
+      "Vôlei",
       "Superliga Masculina",
       "Guarulhos × Norde Vôlei",
       [
@@ -6456,23 +6633,6 @@
       [
         "cbvsuper0712pm",
         "deveneta0712pm"
-      ]
-    ],
-    [
-      "2026-12-08",
-      "18:30",
-      "Vôlei",
-      "Superliga Feminina",
-      "Mackenzie × Pinheiros",
-      [
-        [
-          "ge TV",
-          "free",
-          "BR"
-        ]
-      ],
-      [
-        "cbvf0712e"
       ]
     ],
     [
@@ -6618,23 +6778,6 @@
       "2026-12-08",
       "21:00",
       "Basquete",
-      "NCAA Division I Masculina",
-      "Bethune-Cookman × Virginia",
-      [
-        [
-          "ACC Network",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "acc812n"
-      ]
-    ],
-    [
-      "2026-12-08",
-      "21:00",
-      "Basquete",
       "NCAA Division I Feminina",
       "NC Central Feminino × Tennessee Feminino",
       [
@@ -6646,6 +6789,23 @@
       ],
       [
         "uswomen812"
+      ]
+    ],
+    [
+      "2026-12-08",
+      "21:00",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "Bethune-Cookman × Virginia",
+      [
+        [
+          "ACC Network",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "acc812n"
       ]
     ],
     [
@@ -7283,6 +7443,23 @@
       "2026-12-09",
       "14:00",
       "Basquete",
+      "Basketball Champions League",
+      "Trabzonspor × Rytas Vilnius",
+      [
+        [
+          "DAZN",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "it0912sl"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "14:00",
+      "Basquete",
       "EuroCup",
       "Lietkabelis × BC Roma",
       [
@@ -7300,52 +7477,6 @@
       [
         "itvir0712",
         "itmedia812"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "14:00",
-      "Basquete",
-      "Basketball Champions League",
-      "Trabzonspor × Rytas Vilnius",
-      [
-        [
-          "DAZN",
-          "unknown",
-          "IT"
-        ]
-      ],
-      [
-        "it0912sl"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "14:00",
-      "Futebol",
-      "Liga F",
-      "Deportivo Abanca × Real Sociedad Feminino",
-      [
-        [
-          "Teledeporte",
-          "free",
-          "ES"
-        ],
-        [
-          "RTVE Play",
-          "free",
-          "ES"
-        ],
-        [
-          "DAZN",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "espt0712",
-        "rtve0712pm",
-        "ligaf0912j13"
       ]
     ],
     [
@@ -7402,6 +7533,35 @@
         "palgame812",
         "itmedia812",
         "bein0912eve"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "14:00",
+      "Futebol",
+      "Liga F",
+      "Deportivo Abanca × Real Sociedad Feminino",
+      [
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "espt0712",
+        "rtve0712pm",
+        "ligaf0912j13"
       ]
     ],
     [
@@ -7608,6 +7768,28 @@
       "2026-12-09",
       "15:00",
       "Basquete",
+      "EuroCup",
+      "Śląsk Wrocław × Trento",
+      [
+        [
+          "Sky Sport 259",
+          "paid",
+          "IT"
+        ],
+        [
+          "NOW",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "itmedia812"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "15:00",
+      "Basquete",
       "La Boulangère Wonderligue",
       "Chartres × La Tronche Meylan",
       [
@@ -7648,28 +7830,6 @@
       ],
       [
         "feb0912j11"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "15:00",
-      "Basquete",
-      "EuroCup",
-      "Śląsk Wrocław × Trento",
-      [
-        [
-          "Sky Sport 259",
-          "paid",
-          "IT"
-        ],
-        [
-          "NOW",
-          "paid",
-          "IT"
-        ]
-      ],
-      [
-        "itmedia812"
       ]
     ],
     [
@@ -7929,56 +8089,17 @@
       "2026-12-09",
       "16:00",
       "Basquete",
-      "Liga Feminina Endesa",
-      "Hozono Global Jairis × Impulso 360",
+      "Basketball Champions League",
+      "Nanterre × Sabah",
       [
         [
-          "Teledeporte",
-          "free",
-          "ES"
-        ],
-        [
-          "RTVE Play",
-          "free",
-          "ES"
-        ],
-        [
-          "Movistar Plus+",
-          "paid",
-          "ES"
-        ],
-        [
-          "Siroko TV",
+          "DAZN",
           "unknown",
-          "ES"
+          "IT"
         ]
       ],
       [
-        "rtve0712pm",
-        "feb0912j11"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "16:00",
-      "Basquete",
-      "FIBA Europe Cup",
-      "KK Split × Gladiators Trier",
-      [
-        [
-          "SWR Sport",
-          "free",
-          "DE"
-        ],
-        [
-          "SWR Sport (YouTube)",
-          "free",
-          "DE"
-        ]
-      ],
-      [
-        "debas0712pm",
-        "split0712pm"
+        "it0912sl"
       ]
     ],
     [
@@ -7986,7 +8107,7 @@
       "16:00",
       "Basquete",
       "Basketball Champions League",
-      "Nanterre × Sabah",
+      "Varese × Bamberg",
       [
         [
           "DAZN",
@@ -8025,17 +8146,115 @@
       "2026-12-09",
       "16:00",
       "Basquete",
-      "Basketball Champions League",
-      "Varese × Bamberg",
+      "FIBA Europe Cup",
+      "KK Split × Gladiators Trier",
       [
         [
-          "DAZN",
-          "unknown",
-          "IT"
+          "SWR Sport",
+          "free",
+          "DE"
+        ],
+        [
+          "SWR Sport (YouTube)",
+          "free",
+          "DE"
         ]
       ],
       [
-        "it0912sl"
+        "debas0712pm",
+        "split0712pm"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "16:00",
+      "Basquete",
+      "Liga Feminina Endesa",
+      "Hozono Global Jairis × Impulso 360",
+      [
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
+        ],
+        [
+          "Movistar Plus+",
+          "paid",
+          "ES"
+        ],
+        [
+          "Siroko TV",
+          "unknown",
+          "ES"
+        ]
+      ],
+      [
+        "rtve0712pm",
+        "feb0912j11"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "16:00",
+      "Futebol",
+      "LaLiga",
+      "Rayo Vallecano × Athletic Bilbao",
+      [
+        [
+          "DAZN 2",
+          "paid",
+          "PT"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "DE"
+        ],
+        [
+          "DAZN LaLiga",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "ptbola0612",
+        "ptmob0612",
+        "defootball0612",
+        "espt0712"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "16:00",
+      "Futebol",
+      "Liga F",
+      "Sevilla Feminino × Granada Feminino",
+      [
+        [
+          "RTVE Play",
+          "free",
+          "ES"
+        ],
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "espt0712",
+        "rtve0712pm",
+        "ligaf0912j13"
       ]
     ],
     [
@@ -8154,65 +8373,6 @@
         "itmedia812",
         "itcal812",
         "br0912g"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "16:00",
-      "Futebol",
-      "LaLiga",
-      "Rayo Vallecano × Athletic Bilbao",
-      [
-        [
-          "DAZN 2",
-          "paid",
-          "PT"
-        ],
-        [
-          "DAZN",
-          "paid",
-          "DE"
-        ],
-        [
-          "DAZN LaLiga",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "ptbola0612",
-        "ptmob0612",
-        "defootball0612",
-        "espt0712"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "16:00",
-      "Futebol",
-      "Liga F",
-      "Sevilla Feminino × Granada Feminino",
-      [
-        [
-          "RTVE Play",
-          "free",
-          "ES"
-        ],
-        [
-          "Teledeporte",
-          "free",
-          "ES"
-        ],
-        [
-          "DAZN",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "espt0712",
-        "rtve0712pm",
-        "ligaf0912j13"
       ]
     ],
     [
@@ -8355,23 +8515,6 @@
       "2026-12-09",
       "16:30",
       "Basquete",
-      "La Boulangère Wonderligue",
-      "Landerneau × Bourges",
-      [
-        [
-          "Sport en France",
-          "free",
-          "FR"
-        ]
-      ],
-      [
-        "ffbb0912"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "16:30",
-      "Basquete",
       "EuroCup",
       "Maxima Roma × Türk Telekom",
       [
@@ -8388,6 +8531,23 @@
       ],
       [
         "itmedia812"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "16:30",
+      "Basquete",
+      "La Boulangère Wonderligue",
+      "Landerneau × Bourges",
+      [
+        [
+          "Sport en France",
+          "free",
+          "FR"
+        ]
+      ],
+      [
+        "ffbb0912"
       ]
     ],
     [
@@ -8417,6 +8577,52 @@
         "dehand0612",
         "frhand0612",
         "rtp0912h"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "16:30",
+      "Vôlei",
+      "CEV Champions League",
+      "Perugia × Bucareste",
+      [
+        [
+          "Sky Sport Arena",
+          "paid",
+          "IT"
+        ],
+        [
+          "DAZN",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "itvir0712",
+        "it0912sl"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "16:30",
+      "Vôlei",
+      "CEV Champions League",
+      "Verona × Tours",
+      [
+        [
+          "Sky Sport Max",
+          "paid",
+          "IT"
+        ],
+        [
+          "DAZN",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "itvir0712",
+        "it0912sl"
       ]
     ],
     [
@@ -8512,29 +8718,6 @@
       "2026-12-09",
       "16:30",
       "Vôlei",
-      "CEV Champions League",
-      "Perugia × Bucareste",
-      [
-        [
-          "Sky Sport Arena",
-          "paid",
-          "IT"
-        ],
-        [
-          "DAZN",
-          "unknown",
-          "IT"
-        ]
-      ],
-      [
-        "itvir0712",
-        "it0912sl"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "16:30",
-      "Vôlei",
       "Serie A1 Feminina",
       "Scandicci × Talmassons",
       [
@@ -8567,29 +8750,6 @@
     ],
     [
       "2026-12-09",
-      "16:30",
-      "Vôlei",
-      "CEV Champions League",
-      "Verona × Tours",
-      [
-        [
-          "Sky Sport Max",
-          "paid",
-          "IT"
-        ],
-        [
-          "DAZN",
-          "unknown",
-          "IT"
-        ]
-      ],
-      [
-        "itvir0712",
-        "it0912sl"
-      ]
-    ],
-    [
-      "2026-12-09",
       "17:00",
       "Basquete",
       "Liga Feminina Endesa",
@@ -8598,6 +8758,55 @@
         [
           "Movistar Plus+",
           "paid",
+          "ES"
+        ],
+        [
+          "Siroko TV",
+          "unknown",
+          "ES"
+        ]
+      ],
+      [
+        "feb0912j11"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "17:00",
+      "Basquete",
+      "Liga Feminina Endesa",
+      "Durán Maquinaria Ensino × Innova-TSN Leganés",
+      [
+        [
+          "Movistar Plus+",
+          "paid",
+          "ES"
+        ],
+        [
+          "Siroko TV",
+          "unknown",
+          "ES"
+        ]
+      ],
+      [
+        "feb0912j11"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "17:00",
+      "Basquete",
+      "Liga Feminina Endesa",
+      "Movistar Estudiantes × Celta Femxa Zorka",
+      [
+        [
+          "Movistar Plus+",
+          "paid",
+          "ES"
+        ],
+        [
+          "Aragón TV",
+          "unknown",
           "ES"
         ],
         [
@@ -8632,28 +8841,6 @@
       "2026-12-09",
       "17:00",
       "Basquete",
-      "Liga Feminina Endesa",
-      "Durán Maquinaria Ensino × Innova-TSN Leganés",
-      [
-        [
-          "Movistar Plus+",
-          "paid",
-          "ES"
-        ],
-        [
-          "Siroko TV",
-          "unknown",
-          "ES"
-        ]
-      ],
-      [
-        "feb0912j11"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "17:00",
-      "Basquete",
       "Serie A1 Feminina",
       "Livorno × Broni",
       [
@@ -8671,28 +8858,24 @@
     [
       "2026-12-09",
       "17:00",
-      "Basquete",
-      "Liga Feminina Endesa",
-      "Movistar Estudiantes × Celta Femxa Zorka",
+      "Futebol",
+      "Championship",
+      "Southampton × Burnley",
       [
         [
-          "Movistar Plus+",
+          "ESPN",
           "paid",
-          "ES"
+          "BR"
         ],
         [
-          "Aragón TV",
-          "unknown",
-          "ES"
-        ],
-        [
-          "Siroko TV",
-          "unknown",
-          "ES"
+          "Sky Sports",
+          "paid",
+          "GB"
         ]
       ],
       [
-        "feb0912j11"
+        "bronde0912",
+        "skyefl812e"
       ]
     ],
     [
@@ -8705,6 +8888,40 @@
         [
           "IB3",
           "free",
+          "ES"
+        ]
+      ],
+      [
+        "espt0712"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "17:00",
+      "Futebol",
+      "Segunda División",
+      "Castellón × Eibar",
+      [
+        [
+          "LaLiga TV Multi 4",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "espt0712"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "17:00",
+      "Futebol",
+      "Segunda División",
+      "Granada × Tenerife",
+      [
+        [
+          "LaLiga TV Multi 3",
+          "paid",
           "ES"
         ]
       ],
@@ -8827,40 +9044,6 @@
         "frcl0712",
         "itvir0712",
         "dfb0912eve"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "17:00",
-      "Futebol",
-      "Segunda División",
-      "Castellón × Eibar",
-      [
-        [
-          "LaLiga TV Multi 4",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "espt0712"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "17:00",
-      "Futebol",
-      "Segunda División",
-      "Granada × Tenerife",
-      [
-        [
-          "LaLiga TV Multi 3",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "espt0712"
       ]
     ],
     [
@@ -9104,29 +9287,6 @@
         "itmedia812",
         "br0912g",
         "br0912oa"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "17:00",
-      "Futebol",
-      "Championship",
-      "Southampton × Burnley",
-      [
-        [
-          "ESPN",
-          "paid",
-          "BR"
-        ],
-        [
-          "Sky Sports",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "bronde0912",
-        "skyefl812e"
       ]
     ],
     [
@@ -9462,41 +9622,6 @@
       "2026-12-09",
       "21:00",
       "Basquete",
-      "NCAA Division I Masculina",
-      "Citadel × Georgia Tech",
-      [
-        [
-          "ACC Network",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "acc812n"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "21:00",
-      "Basquete",
-      "NCAA Division I Masculina",
-      "Coastal Carolina × East Carolina",
-      [
-        [
-          "ESPNU",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "sf0912tv",
-        "deseret0912tv"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "21:00",
-      "Basquete",
       "NCAA Division I Feminina",
       "SIUE Feminino × Oklahoma Feminino",
       [
@@ -9531,6 +9656,41 @@
       [
         "uswomen812",
         "gf0912m"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "21:00",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "Citadel × Georgia Tech",
+      [
+        [
+          "ACC Network",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "acc812n"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "21:00",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "Coastal Carolina × East Carolina",
+      [
+        [
+          "ESPNU",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "sf0912tv",
+        "deseret0912tv"
       ]
     ],
     [
@@ -9689,23 +9849,6 @@
       "2026-12-09",
       "23:00",
       "Basquete",
-      "NCAA Division I Masculina",
-      "Incarnate Word × Gonzaga",
-      [
-        [
-          "KUCW",
-          "unknown",
-          "US"
-        ]
-      ],
-      [
-        "deseret0912tv"
-      ]
-    ],
-    [
-      "2026-12-09",
-      "23:00",
-      "Basquete",
       "NCAA Division I Feminina",
       "Louisville Feminino × Kentucky Feminino",
       [
@@ -9717,6 +9860,23 @@
       ],
       [
         "uswomen812"
+      ]
+    ],
+    [
+      "2026-12-09",
+      "23:00",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "Incarnate Word × Gonzaga",
+      [
+        [
+          "KUCW",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "deseret0912tv"
       ]
     ],
     [
@@ -10677,6 +10837,31 @@
       "2026-12-10",
       "12:00",
       "Futebol",
+      "Campeonato Egípcio",
+      "Petrojet × Pyramids",
+      [
+        [
+          "Link Alviverde (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "On Sport Max",
+          "unknown",
+          "EG"
+        ]
+      ],
+      [
+        "gf1012am",
+        "oficina1012pm",
+        "egypt1012pm",
+        "jadwal1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "12:00",
+      "Futebol",
       "Copa do Mundo Sub-17",
       "França × Itália",
       [
@@ -10706,31 +10891,6 @@
         "fifa1012am",
         "figc1012am",
         "rtvelive1012pm"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "12:00",
-      "Futebol",
-      "Campeonato Egípcio",
-      "Petrojet × Pyramids",
-      [
-        [
-          "Link Alviverde (YouTube)",
-          "free",
-          "BR"
-        ],
-        [
-          "On Sport Max",
-          "unknown",
-          "EG"
-        ]
-      ],
-      [
-        "gf1012am",
-        "oficina1012pm",
-        "egypt1012pm",
-        "jadwal1012pm"
       ]
     ],
     [
@@ -10876,106 +11036,6 @@
       "2026-12-10",
       "14:45",
       "Futebol",
-      "UEFA Europa League",
-      "Anderlecht × Hoffenheim",
-      [
-        [
-          "TNT Sports 8",
-          "paid",
-          "GB"
-        ],
-        [
-          "M+ Liga de Campeones 3",
-          "paid",
-          "ES"
-        ],
-        [
-          "Sky",
-          "paid",
-          "IT"
-        ],
-        [
-          "Sky Sport 1",
-          "paid",
-          "DE"
-        ],
-        [
-          "RTL+",
-          "paid",
-          "DE"
-        ],
-        [
-          "WOW",
-          "paid",
-          "DE"
-        ],
-        [
-          "DAZN 4",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "gbtnt0612",
-        "espt0712",
-        "itvir0712",
-        "deeuropa0712",
-        "dedfb0712",
-        "dertl0712",
-        "dfb0912eve",
-        "abola1012pm"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "14:45",
-      "Futebol",
-      "UEFA Europa League",
-      "Ararat-Armenia × NEC Nijmegen",
-      [
-        [
-          "M+ Liga de Campeones 13",
-          "paid",
-          "ES"
-        ],
-        [
-          "Sky",
-          "paid",
-          "IT"
-        ]
-      ],
-      [
-        "espt0712",
-        "itvir0712"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "14:45",
-      "Futebol",
-      "UEFA Europa League",
-      "AZ Alkmaar × Sturm Graz",
-      [
-        [
-          "M+ Liga de Campeones 3",
-          "paid",
-          "ES"
-        ],
-        [
-          "Sky",
-          "paid",
-          "IT"
-        ]
-      ],
-      [
-        "espt0712",
-        "itvir0712"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "14:45",
-      "Futebol",
       "UEFA Conference League",
       "Brann × Braga",
       [
@@ -11081,6 +11141,130 @@
       [
         "score10",
         "espt0712"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "14:45",
+      "Futebol",
+      "UEFA Conference League",
+      "Riga × Atalanta",
+      [
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "Sky Sport",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "goal07",
+        "uefacl1012pm",
+        "slalom1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "14:45",
+      "Futebol",
+      "UEFA Europa League",
+      "Anderlecht × Hoffenheim",
+      [
+        [
+          "TNT Sports 8",
+          "paid",
+          "GB"
+        ],
+        [
+          "M+ Liga de Campeones 3",
+          "paid",
+          "ES"
+        ],
+        [
+          "Sky",
+          "paid",
+          "IT"
+        ],
+        [
+          "Sky Sport 1",
+          "paid",
+          "DE"
+        ],
+        [
+          "RTL+",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ],
+        [
+          "DAZN 4",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "gbtnt0612",
+        "espt0712",
+        "itvir0712",
+        "deeuropa0712",
+        "dedfb0712",
+        "dertl0712",
+        "dfb0912eve",
+        "abola1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "14:45",
+      "Futebol",
+      "UEFA Europa League",
+      "Ararat-Armenia × NEC Nijmegen",
+      [
+        [
+          "M+ Liga de Campeones 13",
+          "paid",
+          "ES"
+        ],
+        [
+          "Sky",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "espt0712",
+        "itvir0712"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "14:45",
+      "Futebol",
+      "UEFA Europa League",
+      "AZ Alkmaar × Sturm Graz",
+      [
+        [
+          "M+ Liga de Campeones 3",
+          "paid",
+          "ES"
+        ],
+        [
+          "Sky",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "espt0712",
+        "itvir0712"
       ]
     ],
     [
@@ -11262,30 +11446,6 @@
         "espt0712",
         "itvir0712",
         "freuropa0712"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "14:45",
-      "Futebol",
-      "UEFA Conference League",
-      "Riga × Atalanta",
-      [
-        [
-          "CazéTV (YouTube)",
-          "free",
-          "BR"
-        ],
-        [
-          "Sky Sport",
-          "paid",
-          "IT"
-        ]
-      ],
-      [
-        "goal07",
-        "uefacl1012pm",
-        "slalom1012pm"
       ]
     ],
     [
@@ -11541,24 +11701,6 @@
       "2026-12-10",
       "16:30",
       "Basquete",
-      "Serie A1 Feminina — Itália",
-      "San Martino di Lupari × Famila Schio",
-      [
-        [
-          "FLIMA",
-          "paid",
-          "IT"
-        ]
-      ],
-      [
-        "lbf1012pm",
-        "lbflima1012pm"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "16:30",
-      "Basquete",
       "Euroliga",
       "Valencia Basket × Estrela Vermelha",
       [
@@ -11577,6 +11719,24 @@
         "movbasket812",
         "movbasket2812",
         "abola1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "16:30",
+      "Basquete",
+      "Serie A1 Feminina — Itália",
+      "San Martino di Lupari × Famila Schio",
+      [
+        [
+          "FLIMA",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "lbf1012pm",
+        "lbflima1012pm"
       ]
     ],
     [
@@ -11666,6 +11826,64 @@
         "movbasket812",
         "acb812",
         "slalom1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "17:00",
+      "Futebol",
+      "League One",
+      "Leicester City × Sheffield Wednesday",
+      [
+        [
+          "Sky Sports Main Event",
+          "paid",
+          "GB"
+        ],
+        [
+          "Sky Sports Football",
+          "paid",
+          "GB"
+        ],
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "efl1012am",
+        "sky1012am",
+        "auvaro1012am"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "17:00",
+      "Futebol",
+      "UEFA Conference League",
+      "Brighton × Monaco",
+      [
+        [
+          "CANAL+ Foot",
+          "paid",
+          "FR"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "DAZN 4",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "freuropa0712",
+        "caze0912eve",
+        "abola1012pm"
       ]
     ],
     [
@@ -11818,35 +12036,6 @@
       "2026-12-10",
       "17:00",
       "Futebol",
-      "UEFA Conference League",
-      "Brighton × Monaco",
-      [
-        [
-          "CANAL+ Foot",
-          "paid",
-          "FR"
-        ],
-        [
-          "CazéTV (YouTube)",
-          "free",
-          "BR"
-        ],
-        [
-          "DAZN 4",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "freuropa0712",
-        "caze0912eve",
-        "abola1012pm"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "17:00",
-      "Futebol",
       "UEFA Europa League",
       "Celje × Olympiacos",
       [
@@ -11887,35 +12076,6 @@
       [
         "espt0712",
         "itvir0712"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "17:00",
-      "Futebol",
-      "League One",
-      "Leicester City × Sheffield Wednesday",
-      [
-        [
-          "Sky Sports Main Event",
-          "paid",
-          "GB"
-        ],
-        [
-          "Sky Sports Football",
-          "paid",
-          "GB"
-        ],
-        [
-          "ESPN 4",
-          "paid",
-          "BR"
-        ]
-      ],
-      [
-        "efl1012am",
-        "sky1012am",
-        "auvaro1012am"
       ]
     ],
     [
@@ -12241,6 +12401,23 @@
       "2026-12-10",
       "20:00",
       "Basquete",
+      "Liga Ouro",
+      "Fluminense × Rio Claro",
+      [
+        [
+          "LNB (YouTube)",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "ouro812n"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "20:00",
+      "Basquete",
       "NBB",
       "Basket Osasco × Caxias do Sul",
       [
@@ -12253,23 +12430,6 @@
       [
         "nbb0712pm",
         "nbbtab0712pm"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "20:00",
-      "Basquete",
-      "Liga Ouro",
-      "Fluminense × Rio Claro",
-      [
-        [
-          "LNB (YouTube)",
-          "free",
-          "BR"
-        ]
-      ],
-      [
-        "ouro812n"
       ]
     ],
     [
@@ -12359,23 +12519,6 @@
       "2026-12-10",
       "21:00",
       "Basquete",
-      "NCAA Division I Masculina",
-      "Iowa State × Iowa",
-      [
-        [
-          "FS1",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "sf0912tv"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "21:00",
-      "Basquete",
       "NBA",
       "Orlando Magic × Chicago Bulls",
       [
@@ -12414,23 +12557,6 @@
       "2026-12-10",
       "21:00",
       "Basquete",
-      "NCAA Division I Masculina",
-      "UMES × Virginia Tech",
-      [
-        [
-          "ACC Network",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "acc812n"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "21:00",
-      "Basquete",
       "NBA",
       "Washington Wizards × Indiana Pacers",
       [
@@ -12444,6 +12570,40 @@
         "gf1012am",
         "nba1012am",
         "cbsnba1012am"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "21:00",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "Iowa State × Iowa",
+      [
+        [
+          "FS1",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "sf0912tv"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "21:00",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "UMES × Virginia Tech",
+      [
+        [
+          "ACC Network",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "acc812n"
       ]
     ],
     [
@@ -12742,23 +12902,6 @@
       "2026-12-10",
       "22:00",
       "Basquete",
-      "NCAA Division I Masculina",
-      "Loyola Chicago × Howard",
-      [
-        [
-          "BET",
-          "unknown",
-          "US"
-        ]
-      ],
-      [
-        "sf0912tv"
-      ]
-    ],
-    [
-      "2026-12-10",
-      "22:00",
-      "Basquete",
       "NBA",
       "Milwaukee Bucks × Toronto Raptors",
       [
@@ -12772,6 +12915,23 @@
         "gf1012am",
         "nba1012am",
         "cbsnba1012am"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "22:00",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "Loyola Chicago × Howard",
+      [
+        [
+          "BET",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "sf0912tv"
       ]
     ],
     [
@@ -12839,6 +12999,16 @@
           "DAZN 1",
           "paid",
           "PT"
+        ],
+        [
+          "Sky Sport NFL",
+          "paid",
+          "DE"
+        ],
+        [
+          "Sky Sport Top Event",
+          "paid",
+          "DE"
         ]
       ],
       [
@@ -12849,7 +13019,8 @@
         "rtl0912eve",
         "gf1012am",
         "ant1012am",
-        "abola1012pm"
+        "abola1012pm",
+        "skynfl1012eve"
       ]
     ],
     [
@@ -13024,6 +13195,60 @@
       "2026-12-11",
       "00:00",
       "Basquete",
+      "NBA",
+      "Denver Nuggets × Golden State Warriors",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "sportune1012eve",
+        "cbsnba1012eve"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "00:00",
+      "Basquete",
+      "NBA",
+      "Minnesota Timberwolves × Sacramento Kings",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "sportune1012eve",
+        "cbsnba1012eve"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "00:00",
+      "Basquete",
+      "NBA",
+      "Utah Jazz × Los Angeles Lakers",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "sportune1012eve",
+        "cbsnba1012eve"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "00:00",
+      "Basquete",
       "NCAA Division I Masculina",
       "Southeastern Louisiana × California",
       [
@@ -13035,6 +13260,24 @@
       ],
       [
         "sf0912tv"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "00:30",
+      "Basquete",
+      "NBA",
+      "Houston Rockets × Los Angeles Clippers",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "sportune1012eve",
+        "cbsnba1012eve"
       ]
     ],
     [
@@ -13053,13 +13296,30 @@
           "Dyn",
           "paid",
           "DE"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "SporTV",
+          "paid",
+          "BR"
+        ],
+        [
+          "WTT (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "wttvenue0612",
         "hknow0612",
         "dyntt0712pm",
-        "cbtm0912eve"
+        "cbtm0912eve",
+        "wtt1012eve2",
+        "caze1012eve2"
       ]
     ],
     [
@@ -13743,11 +14003,19 @@
           "Canal GOAT (YouTube)",
           "free",
           "BR"
+        ],
+        [
+          "Sport TV 1",
+          "paid",
+          "PT"
         ]
       ],
       [
         "brxs0612",
-        "goal07"
+        "goal07",
+        "vsports1012eve",
+        "fotmobpt1012eve",
+        "diaPT1012eve"
       ]
     ],
     [
@@ -13827,6 +14095,28 @@
         "tissot1012pm",
         "tissotvel1012pm",
         "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:00",
+      "Esqui",
+      "Copa do Mundo de Esqui de Fundo",
+      "Davos — sprint por equipes, finais masculina e feminina",
+      [
+        [
+          "Rai Sport",
+          "free",
+          "IT"
+        ],
+        [
+          "Discovery+",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "oasportwinter1012eve"
       ]
     ],
     [
@@ -13916,8 +14206,86 @@
       "2026-12-11",
       "14:30",
       "Futebol",
+      "2. Bundesliga",
+      "Arminia Bielefeld × Kaiserslautern",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:30",
+      "Futebol",
+      "2. Bundesliga",
+      "Magdeburg × Nürnberg",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:30",
+      "Futebol",
       "2. Liga Austríaca",
       "Admira Wacker × FAC Wien",
+      [
+        [
+          "OneFootball PPV",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol11"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:30",
+      "Futebol",
+      "2. Liga Austríaca",
+      "Amstetten × KSV 1919",
+      [
+        [
+          "OneFootball PPV",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "futebol11"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:30",
+      "Futebol",
+      "2. Liga Austríaca",
+      "First Vienna × Rapid Wien II",
       [
         [
           "OneFootball PPV",
@@ -13945,50 +14313,19 @@
           "Canal GOAT (YouTube)",
           "free",
           "BR"
+        ],
+        [
+          "Sport TV 1",
+          "paid",
+          "PT"
         ]
       ],
       [
         "brxs0612",
-        "goal07"
-      ]
-    ],
-    [
-      "2026-12-11",
-      "14:30",
-      "Futebol",
-      "2. Liga Austríaca",
-      "Amstetten × KSV 1919",
-      [
-        [
-          "OneFootball PPV",
-          "paid",
-          "BR"
-        ]
-      ],
-      [
-        "futebol11"
-      ]
-    ],
-    [
-      "2026-12-11",
-      "14:30",
-      "Futebol",
-      "2. Bundesliga",
-      "Arminia Bielefeld × Kaiserslautern",
-      [
-        [
-          "Sky Sport Bundesliga",
-          "paid",
-          "DE"
-        ],
-        [
-          "WOW",
-          "paid",
-          "DE"
-        ]
-      ],
-      [
-        "dfb0912eve"
+        "goal07",
+        "vsports1012eve",
+        "fotmobpt1012eve",
+        "diaPT1012eve"
       ]
     ],
     [
@@ -14039,45 +14376,6 @@
     [
       "2026-12-11",
       "14:30",
-      "Futebol",
-      "2. Liga Austríaca",
-      "First Vienna × Rapid Wien II",
-      [
-        [
-          "OneFootball PPV",
-          "paid",
-          "BR"
-        ]
-      ],
-      [
-        "futebol11"
-      ]
-    ],
-    [
-      "2026-12-11",
-      "14:30",
-      "Futebol",
-      "2. Bundesliga",
-      "Magdeburg × Nürnberg",
-      [
-        [
-          "Sky Sport Bundesliga",
-          "paid",
-          "DE"
-        ],
-        [
-          "WOW",
-          "paid",
-          "DE"
-        ]
-      ],
-      [
-        "dfb0912eve"
-      ]
-    ],
-    [
-      "2026-12-11",
-      "14:30",
       "Vôlei",
       "Superliga Masculina",
       "Vôlei Renata × Praia Clube",
@@ -14120,6 +14418,25 @@
         "virgilio0912eve",
         "fisbeaver0912eve",
         "ardwinter1012am"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "15:00",
+      "Handebol",
+      "Liga ASOBAL",
+      "Atlético Valladolid × Ademar León",
+      [
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "vall1012eve",
+        "rtve1112eve",
+        "asobal1012eve"
       ]
     ],
     [
@@ -14257,10 +14574,17 @@
           "Canal+ Live",
           "paid",
           "FR"
+        ],
+        [
+          "Canal+ Live 3",
+          "paid",
+          "FR"
         ]
       ],
       [
-        "rug812n"
+        "rug812n",
+        "rugfr1012eve",
+        "lnr1012eve"
       ]
     ],
     [
@@ -14274,10 +14598,17 @@
           "Canal+ Live",
           "paid",
           "FR"
+        ],
+        [
+          "Canal+ Live 4",
+          "paid",
+          "FR"
         ]
       ],
       [
-        "rug812n"
+        "rug812n",
+        "rugfr1012eve",
+        "lnr1012eve"
       ]
     ],
     [
@@ -14291,10 +14622,17 @@
           "Canal+ Live",
           "paid",
           "FR"
+        ],
+        [
+          "Canal+ Live 5",
+          "paid",
+          "FR"
         ]
       ],
       [
-        "rug812n"
+        "rug812n",
+        "rugfr1012eve",
+        "lnr1012eve"
       ]
     ],
     [
@@ -14308,10 +14646,17 @@
           "Canal+ Live",
           "paid",
           "FR"
+        ],
+        [
+          "Canal+ Live 6",
+          "paid",
+          "FR"
         ]
       ],
       [
-        "rug812n"
+        "rug812n",
+        "rugfr1012eve",
+        "lnr1012eve"
       ]
     ],
     [
@@ -14377,24 +14722,6 @@
       "2026-12-11",
       "16:00",
       "Basquete",
-      "Liga Endesa",
-      "Girona × San Pablo Burgos",
-      [
-        [
-          "DAZN",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "acb0712pm",
-        "acbtv0712pm"
-      ]
-    ],
-    [
-      "2026-12-11",
-      "16:00",
-      "Basquete",
       "Betclic Élite",
       "Roanne × Pau-Orthez",
       [
@@ -14408,6 +14735,24 @@
         "frpau812n",
         "frbasket812n",
         "roanne812n"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "16:00",
+      "Basquete",
+      "Liga Endesa",
+      "Girona × San Pablo Burgos",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "acb0712pm",
+        "acbtv0712pm"
       ]
     ],
     [
@@ -14673,13 +15018,21 @@
           "OneFootball",
           "unknown",
           "BR"
+        ],
+        [
+          "DAZN 2",
+          "paid",
+          "PT"
         ]
       ],
       [
         "dewer0612",
         "defootball0612",
         "dfb0912eve",
-        "goal07"
+        "goal07",
+        "vsports1012eve",
+        "fotmobpt1012eve",
+        "diaPT1012eve"
       ]
     ],
     [
@@ -14716,11 +15069,17 @@
           "France 4",
           "free",
           "FR"
+        ],
+        [
+          "Teledeporte",
+          "free",
+          "ES"
         ]
       ],
       [
         "ffh1012am",
-        "ehffr1012am"
+        "ehffr1012am",
+        "rtve1112eve"
       ]
     ],
     [
@@ -14799,12 +15158,20 @@
           "CazéTV (YouTube)",
           "free",
           "BR"
+        ],
+        [
+          "Sport TV 3",
+          "paid",
+          "PT"
         ]
       ],
       [
         "frligue0612",
         "defootball0612",
-        "goal07"
+        "goal07",
+        "vsports1012eve",
+        "fotmobpt1012eve",
+        "diaPT1012eve"
       ]
     ],
     [
@@ -14833,13 +15200,21 @@
           "Disney+",
           "paid",
           "BR"
+        ],
+        [
+          "Sport TV 2",
+          "paid",
+          "PT"
         ]
       ],
       [
         "itserieall0612",
         "itserie0612",
         "defootball0612",
-        "goal07"
+        "goal07",
+        "vsports1012eve",
+        "fotmobpt1012eve",
+        "diaPT1012eve"
       ]
     ],
     [
@@ -14882,23 +15257,6 @@
       "2026-12-11",
       "17:00",
       "Basquete",
-      "Serie A2",
-      "Caserta × Urania Milano",
-      [
-        [
-          "Rai Sport",
-          "free",
-          "IT"
-        ]
-      ],
-      [
-        "itvir0712"
-      ]
-    ],
-    [
-      "2026-12-11",
-      "17:00",
-      "Basquete",
       "Liga Endesa",
       "La Laguna Tenerife × Manresa",
       [
@@ -14911,6 +15269,23 @@
       [
         "acb0712pm",
         "acbtv0712pm"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "17:00",
+      "Basquete",
+      "Serie A2",
+      "Caserta × Urania Milano",
+      [
+        [
+          "Rai Sport",
+          "free",
+          "IT"
+        ]
+      ],
+      [
+        "itvir0712"
       ]
     ],
     [
@@ -14962,47 +15337,21 @@
           "CazéTV (YouTube)",
           "free",
           "BR"
+        ],
+        [
+          "DAZN 1",
+          "paid",
+          "PT"
         ]
       ],
       [
         "esmov0612",
         "defootball0612",
         "laliga160712pm",
-        "goal07"
-      ]
-    ],
-    [
-      "2026-12-11",
-      "17:00",
-      "Rúgbi",
-      "Pro D2",
-      "Agen × Aurillac",
-      [
-        [
-          "Canal+ Live",
-          "paid",
-          "FR"
-        ]
-      ],
-      [
-        "rug812n"
-      ]
-    ],
-    [
-      "2026-12-11",
-      "17:00",
-      "Rúgbi",
-      "Pro D2",
-      "Dax × Biarritz",
-      [
-        [
-          "Canal+ Sport",
-          "paid",
-          "FR"
-        ]
-      ],
-      [
-        "rug812n"
+        "goal07",
+        "vsports1012eve",
+        "fotmobpt1012eve",
+        "diaPT1012eve"
       ]
     ],
     [
@@ -15060,6 +15409,40 @@
     ],
     [
       "2026-12-11",
+      "17:00",
+      "Rúgbi",
+      "Pro D2",
+      "Agen × Aurillac",
+      [
+        [
+          "Canal+ Live",
+          "paid",
+          "FR"
+        ]
+      ],
+      [
+        "rug812n"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "17:00",
+      "Rúgbi",
+      "Pro D2",
+      "Dax × Biarritz",
+      [
+        [
+          "Canal+ Sport",
+          "paid",
+          "FR"
+        ]
+      ],
+      [
+        "rug812n"
+      ]
+    ],
+    [
+      "2026-12-11",
       "17:15",
       "Futebol",
       "Liga Portugal",
@@ -15069,10 +15452,18 @@
           "Sport TV",
           "paid",
           "PT"
+        ],
+        [
+          "Sport TV 1",
+          "paid",
+          "PT"
         ]
       ],
       [
-        "ptliga107"
+        "ptliga107",
+        "vsports1012eve",
+        "fotmobpt1012eve",
+        "diaPT1012eve"
       ]
     ],
     [
@@ -15594,6 +15985,24 @@
       "2026-12-12",
       "03:00",
       "Futebol",
+      "A-League",
+      "Central Coast Mariners × Brisbane Roar",
+      [
+        [
+          "TNT Sports 2",
+          "unknown",
+          "GB"
+        ]
+      ],
+      [
+        "uk12",
+        "gbtnt0612"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "03:00",
+      "Futebol",
       "A-League Women",
       "Canberra United Women × Wellington Phoenix Women",
       [
@@ -15610,24 +16019,6 @@
       ],
       [
         "uk0912women"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "03:00",
-      "Futebol",
-      "A-League",
-      "Central Coast Mariners × Brisbane Roar",
-      [
-        [
-          "TNT Sports 2",
-          "unknown",
-          "GB"
-        ]
-      ],
-      [
-        "uk12",
-        "gbtnt0612"
       ]
     ],
     [
@@ -15945,23 +16336,6 @@
       "2026-12-12",
       "08:00",
       "Futebol",
-      "Liga Portugal 2",
-      "Feirense × União de Leiria",
-      [
-        [
-          "Sport TV",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "ptliga1080712"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "08:00",
-      "Futebol",
       "Frauen-Bundesliga",
       "Werder Bremen Feminino × Eintracht Frankfurt Feminino",
       [
@@ -15984,6 +16358,31 @@
       [
         "uk0912women",
         "dfbwomen0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "08:00",
+      "Futebol",
+      "Liga Portugal 2",
+      "Feirense × União de Leiria",
+      [
+        [
+          "Sport TV",
+          "paid",
+          "PT"
+        ],
+        [
+          "Sport TV 1",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "ptliga1080712",
+        "vsports1012eve",
+        "fotmobpt1012eve",
+        "diaPT1012eve"
       ]
     ],
     [
@@ -16268,6 +16667,29 @@
     ],
     [
       "2026-12-12",
+      "09:29",
+      "Automobilismo",
+      "F4 Brasil",
+      "Interlagos — corrida 1",
+      [
+        [
+          "BandSports",
+          "paid",
+          "BR"
+        ],
+        [
+          "F4 Brasil (YouTube)",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "f41012eve",
+        "gpF41012eve"
+      ]
+    ],
+    [
+      "2026-12-12",
       "09:30",
       "Críquete",
       "Men's T20 International",
@@ -16348,40 +16770,6 @@
       "2026-12-12",
       "09:30",
       "Futebol",
-      "League One",
-      "Burton Albion × Reading",
-      [
-        [
-          "Sky Sports+",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "09:30",
-      "Futebol",
-      "League Two",
-      "Chesterfield × Grimsby Town",
-      [
-        [
-          "Sky Sports+",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "09:30",
-      "Futebol",
       "Championship",
       "Preston North End × Middlesbrough",
       [
@@ -16401,23 +16789,6 @@
       "Futebol",
       "Championship",
       "Queens Park Rangers × Watford",
-      [
-        [
-          "Sky Sports+",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "09:30",
-      "Futebol",
-      "League One",
-      "Stevenage × Stockport County",
       [
         [
           "Sky Sports+",
@@ -16455,6 +16826,57 @@
       [
         "uk12",
         "goal07"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "09:30",
+      "Futebol",
+      "League One",
+      "Burton Albion × Reading",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "09:30",
+      "Futebol",
+      "League One",
+      "Stevenage × Stockport County",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "09:30",
+      "Futebol",
+      "League Two",
+      "Chesterfield × Grimsby Town",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712"
       ]
     ],
     [
@@ -16598,29 +17020,6 @@
       "2026-12-12",
       "10:00",
       "Rúgbi",
-      "Investec Champions Cup",
-      "Lions × Toulouse",
-      [
-        [
-          "beIN Sports 1",
-          "paid",
-          "FR"
-        ],
-        [
-          "Premier Sports Rugby",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "frugtv0712pm",
-        "gbrug0712pm"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "10:00",
-      "Rúgbi",
       "European Rugby Challenge Cup",
       "Ospreys × Harlequins",
       [
@@ -16648,6 +17047,29 @@
         ]
       ],
       [
+        "gbrug0712pm"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "10:00",
+      "Rúgbi",
+      "Investec Champions Cup",
+      "Lions × Toulouse",
+      [
+        [
+          "beIN Sports 1",
+          "paid",
+          "FR"
+        ],
+        [
+          "Premier Sports Rugby",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "frugtv0712pm",
         "gbrug0712pm"
       ]
     ],
@@ -16731,6 +17153,61 @@
       "2026-12-12",
       "11:00",
       "Futebol",
+      "Campeonato Paulista Feminino",
+      "Ferroviária × RB Bragantino",
+      [
+        [
+          "SporTV",
+          "paid",
+          "BR"
+        ],
+        [
+          "CazéTV",
+          "free",
+          "BR"
+        ],
+        [
+          "Record News",
+          "free",
+          "BR"
+        ],
+        [
+          "SporTV 2",
+          "paid",
+          "BR"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "paulf0912",
+        "goal07"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "11:00",
+      "Futebol",
+      "Liga Portugal 2",
+      "Penafiel × Leixões",
+      [
+        [
+          "Sport TV+",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "ptliga1080712"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "11:00",
+      "Futebol",
       "Primavera 1",
       "Bologna U20 × Genoa U20",
       [
@@ -16778,38 +17255,17 @@
       "2026-12-12",
       "11:00",
       "Futebol",
-      "Campeonato Paulista Feminino",
-      "Ferroviária × RB Bragantino",
+      "Serie A Feminina",
+      "Roma Feminino × Inter Feminino",
       [
         [
-          "SporTV",
-          "paid",
-          "BR"
-        ],
-        [
-          "CazéTV",
+          "Rai Sport",
           "free",
-          "BR"
-        ],
-        [
-          "Record News",
-          "free",
-          "BR"
-        ],
-        [
-          "SporTV 2",
-          "paid",
-          "BR"
-        ],
-        [
-          "HBO Max",
-          "paid",
-          "BR"
+          "IT"
         ]
       ],
       [
-        "paulf0912",
-        "goal07"
+        "itvir0712"
       ]
     ],
     [
@@ -16852,23 +17308,6 @@
       "2026-12-12",
       "11:00",
       "Futebol",
-      "Liga Portugal 2",
-      "Penafiel × Leixões",
-      [
-        [
-          "Sport TV+",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "ptliga1080712"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "11:00",
-      "Futebol",
       "Serie B",
       "Pisa × Ascoli",
       [
@@ -16881,23 +17320,6 @@
       [
         "virgilio0912eve",
         "legab0912eve"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "11:00",
-      "Futebol",
-      "Serie A Feminina",
-      "Roma Feminino × Inter Feminino",
-      [
-        [
-          "Rai Sport",
-          "free",
-          "IT"
-        ]
-      ],
-      [
-        "itvir0712"
       ]
     ],
     [
@@ -17037,41 +17459,6 @@
       "2026-12-12",
       "11:30",
       "Futebol",
-      "Liga F",
-      "Madrid CFF × Badalona Feminino",
-      [
-        [
-          "RTVE Play",
-          "free",
-          "ES"
-        ],
-        [
-          "DAZN",
-          "paid",
-          "ES"
-        ],
-        [
-          "Teledeporte",
-          "free",
-          "ES"
-        ],
-        [
-          "3Cat",
-          "free",
-          "ES"
-        ]
-      ],
-      [
-        "rtveweek0912",
-        "ligaf0912",
-        "ligaf0912j14",
-        "madridcff1212"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "11:30",
-      "Futebol",
       "Bundesliga",
       "Paderborn × Elversberg",
       [
@@ -17145,6 +17532,41 @@
     ],
     [
       "2026-12-12",
+      "11:30",
+      "Futebol",
+      "Liga F",
+      "Madrid CFF × Badalona Feminino",
+      [
+        [
+          "RTVE Play",
+          "free",
+          "ES"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ],
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ],
+        [
+          "3Cat",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "rtveweek0912",
+        "ligaf0912",
+        "ligaf0912j14",
+        "madridcff1212"
+      ]
+    ],
+    [
+      "2026-12-12",
       "12:00",
       "Futebol",
       "Premier League",
@@ -17193,11 +17615,19 @@
           "Disney+",
           "paid",
           "BR"
+        ],
+        [
+          "DAZN 1",
+          "paid",
+          "PT"
         ]
       ],
       [
         "itvir0712",
-        "goal07"
+        "goal07",
+        "vsports1012eve",
+        "fotmobpt1012eve",
+        "diaPT1012eve"
       ]
     ],
     [
@@ -17349,23 +17779,6 @@
       "2026-12-12",
       "12:30",
       "Futebol",
-      "Liga Portugal",
-      "Estoril × Santa Clara",
-      [
-        [
-          "Sport TV",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "ptliga107"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "12:30",
-      "Futebol",
       "Liga F",
       "Valencia Feminino × Barcelona Feminino",
       [
@@ -17378,6 +17791,23 @@
       [
         "laligaval1212",
         "ligaf0912j14"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "12:30",
+      "Futebol",
+      "Liga Portugal",
+      "Estoril × Santa Clara",
+      [
+        [
+          "Sport TV",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "ptliga107"
       ]
     ],
     [
@@ -17437,6 +17867,28 @@
     [
       "2026-12-12",
       "13:00",
+      "Esqui",
+      "Copa do Mundo de Esqui de Fundo",
+      "Davos — sprint livre, finais masculina e feminina",
+      [
+        [
+          "Rai Sport",
+          "free",
+          "IT"
+        ],
+        [
+          "Discovery+",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "oasportwinter1012eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "13:00",
       "Futsal",
       "Liga Prime Futsal",
       "ElPozo Murcia × Valdepeñas",
@@ -17478,24 +17930,6 @@
       "2026-12-12",
       "13:15",
       "Futebol",
-      "Serie B",
-      "Cesena × Palermo",
-      [
-        [
-          "DAZN",
-          "paid",
-          "IT"
-        ]
-      ],
-      [
-        "virgilio0912eve",
-        "legab0912eve"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "13:15",
-      "Futebol",
       "Ligue 1",
       "Paris Saint-Germain × Paris FC",
       [
@@ -17523,6 +17957,24 @@
     ],
     [
       "2026-12-12",
+      "13:15",
+      "Futebol",
+      "Serie B",
+      "Cesena × Palermo",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
       "13:30",
       "Futebol",
       "Serie C",
@@ -17537,6 +17989,23 @@
       [
         "virgilio0912eve",
         "skyserieC0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "14:00",
+      "Basquete",
+      "NCAA Division I Feminina",
+      "Oklahoma State Feminino × Oklahoma Feminino",
+      [
+        [
+          "ESPN2",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "uswomen812"
       ]
     ],
     [
@@ -17576,23 +18045,6 @@
     [
       "2026-12-12",
       "14:00",
-      "Basquete",
-      "NCAA Division I Feminina",
-      "Oklahoma State Feminino × Oklahoma Feminino",
-      [
-        [
-          "ESPN2",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "uswomen812"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "14:00",
       "Ciclismo",
       "Track Cycling Challenge — Grenchen",
       "Sprint masculino — semifinais, corrida 1",
@@ -17607,35 +18059,6 @@
         "tissot1012pm",
         "tissotvel1012pm",
         "tissotlive1012pm"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "14:00",
-      "Futebol",
-      "Serie A",
-      "Lecce × Sassuolo",
-      [
-        [
-          "DAZN",
-          "paid",
-          "IT"
-        ],
-        [
-          "ESPN 4",
-          "paid",
-          "BR"
-        ],
-        [
-          "Disney+",
-          "paid",
-          "BR"
-        ]
-      ],
-      [
-        "itserieall0612",
-        "itserie0612",
-        "goal07"
       ]
     ],
     [
@@ -17685,6 +18108,35 @@
         "fifa0912eve",
         "cnn0912eve",
         "bein0912eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "14:00",
+      "Futebol",
+      "Serie A",
+      "Lecce × Sassuolo",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ],
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "itserieall0612",
+        "itserie0612",
+        "goal07"
       ]
     ],
     [
@@ -17764,34 +18216,6 @@
       "2026-12-12",
       "14:30",
       "Futebol",
-      "Campeonato Saudita",
-      "Al Nassr × Al Shabab",
-      [
-        [
-          "Canal GOAT (YouTube)",
-          "free",
-          "BR"
-        ],
-        [
-          "SporTV 2",
-          "paid",
-          "BR"
-        ],
-        [
-          "Band",
-          "free",
-          "BR"
-        ]
-      ],
-      [
-        "goal07",
-        "saudi1012pm"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "14:30",
-      "Futebol",
       "Bundesliga",
       "Borussia Mönchengladbach × Eintracht Frankfurt",
       [
@@ -17832,6 +18256,34 @@
         "gbsky0712",
         "dfb0912eve",
         "goal07"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "14:30",
+      "Futebol",
+      "Campeonato Saudita",
+      "Al Nassr × Al Shabab",
+      [
+        [
+          "Canal GOAT (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "SporTV 2",
+          "paid",
+          "BR"
+        ],
+        [
+          "Band",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "saudi1012pm"
       ]
     ],
     [
@@ -17884,12 +18336,20 @@
           "Disney+",
           "paid",
           "BR"
+        ],
+        [
+          "DAZN 1",
+          "paid",
+          "PT"
         ]
       ],
       [
         "uk12",
         "itvir0712",
-        "goal07"
+        "goal07",
+        "vsports1012eve",
+        "fotmobpt1012eve",
+        "diaPT1012eve"
       ]
     ],
     [
@@ -18008,23 +18468,6 @@
       "2026-12-12",
       "15:00",
       "Futebol",
-      "Liga Portugal 2",
-      "Lusitânia Lourosa × Tondela",
-      [
-        [
-          "Sport TV",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "ptliga1080712"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "15:00",
-      "Futebol",
       "Liga Portugal",
       "Marítimo × Rio Ave",
       [
@@ -18036,6 +18479,23 @@
       ],
       [
         "ptliga107"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "15:00",
+      "Futebol",
+      "Liga Portugal 2",
+      "Lusitânia Lourosa × Tondela",
+      [
+        [
+          "Sport TV",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "ptliga1080712"
       ]
     ],
     [
@@ -18117,6 +18577,29 @@
         "tenbr0712pm",
         "ptten12e",
         "atp0712e"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "15:08",
+      "Automobilismo",
+      "Turismo Nacional",
+      "Interlagos — corrida endurance",
+      [
+        [
+          "BandSports",
+          "paid",
+          "BR"
+        ],
+        [
+          "Turismo Nacional (YouTube)",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "tur1012eve",
+        "mot1012eve"
       ]
     ],
     [
@@ -18240,6 +18723,23 @@
       "2026-12-12",
       "16:00",
       "Basquete",
+      "NCAA Division I Masculina",
+      "West Georgia × Vanderbilt",
+      [
+        [
+          "SEC Network",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "ussec812"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "16:00",
+      "Basquete",
       "Serie A",
       "Trentino × Derthona Tortona",
       [
@@ -18252,23 +18752,6 @@
       [
         "lba812e",
         "lbareg812e"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "16:00",
-      "Basquete",
-      "NCAA Division I Masculina",
-      "West Georgia × Vanderbilt",
-      [
-        [
-          "SEC Network",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "ussec812"
       ]
     ],
     [
@@ -18365,6 +18848,24 @@
       "2026-12-12",
       "16:00",
       "Handebol",
+      "Liga ASOBAL",
+      "La Rioja × Torrelavega",
+      [
+        [
+          "Eurosport 2",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "asobal1012eve",
+        "asobalcal1012eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "16:00",
+      "Handebol",
       "Sul-Centro-Americano Feminino",
       "Guatemala × Nicarágua",
       [
@@ -18414,6 +18915,30 @@
     ],
     [
       "2026-12-12",
+      "16:00",
+      "Vôlei",
+      "Mundial de Clubes Feminino",
+      "Semifinal 1 — equipes a definir",
+      [
+        [
+          "SporTV 2",
+          "paid",
+          "BR"
+        ],
+        [
+          "ge TV",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "gemundvol1012eve",
+        "mundvoltv1012eve",
+        "vworld1012eve"
+      ]
+    ],
+    [
+      "2026-12-12",
       "16:20",
       "Ciclismo",
       "USA Cycling Cyclocross National Championships",
@@ -18428,24 +18953,6 @@
       [
         "uscy0712pm",
         "swftt0712pm"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "16:30",
-      "Basquete",
-      "Serie A",
-      "BC Roma × Napoli",
-      [
-        [
-          "LBATV",
-          "unknown",
-          "IT"
-        ]
-      ],
-      [
-        "lba812e",
-        "lbareg812e"
       ]
     ],
     [
@@ -18480,6 +18987,24 @@
       ],
       [
         "ussec812"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "16:30",
+      "Basquete",
+      "Serie A",
+      "BC Roma × Napoli",
+      [
+        [
+          "LBATV",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "lba812e",
+        "lbareg812e"
       ]
     ],
     [
@@ -18523,6 +19048,34 @@
       "2026-12-12",
       "16:30",
       "Futebol",
+      "2. Bundesliga",
+      "Dynamo Dresden × Energie Cottbus",
+      [
+        [
+          "Sky Sport Bundesliga",
+          "paid",
+          "DE"
+        ],
+        [
+          "WOW",
+          "paid",
+          "DE"
+        ],
+        [
+          "NITRO",
+          "free",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve",
+        "dfb0912eve2"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "16:30",
+      "Futebol",
       "Liga F",
       "Alavés Feminino × Real Madrid Feminino",
       [
@@ -18546,34 +19099,6 @@
         "rtveweek0912",
         "ligaf0912",
         "ligaf0912j14"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "16:30",
-      "Futebol",
-      "2. Bundesliga",
-      "Dynamo Dresden × Energie Cottbus",
-      [
-        [
-          "Sky Sport Bundesliga",
-          "paid",
-          "DE"
-        ],
-        [
-          "WOW",
-          "paid",
-          "DE"
-        ],
-        [
-          "NITRO",
-          "free",
-          "DE"
-        ]
-      ],
-      [
-        "dfb0912eve",
-        "dfb0912eve2"
       ]
     ],
     [
@@ -18757,40 +19282,6 @@
       "2026-12-12",
       "16:45",
       "Futebol",
-      "Serie A",
-      "Como × Bologna",
-      [
-        [
-          "DAZN",
-          "paid",
-          "IT"
-        ],
-        [
-          "Sky Sport",
-          "paid",
-          "IT"
-        ],
-        [
-          "ESPN",
-          "paid",
-          "BR"
-        ],
-        [
-          "Disney+",
-          "paid",
-          "BR"
-        ]
-      ],
-      [
-        "itserieall0612",
-        "itserie0612",
-        "goal07"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "16:45",
-      "Futebol",
       "Ligue 1",
       "Le Havre × Le Mans",
       [
@@ -18836,6 +19327,40 @@
     [
       "2026-12-12",
       "16:45",
+      "Futebol",
+      "Serie A",
+      "Como × Bologna",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ],
+        [
+          "Sky Sport",
+          "paid",
+          "IT"
+        ],
+        [
+          "ESPN",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "itserieall0612",
+        "itserie0612",
+        "goal07"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "16:45",
       "Vôlei",
       "Serie A1 Feminina",
       "Chieri × Scandicci",
@@ -18860,23 +19385,6 @@
       "2026-12-12",
       "17:00",
       "Basquete",
-      "NCAA Division I Masculina",
-      "Florida State × Texas A&M",
-      [
-        [
-          "ESPNU",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "ussec812"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "17:00",
-      "Basquete",
       "Liga Endesa",
       "Río Breogán × Real Madrid",
       [
@@ -18889,6 +19397,23 @@
       [
         "acb0712pm",
         "acbtv0712pm"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "17:00",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "Florida State × Texas A&M",
+      [
+        [
+          "ESPNU",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "ussec812"
       ]
     ],
     [
@@ -19186,6 +19711,30 @@
       "2026-12-12",
       "19:00",
       "Basquete",
+      "NBA",
+      "Milwaukee Bucks × Memphis Grizzlies",
+      [
+        [
+          "NBA TV",
+          "unknown",
+          "US"
+        ],
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "usnbatv0612",
+        "sportune1012eve",
+        "cbsnba1212eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "19:00",
+      "Basquete",
       "NCAA Division I Masculina",
       "Mercyhurst × Syracuse",
       [
@@ -19197,23 +19746,6 @@
       ],
       [
         "acc812n"
-      ]
-    ],
-    [
-      "2026-12-12",
-      "19:00",
-      "Basquete",
-      "NBA",
-      "Milwaukee Bucks × Memphis Grizzlies",
-      [
-        [
-          "NBA TV",
-          "unknown",
-          "US"
-        ]
-      ],
-      [
-        "usnbatv0612"
       ]
     ],
     [
@@ -19379,6 +19911,30 @@
     ],
     [
       "2026-12-12",
+      "20:00",
+      "Vôlei",
+      "Mundial de Clubes Feminino",
+      "Semifinal 2 — equipes a definir",
+      [
+        [
+          "SporTV 2",
+          "paid",
+          "BR"
+        ],
+        [
+          "ge TV",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "gemundvol1012eve",
+        "mundvoltv1012eve",
+        "vworld1012eve"
+      ]
+    ],
+    [
+      "2026-12-12",
       "20:30",
       "Futebol",
       "MLS — final de conferência",
@@ -19429,10 +19985,17 @@
           "MNMT",
           "unknown",
           "US"
+        ],
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
         ]
       ],
       [
-        "usnbatv0612"
+        "usnbatv0612",
+        "sportune1012eve",
+        "cbsnba1212eve"
       ]
     ],
     [
@@ -19522,6 +20085,42 @@
     ],
     [
       "2026-12-12",
+      "21:30",
+      "Basquete",
+      "NBA",
+      "Orlando Magic × Philadelphia 76ers",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "sportune1012eve",
+        "cbsnba1212eve"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "22:00",
+      "Basquete",
+      "NBA",
+      "Golden State Warriors × Cleveland Cavaliers",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "sportune1012eve",
+        "cbsnba1212eve"
+      ]
+    ],
+    [
+      "2026-12-12",
       "22:30",
       "Basquete",
       "NBA",
@@ -19531,10 +20130,23 @@
           "ABC",
           "unknown",
           "US"
+        ],
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
         ]
       ],
       [
-        "usnbatv0612"
+        "usnbatv0612",
+        "sportune1012eve",
+        "cbsnba1212eve",
+        "disney1012eve"
       ]
     ],
     [
@@ -19553,10 +20165,17 @@
           "Arizona's Family 3TV",
           "unknown",
           "US"
+        ],
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
         ]
       ],
       [
-        "usnbatv0612"
+        "usnbatv0612",
+        "sportune1012eve",
+        "cbsnba1212eve"
       ]
     ],
     [
@@ -19658,10 +20277,17 @@
           "Jazz+",
           "unknown",
           "US"
+        ],
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
         ]
       ],
       [
-        "usnbatv0612"
+        "usnbatv0612",
+        "sportune1012eve",
+        "cbsnba1212eve"
       ]
     ],
     [
@@ -19940,6 +20566,24 @@
       "2026-12-13",
       "08:00",
       "Basquete",
+      "Liga Endesa",
+      "Surne Bilbao × Zaragoza",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "acb0712pm",
+        "acbtv0712pm"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "08:00",
+      "Basquete",
       "Serie A",
       "Olimpia Milano × Reggio Emilia",
       [
@@ -19964,24 +20608,6 @@
       "2026-12-13",
       "08:00",
       "Basquete",
-      "Liga Endesa",
-      "Surne Bilbao × Zaragoza",
-      [
-        [
-          "DAZN",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "acb0712pm",
-        "acbtv0712pm"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "08:00",
-      "Basquete",
       "Serie A",
       "Varese × Maxima Roma",
       [
@@ -19994,23 +20620,6 @@
       [
         "lba812e",
         "lbareg812e"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "08:00",
-      "Futebol",
-      "Liga Portugal 2",
-      "Farense × Amarante",
-      [
-        [
-          "Sport TV",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "ptliga1080712"
       ]
     ],
     [
@@ -20057,6 +20666,31 @@
       "08:00",
       "Futebol",
       "Liga Portugal 2",
+      "Farense × Amarante",
+      [
+        [
+          "Sport TV",
+          "paid",
+          "PT"
+        ],
+        [
+          "Sport TV 1",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "ptliga1080712",
+        "vsports1012eve",
+        "fotmobpt1012eve",
+        "diaPT1012eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "08:00",
+      "Futebol",
+      "Liga Portugal 2",
       "Sporting B × Académica",
       [
         [
@@ -20092,6 +20726,29 @@
         "euroxcpt0912",
         "euroxces0912",
         "euroxcstream0912"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "08:13",
+      "Automobilismo",
+      "F4 Brasil",
+      "Interlagos — corrida 2",
+      [
+        [
+          "BandSports",
+          "paid",
+          "BR"
+        ],
+        [
+          "F4 Brasil (YouTube)",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "f41012eve",
+        "gpF41012eve"
       ]
     ],
     [
@@ -20589,6 +21246,11 @@
           "NOS online",
           "free",
           "NL"
+        ],
+        [
+          "Stan Sport",
+          "paid",
+          "AU"
         ]
       ],
       [
@@ -20604,7 +21266,9 @@
         "uci812e",
         "rtveweek0912",
         "hbomax0912es",
-        "cyc0912eve"
+        "cyc0912eve",
+        "stancx1012eve",
+        "uciglas1012eve"
       ]
     ],
     [
@@ -20785,6 +21449,46 @@
       "2026-12-13",
       "11:00",
       "Futebol",
+      "Liga Portugal 2",
+      "AVS × Portimonense",
+      [
+        [
+          "Sport TV+",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "ptliga1080712"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "11:00",
+      "Futebol",
+      "Ligue 1",
+      "Lorient × Lille",
+      [
+        [
+          "Ligue 1+",
+          "paid",
+          "FR"
+        ],
+        [
+          "CazéTV",
+          "unknown",
+          "BR"
+        ]
+      ],
+      [
+        "frligue0612",
+        "brscore13"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "11:00",
+      "Futebol",
       "Premier League",
       "Arsenal × Bournemouth",
       [
@@ -20809,46 +21513,6 @@
         "gbpl0712",
         "gbsky0712",
         "itvir0712"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "11:00",
-      "Futebol",
-      "Liga Portugal 2",
-      "AVS × Portimonense",
-      [
-        [
-          "Sport TV+",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "ptliga1080712"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "11:00",
-      "Futebol",
-      "Women's Super League",
-      "Birmingham City Women × Liverpool Women",
-      [
-        [
-          "Sky Sports Mix",
-          "paid",
-          "GB"
-        ],
-        [
-          "WSL YouTube",
-          "free",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712",
-        "uk0912wsl"
       ]
     ],
     [
@@ -20885,18 +21549,24 @@
       "2026-12-13",
       "11:00",
       "Futebol",
-      "Serie B",
-      "Cremonese × Carrarese",
+      "Premier League",
+      "Sunderland × Nottingham Forest",
       [
         [
-          "DAZN",
+          "Disney+",
+          "unknown",
+          "BR"
+        ],
+        [
+          "Sky Sports",
           "paid",
-          "IT"
+          "GB"
         ]
       ],
       [
-        "virgilio0912eve",
-        "legab0912eve"
+        "brscore13",
+        "gbpl0712",
+        "gbsky0712"
       ]
     ],
     [
@@ -20932,23 +21602,18 @@
       "2026-12-13",
       "11:00",
       "Futebol",
-      "Ligue 1",
-      "Lorient × Lille",
+      "Serie B",
+      "Cremonese × Carrarese",
       [
         [
-          "Ligue 1+",
+          "DAZN",
           "paid",
-          "FR"
-        ],
-        [
-          "CazéTV",
-          "unknown",
-          "BR"
+          "IT"
         ]
       ],
       [
-        "frligue0612",
-        "brscore13"
+        "virgilio0912eve",
+        "legab0912eve"
       ]
     ],
     [
@@ -20973,30 +21638,6 @@
       "2026-12-13",
       "11:00",
       "Futebol",
-      "Premier League",
-      "Sunderland × Nottingham Forest",
-      [
-        [
-          "Disney+",
-          "unknown",
-          "BR"
-        ],
-        [
-          "Sky Sports",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "brscore13",
-        "gbpl0712",
-        "gbsky0712"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "11:00",
-      "Futebol",
       "Serie B",
       "Virtus Entella × Arezzo",
       [
@@ -21009,6 +21650,29 @@
       [
         "virgilio0912eve",
         "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "11:00",
+      "Futebol",
+      "Women's Super League",
+      "Birmingham City Women × Liverpool Women",
+      [
+        [
+          "Sky Sports Mix",
+          "paid",
+          "GB"
+        ],
+        [
+          "WSL YouTube",
+          "free",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712",
+        "uk0912wsl"
       ]
     ],
     [
@@ -21118,6 +21782,11 @@
           "NOS online",
           "free",
           "NL"
+        ],
+        [
+          "Stan Sport",
+          "paid",
+          "AU"
         ]
       ],
       [
@@ -21132,7 +21801,9 @@
         "uci812e",
         "rtveweek0912",
         "hbomax0912es",
-        "cyc0912eve"
+        "cyc0912eve",
+        "stancx1012eve",
+        "uciglas1012eve"
       ]
     ],
     [
@@ -21198,6 +21869,34 @@
       "2026-12-13",
       "12:00",
       "Futebol",
+      "Frauen-Bundesliga",
+      "Freiburg Feminino × Wolfsburg Feminino",
+      [
+        [
+          "DAZN",
+          "paid",
+          "GB"
+        ],
+        [
+          "MagentaSport",
+          "paid",
+          "DE"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "uk0912women",
+        "fdf0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "12:00",
+      "Futebol",
       "Liga F",
       "Espanyol Feminino × Sevilla Feminino",
       [
@@ -21221,34 +21920,6 @@
         "rtveweek0912",
         "ligaf0912",
         "ligaf0912j14"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "12:00",
-      "Futebol",
-      "Frauen-Bundesliga",
-      "Freiburg Feminino × Wolfsburg Feminino",
-      [
-        [
-          "DAZN",
-          "paid",
-          "GB"
-        ],
-        [
-          "MagentaSport",
-          "paid",
-          "DE"
-        ],
-        [
-          "DAZN",
-          "paid",
-          "DE"
-        ]
-      ],
-      [
-        "uk0912women",
-        "fdf0912eve"
       ]
     ],
     [
@@ -21573,6 +22244,30 @@
     [
       "2026-12-13",
       "13:00",
+      "Futebol",
+      "Copa do Mundo Sub-17",
+      "Espanha × finalista a definir",
+      [
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "fifau171012eve",
+        "fifau17result1012eve",
+        "tvu171012eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "13:00",
       "Futsal",
       "Liga Prime Futsal",
       "Catgas Energia × Noia",
@@ -21646,8 +22341,8 @@
       "2026-12-13",
       "13:00",
       "Vôlei",
-      "Serie A2 Feminina",
-      "Imola × Altino",
+      "Serie A1 Feminina",
+      "Novara × Busto Arsizio",
       [
         [
           "DAZN",
@@ -21669,7 +22364,24 @@
       "13:00",
       "Vôlei",
       "Serie A1 Feminina",
-      "Novara × Busto Arsizio",
+      "Talmassons × Brescia",
+      [
+        [
+          "DAZN",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "lvf812n"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "13:00",
+      "Vôlei",
+      "Serie A2 Feminina",
+      "Imola × Altino",
       [
         [
           "DAZN",
@@ -21705,19 +22417,19 @@
     ],
     [
       "2026-12-13",
-      "13:00",
-      "Vôlei",
-      "Serie A1 Feminina",
-      "Talmassons × Brescia",
+      "13:15",
+      "Futebol",
+      "Ligue 1",
+      "Rennes × Monaco",
       [
         [
-          "DAZN",
-          "unknown",
-          "IT"
+          "Ligue 1+",
+          "paid",
+          "FR"
         ]
       ],
       [
-        "lvf812n"
+        "frligue0612"
       ]
     ],
     [
@@ -21740,37 +22452,20 @@
     ],
     [
       "2026-12-13",
-      "13:15",
-      "Futebol",
-      "Ligue 1",
-      "Rennes × Monaco",
-      [
-        [
-          "Ligue 1+",
-          "paid",
-          "FR"
-        ]
-      ],
-      [
-        "frligue0612"
-      ]
-    ],
-    [
-      "2026-12-13",
       "13:30",
       "Futebol",
-      "Serie C",
-      "Bari × Monopoli",
+      "Bundesliga",
+      "Hoffenheim × Bayern de Munique",
       [
         [
-          "Sky Sport 1",
+          "DAZN",
           "paid",
-          "IT"
+          "DE"
         ]
       ],
       [
-        "virgilio0912eve",
-        "skyserieC0912eve"
+        "dewer0612",
+        "defootball0612"
       ]
     ],
     [
@@ -21806,29 +22501,35 @@
           "Sky Sports",
           "paid",
           "GB"
+        ],
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
         ]
       ],
       [
         "gbpl0712",
-        "gbsky0712"
+        "gbsky0712",
+        "disney1012eve"
       ]
     ],
     [
       "2026-12-13",
       "13:30",
       "Futebol",
-      "Bundesliga",
-      "Hoffenheim × Bayern de Munique",
+      "Serie C",
+      "Bari × Monopoli",
       [
         [
-          "DAZN",
+          "Sky Sport 1",
           "paid",
-          "DE"
+          "IT"
         ]
       ],
       [
-        "dewer0612",
-        "defootball0612"
+        "virgilio0912eve",
+        "skyserieC0912eve"
       ]
     ],
     [
@@ -21847,23 +22548,6 @@
       [
         "gpstock1012am",
         "racer1012am"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "14:00",
-      "Basquete",
-      "NCAA Division I Feminina",
-      "Bowling Green Feminino × Notre Dame Feminino",
-      [
-        [
-          "ACC Network",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "uswomen812"
       ]
     ],
     [
@@ -21906,18 +22590,17 @@
       "2026-12-13",
       "14:00",
       "Basquete",
-      "Serie A",
-      "Trieste × Treviso",
+      "NCAA Division I Feminina",
+      "Bowling Green Feminino × Notre Dame Feminino",
       [
         [
-          "LBATV",
-          "unknown",
-          "IT"
+          "ACC Network",
+          "paid",
+          "US"
         ]
       ],
       [
-        "lba812e",
-        "lbareg812e"
+        "uswomen812"
       ]
     ],
     [
@@ -21940,6 +22623,24 @@
       ],
       [
         "acc812n"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "14:00",
+      "Basquete",
+      "Serie A",
+      "Trieste × Treviso",
+      [
+        [
+          "LBATV",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "lba812e",
+        "lbareg812e"
       ]
     ],
     [
@@ -22045,25 +22746,6 @@
       "2026-12-13",
       "14:00",
       "Vôlei",
-      "Serie A2 Feminina",
-      "Roma Volley × Melendugno",
-      [
-        [
-          "DAZN",
-          "unknown",
-          "IT"
-        ]
-      ],
-      [
-        "lvf812n",
-        "lvfcal1012pm",
-        "lvfroma1012pm"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "14:00",
-      "Vôlei",
       "Serie A1 Feminina",
       "San Giovanni in Marignano × Vallefoglia",
       [
@@ -22080,6 +22762,25 @@
       ],
       [
         "lvf812n"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "14:00",
+      "Vôlei",
+      "Serie A2 Feminina",
+      "Roma Volley × Melendugno",
+      [
+        [
+          "DAZN",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "lvf812n",
+        "lvfcal1012pm",
+        "lvfroma1012pm"
       ]
     ],
     [
@@ -22114,28 +22815,6 @@
       "2026-12-13",
       "14:30",
       "Futebol",
-      "Liga F",
-      "Logroño United × Deportivo Abanca",
-      [
-        [
-          "DAZN",
-          "paid",
-          "ES"
-        ],
-        [
-          "RTVE Play",
-          "free",
-          "ES"
-        ]
-      ],
-      [
-        "ligaf0912j14"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "14:30",
-      "Futebol",
       "LaLiga",
       "Real Sociedad × Getafe",
       [
@@ -22153,6 +22832,28 @@
       [
         "esmov0612",
         "laliga160712pm"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "14:30",
+      "Futebol",
+      "Liga F",
+      "Logroño United × Deportivo Abanca",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "ligaf0912j14"
       ]
     ],
     [
@@ -22200,23 +22901,6 @@
       "2026-12-13",
       "15:00",
       "Basquete",
-      "NCAA Division I Feminina",
-      "LSU Feminino × Houston Feminino",
-      [
-        [
-          "ESPN",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "uswomen812"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "15:00",
-      "Basquete",
       "Liga Endesa",
       "San Pablo Burgos × Barcelona",
       [
@@ -22234,6 +22918,23 @@
       [
         "acb0712pm",
         "acbtv0712pm"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:00",
+      "Basquete",
+      "NCAA Division I Feminina",
+      "LSU Feminino × Houston Feminino",
+      [
+        [
+          "ESPN",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "uswomen812"
       ]
     ],
     [
@@ -22405,13 +23106,19 @@
           "Sky Sport",
           "paid",
           "DE"
+        ],
+        [
+          "Sky Sport 01",
+          "paid",
+          "DE"
         ]
       ],
       [
         "nfl14",
         "usnfl0612",
         "nfl0912eve",
-        "rtl0912eve"
+        "rtl0912eve",
+        "skynfl1012eve"
       ]
     ],
     [
@@ -22533,24 +23240,6 @@
       "2026-12-13",
       "15:30",
       "Futebol",
-      "Serie B",
-      "Modena × Catanzaro",
-      [
-        [
-          "DAZN",
-          "paid",
-          "IT"
-        ]
-      ],
-      [
-        "virgilio0912eve",
-        "legab0912eve"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "15:30",
-      "Futebol",
       "Bundesliga",
       "Werder Bremen × Bayer Leverkusen",
       [
@@ -22579,6 +23268,47 @@
         "dfb0912eve",
         "ukfoot0912eve",
         "virgilio0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:30",
+      "Futebol",
+      "Serie B",
+      "Modena × Catanzaro",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "virgilio0912eve",
+        "legab0912eve"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "15:43",
+      "Automobilismo",
+      "F4 Brasil",
+      "Interlagos — corrida 3",
+      [
+        [
+          "BandSports",
+          "paid",
+          "BR"
+        ],
+        [
+          "F4 Brasil (YouTube)",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "f41012eve",
+        "gpF41012eve"
       ]
     ],
     [
@@ -22679,23 +23409,6 @@
       "2026-12-13",
       "16:00",
       "Futebol",
-      "Premier League",
-      "Crystal Palace × Manchester United",
-      [
-        [
-          "TNT Sports 1",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbtnt0612"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "16:00",
-      "Futebol",
       "Campeonato Paulista Feminino",
       "Palmeiras × São Paulo",
       [
@@ -22727,6 +23440,23 @@
     [
       "2026-12-13",
       "16:00",
+      "Futebol",
+      "Premier League",
+      "Crystal Palace × Manchester United",
+      [
+        [
+          "TNT Sports 1",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbtnt0612"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "16:00",
       "Futsal",
       "Liga Prime Futsal",
       "Wanapix × El Ejido",
@@ -22740,6 +23470,25 @@
       [
         "rfef0912eve",
         "rfef0912eve2"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "16:00",
+      "Vôlei",
+      "Mundial de Clubes Feminino",
+      "Disputa do 3º lugar — equipes a definir",
+      [
+        [
+          "ge TV",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "gemundvol1012eve",
+        "mundvoltv1012eve",
+        "vworld1012eve"
       ]
     ],
     [
@@ -22812,12 +23561,18 @@
           "TNT Sports 2",
           "paid",
           "GB"
+        ],
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
         ]
       ],
       [
         "itserieall0612",
         "itserie0612",
-        "gbtnt0612"
+        "gbtnt0612",
+        "disney1012eve"
       ]
     ],
     [
@@ -22847,23 +23602,6 @@
       "2026-12-13",
       "17:30",
       "Basquete",
-      "NCAA Division I Masculina",
-      "LSU × Houston",
-      [
-        [
-          "ESPN",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "ussec812"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "17:30",
-      "Basquete",
       "NBA",
       "Toronto Raptors × Oklahoma City Thunder",
       [
@@ -22880,6 +23618,23 @@
       ],
       [
         "usnbatv0612"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "17:30",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "LSU × Houston",
+      [
+        [
+          "ESPN",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "ussec812"
       ]
     ],
     [
@@ -23017,6 +23772,11 @@
           "Sky Sport",
           "paid",
           "DE"
+        ],
+        [
+          "Sky Sport 01",
+          "paid",
+          "DE"
         ]
       ],
       [
@@ -23024,7 +23784,8 @@
         "usnfl0612",
         "nfl0912eve",
         "skynfl0912eve",
-        "rtl0912eve"
+        "rtl0912eve",
+        "skynfl1012eve"
       ]
     ],
     [
@@ -23076,6 +23837,30 @@
       ],
       [
         "uswomen812"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "20:00",
+      "Vôlei",
+      "Mundial de Clubes Feminino",
+      "Final — equipes a definir",
+      [
+        [
+          "SporTV 2",
+          "paid",
+          "BR"
+        ],
+        [
+          "ge TV",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "gemundvol1012eve",
+        "mundvoltv1012eve",
+        "vworld1012eve"
       ]
     ],
     [
@@ -23135,13 +23920,29 @@
           "Sky Sports NFL",
           "paid",
           "GB"
+        ],
+        [
+          "Sky Sport NFL",
+          "paid",
+          "DE"
+        ],
+        [
+          "Sky Sport Top Event",
+          "paid",
+          "DE"
+        ],
+        [
+          "RTL",
+          "free",
+          "DE"
         ]
       ],
       [
         "nfl14",
         "usnfl0612",
         "nfl0912eve",
-        "skynfl0912eve"
+        "skynfl0912eve",
+        "skynfl1012eve"
       ]
     ],
     [
@@ -23607,6 +24408,23 @@
       "2026-12-14",
       "16:45",
       "Futebol",
+      "Ligue 2",
+      "Sochaux × Montpellier",
+      [
+        [
+          "beIN Sports 1",
+          "paid",
+          "FR"
+        ]
+      ],
+      [
+        "frL2j150712"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "16:45",
+      "Futebol",
       "Serie A",
       "Juventus × Monza",
       [
@@ -23636,23 +24454,6 @@
         "itserie0612",
         "brscore140712",
         "flashde140712pm"
-      ]
-    ],
-    [
-      "2026-12-14",
-      "16:45",
-      "Futebol",
-      "Ligue 2",
-      "Sochaux × Montpellier",
-      [
-        [
-          "beIN Sports 1",
-          "paid",
-          "FR"
-        ]
-      ],
-      [
-        "frL2j150712"
       ]
     ],
     [
@@ -23745,6 +24546,25 @@
     ],
     [
       "2026-12-14",
+      "17:45",
+      "Futebol",
+      "Liga Portugal 2",
+      "Chaves × Porto B",
+      [
+        [
+          "Sport TV 1",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "fotmobpt1012eve",
+        "chaves1012eve",
+        "ptliga1080712"
+      ]
+    ],
+    [
+      "2026-12-14",
       "18:30",
       "Vôlei",
       "Superliga Feminina",
@@ -23775,6 +24595,30 @@
       ],
       [
         "lnb812n"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "21:00",
+      "Basquete",
+      "NBA",
+      "Philadelphia 76ers × Orlando Magic",
+      [
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
+        ],
+        [
+          "Peacock",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "disney1012eve",
+        "magic1012eve",
+        "nbasbugle1012eve"
       ]
     ],
     [
@@ -23850,12 +24694,28 @@
           "Sky Sports NFL",
           "paid",
           "GB"
+        ],
+        [
+          "Sky Sport NFL",
+          "paid",
+          "DE"
+        ],
+        [
+          "Sky Sport Top Event",
+          "paid",
+          "DE"
+        ],
+        [
+          "RTL",
+          "free",
+          "DE"
         ]
       ],
       [
         "nfl14",
         "nfl0912eve",
-        "skynfl0912eve"
+        "skynfl0912eve",
+        "skynfl1012eve"
       ]
     ],
     [
@@ -24340,23 +25200,6 @@
       "2026-12-15",
       "16:45",
       "Futebol",
-      "League Two",
-      "Colchester United × Port Vale",
-      [
-        [
-          "Sky Sports+",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712"
-      ]
-    ],
-    [
-      "2026-12-15",
-      "16:45",
-      "Futebol",
       "League One",
       "Doncaster Rovers × Oxford United",
       [
@@ -24389,71 +25232,19 @@
     ],
     [
       "2026-12-15",
-      "17:00",
+      "16:45",
       "Futebol",
-      "Copa do Rei",
-      "Antequera × Villarreal",
+      "League Two",
+      "Colchester United × Port Vale",
       [
         [
-          "Movistar Plus+",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "rfef812"
-      ]
-    ],
-    [
-      "2026-12-15",
-      "17:00",
-      "Futebol",
-      "Coppa Italia",
-      "Bologna × Palermo",
-      [
-        [
-          "Mediaset",
-          "free",
-          "IT"
-        ],
-        [
-          "Sportmediaset.it",
-          "free",
-          "IT"
-        ],
-        [
-          "Premier Player",
+          "Sky Sports+",
           "paid",
           "GB"
         ]
       ],
       [
-        "itcup812",
-        "itcup2812",
-        "gbfoot812"
-      ]
-    ],
-    [
-      "2026-12-15",
-      "17:00",
-      "Futebol",
-      "Copa do Rei",
-      "Cartagena × Sevilla",
-      [
-        [
-          "Movistar Plus+",
-          "paid",
-          "ES"
-        ],
-        [
-          "Premier Player",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "rfef812",
-        "gbfoot812"
+        "gbsky0712"
       ]
     ],
     [
@@ -24486,6 +25277,46 @@
       "17:00",
       "Futebol",
       "Copa do Rei",
+      "Antequera × Villarreal",
+      [
+        [
+          "Movistar Plus+",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef812"
+      ]
+    ],
+    [
+      "2026-12-15",
+      "17:00",
+      "Futebol",
+      "Copa do Rei",
+      "Cartagena × Sevilla",
+      [
+        [
+          "Movistar Plus+",
+          "paid",
+          "ES"
+        ],
+        [
+          "Premier Player",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "rfef812",
+        "gbfoot812"
+      ]
+    ],
+    [
+      "2026-12-15",
+      "17:00",
+      "Futebol",
+      "Copa do Rei",
       "Real Zaragoza × Barcelona",
       [
         [
@@ -24506,6 +25337,35 @@
       ],
       [
         "rfef812",
+        "gbfoot812"
+      ]
+    ],
+    [
+      "2026-12-15",
+      "17:00",
+      "Futebol",
+      "Coppa Italia",
+      "Bologna × Palermo",
+      [
+        [
+          "Mediaset",
+          "free",
+          "IT"
+        ],
+        [
+          "Sportmediaset.it",
+          "free",
+          "IT"
+        ],
+        [
+          "Premier Player",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "itcup812",
+        "itcup2812",
         "gbfoot812"
       ]
     ],
@@ -25122,24 +25982,6 @@
       "2026-12-16",
       "15:00",
       "Futebol",
-      "Taça de Portugal",
-      "Marítimo × Lusitânia Lourosa",
-      [
-        [
-          "Canal 11",
-          "unknown",
-          "PT"
-        ]
-      ],
-      [
-        "pttaca0712",
-        "ptvs0712"
-      ]
-    ],
-    [
-      "2026-12-16",
-      "15:00",
-      "Futebol",
       "Copa do Rei",
       "Reus Reddis × Real Sociedad",
       [
@@ -25157,6 +25999,24 @@
       [
         "rfef812",
         "gbfoot812"
+      ]
+    ],
+    [
+      "2026-12-16",
+      "15:00",
+      "Futebol",
+      "Taça de Portugal",
+      "Marítimo × Lusitânia Lourosa",
+      [
+        [
+          "Canal 11",
+          "unknown",
+          "PT"
+        ]
+      ],
+      [
+        "pttaca0712",
+        "ptvs0712"
       ]
     ],
     [
@@ -25411,6 +26271,42 @@
       "2026-12-16",
       "17:00",
       "Futebol",
+      "Carabao Cup",
+      "Liverpool × Bournemouth",
+      [
+        [
+          "ITV1",
+          "free",
+          "GB"
+        ],
+        [
+          "Sky Sports Main Event",
+          "paid",
+          "GB"
+        ],
+        [
+          "Sky Sports Football",
+          "paid",
+          "GB"
+        ],
+        [
+          "beIN Sports",
+          "paid",
+          "FR"
+        ]
+      ],
+      [
+        "gbsky0712",
+        "eflcup1012pm",
+        "skylive812e",
+        "frguide1012pm",
+        "frliv1012pm"
+      ]
+    ],
+    [
+      "2026-12-16",
+      "17:00",
+      "Futebol",
       "Copa do Rei",
       "Arosa × Atlético de Madrid",
       [
@@ -25427,6 +26323,86 @@
       ],
       [
         "rfef812",
+        "gbfoot812"
+      ]
+    ],
+    [
+      "2026-12-16",
+      "17:00",
+      "Futebol",
+      "Copa do Rei",
+      "Mirandés × Deportivo La Coruña",
+      [
+        [
+          "Movistar Plus+",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef812"
+      ]
+    ],
+    [
+      "2026-12-16",
+      "17:00",
+      "Futebol",
+      "Copa do Rei",
+      "Rayo Majadahonda × Osasuna",
+      [
+        [
+          "Movistar Plus+",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef812"
+      ]
+    ],
+    [
+      "2026-12-16",
+      "17:00",
+      "Futebol",
+      "Copa do Rei",
+      "Sant Andreu × Valencia",
+      [
+        [
+          "Movistar Plus+",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "rfef812"
+      ]
+    ],
+    [
+      "2026-12-16",
+      "17:00",
+      "Futebol",
+      "Coppa Italia",
+      "Napoli × Fiorentina",
+      [
+        [
+          "Mediaset",
+          "free",
+          "IT"
+        ],
+        [
+          "Sportmediaset.it",
+          "free",
+          "IT"
+        ],
+        [
+          "Premier Sports 2",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "itcup812",
+        "itcup2812",
         "gbfoot812"
       ]
     ],
@@ -25619,42 +26595,6 @@
       "2026-12-16",
       "17:00",
       "Futebol",
-      "Carabao Cup",
-      "Liverpool × Bournemouth",
-      [
-        [
-          "ITV1",
-          "free",
-          "GB"
-        ],
-        [
-          "Sky Sports Main Event",
-          "paid",
-          "GB"
-        ],
-        [
-          "Sky Sports Football",
-          "paid",
-          "GB"
-        ],
-        [
-          "beIN Sports",
-          "paid",
-          "FR"
-        ]
-      ],
-      [
-        "gbsky0712",
-        "eflcup1012pm",
-        "skylive812e",
-        "frguide1012pm",
-        "frliv1012pm"
-      ]
-    ],
-    [
-      "2026-12-16",
-      "17:00",
-      "Futebol",
       "UEFA Women's Champions League",
       "Lyon Feminino × Häcken Feminino",
       [
@@ -25761,52 +26701,6 @@
         "uwclpt812",
         "cbsuwcl0912eve",
         "paramountuwcl0912eve"
-      ]
-    ],
-    [
-      "2026-12-16",
-      "17:00",
-      "Futebol",
-      "Copa do Rei",
-      "Mirandés × Deportivo La Coruña",
-      [
-        [
-          "Movistar Plus+",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "rfef812"
-      ]
-    ],
-    [
-      "2026-12-16",
-      "17:00",
-      "Futebol",
-      "Coppa Italia",
-      "Napoli × Fiorentina",
-      [
-        [
-          "Mediaset",
-          "free",
-          "IT"
-        ],
-        [
-          "Sportmediaset.it",
-          "free",
-          "IT"
-        ],
-        [
-          "Premier Sports 2",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "itcup812",
-        "itcup2812",
-        "gbfoot812"
       ]
     ],
     [
@@ -25930,23 +26824,6 @@
       "2026-12-16",
       "17:00",
       "Futebol",
-      "Copa do Rei",
-      "Rayo Majadahonda × Osasuna",
-      [
-        [
-          "Movistar Plus+",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "rfef812"
-      ]
-    ],
-    [
-      "2026-12-16",
-      "17:00",
-      "Futebol",
       "UEFA Women's Champions League",
       "Roma Feminino × Real Madrid Feminino",
       [
@@ -25997,23 +26874,6 @@
         "uwclpt812",
         "cbsuwcl0912eve",
         "paramountuwcl0912eve"
-      ]
-    ],
-    [
-      "2026-12-16",
-      "17:00",
-      "Futebol",
-      "Copa do Rei",
-      "Sant Andreu × Valencia",
-      [
-        [
-          "Movistar Plus+",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "rfef812"
       ]
     ],
     [
@@ -26310,6 +27170,30 @@
       ],
       [
         "ussec812"
+      ]
+    ],
+    [
+      "2026-12-16",
+      "23:30",
+      "Basquete",
+      "NBA",
+      "Los Angeles Lakers × Minnesota Timberwolves",
+      [
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
+        ],
+        [
+          "ESPN",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "disney1012eve",
+        "wolves1012eve",
+        "nbasbugle1012eve"
       ]
     ],
     [
@@ -26807,6 +27691,93 @@
       "2026-12-17",
       "17:00",
       "Futebol",
+      "Carabao Cup",
+      "Fleetwood Town × Everton",
+      [
+        [
+          "ITV1",
+          "free",
+          "GB"
+        ],
+        [
+          "Sky Sports Main Event",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712",
+        "skylive812e",
+        "eflcup1012pm"
+      ]
+    ],
+    [
+      "2026-12-17",
+      "17:00",
+      "Futebol",
+      "Copa do Rei",
+      "Granada × Athletic Bilbao",
+      [
+        [
+          "Movistar Plus+",
+          "paid",
+          "ES"
+        ],
+        [
+          "Premier Sports 1",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "rfef812",
+        "gbfoot812"
+      ]
+    ],
+    [
+      "2026-12-17",
+      "17:00",
+      "Futebol",
+      "Copa do Rei",
+      "Real Ávila × Real Madrid",
+      [
+        [
+          "Movistar Plus+",
+          "paid",
+          "ES"
+        ],
+        [
+          "Premier Sports 2",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "rfef812",
+        "gbfoot812"
+      ]
+    ],
+    [
+      "2026-12-17",
+      "17:00",
+      "Futebol",
+      "League Two",
+      "Crewe Alexandra × Salford City",
+      [
+        [
+          "Sky Sports Football",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712"
+      ]
+    ],
+    [
+      "2026-12-17",
+      "17:00",
+      "Futebol",
       "UEFA Conference League",
       "Ajax × Getafe",
       [
@@ -26878,23 +27849,6 @@
       "2026-12-17",
       "17:00",
       "Futebol",
-      "League Two",
-      "Crewe Alexandra × Salford City",
-      [
-        [
-          "Sky Sports Football",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712"
-      ]
-    ],
-    [
-      "2026-12-17",
-      "17:00",
-      "Futebol",
       "UEFA Conference League",
       "Crvena Zvezda × Trabzonspor",
       [
@@ -26931,30 +27885,6 @@
       "2026-12-17",
       "17:00",
       "Futebol",
-      "Carabao Cup",
-      "Fleetwood Town × Everton",
-      [
-        [
-          "ITV1",
-          "free",
-          "GB"
-        ],
-        [
-          "Sky Sports Main Event",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712",
-        "skylive812e",
-        "eflcup1012pm"
-      ]
-    ],
-    [
-      "2026-12-17",
-      "17:00",
-      "Futebol",
       "UEFA Conference League",
       "Gent × Brann",
       [
@@ -26967,29 +27897,6 @@
       [
         "conf812n",
         "uefa812n"
-      ]
-    ],
-    [
-      "2026-12-17",
-      "17:00",
-      "Futebol",
-      "Copa do Rei",
-      "Granada × Athletic Bilbao",
-      [
-        [
-          "Movistar Plus+",
-          "paid",
-          "ES"
-        ],
-        [
-          "Premier Sports 1",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "rfef812",
-        "gbfoot812"
       ]
     ],
     [
@@ -27162,29 +28069,6 @@
       [
         "conf812n",
         "uefa812n"
-      ]
-    ],
-    [
-      "2026-12-17",
-      "17:00",
-      "Futebol",
-      "Copa do Rei",
-      "Real Ávila × Real Madrid",
-      [
-        [
-          "Movistar Plus+",
-          "paid",
-          "ES"
-        ],
-        [
-          "Premier Sports 2",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "rfef812",
-        "gbfoot812"
       ]
     ],
     [
@@ -27474,12 +28358,18 @@
           "Sky Sports NFL",
           "paid",
           "GB"
+        ],
+        [
+          "Sky Sport NFL",
+          "paid",
+          "DE"
         ]
       ],
       [
         "usnfl150712",
         "nfl0912eve",
-        "skynfl0912eve"
+        "skynfl0912eve",
+        "skydeplan1012eve"
       ]
     ],
     [
@@ -28122,42 +29012,6 @@
       "2026-12-18",
       "16:45",
       "Futebol",
-      "Serie A",
-      "Lecce × Inter de Milão",
-      [
-        [
-          "DAZN",
-          "paid",
-          "IT"
-        ],
-        [
-          "TNT Sports 3",
-          "paid",
-          "GB"
-        ],
-        [
-          "DAZN",
-          "paid",
-          "ES"
-        ],
-        [
-          "Sport TV 1",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "itserieall0612",
-        "itserie0612",
-        "gbtnt0612",
-        "es1812e",
-        "pt1812e"
-      ]
-    ],
-    [
-      "2026-12-18",
-      "16:45",
-      "Futebol",
       "Coupe de France",
       "Stade Bordelais × Lorient",
       [
@@ -28188,6 +29042,42 @@
       [
         "frcup0712pm",
         "frcup2pm"
+      ]
+    ],
+    [
+      "2026-12-18",
+      "16:45",
+      "Futebol",
+      "Serie A",
+      "Lecce × Inter de Milão",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ],
+        [
+          "TNT Sports 3",
+          "paid",
+          "GB"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ],
+        [
+          "Sport TV 1",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "itserieall0612",
+        "itserie0612",
+        "gbtnt0612",
+        "es1812e",
+        "pt1812e"
       ]
     ],
     [
@@ -28522,23 +29412,6 @@
       "2026-12-19",
       "08:00",
       "Futebol",
-      "Liga Portugal 2",
-      "Académica × AVS",
-      [
-        [
-          "Sport TV",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "ptliga1340712"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "08:00",
-      "Futebol",
       "Frauen-Bundesliga",
       "Köln Feminino × Stuttgart Feminino",
       [
@@ -28561,6 +29434,23 @@
       [
         "uk0912women",
         "kol0912eve"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "08:00",
+      "Futebol",
+      "Liga Portugal 2",
+      "Académica × AVS",
+      [
+        [
+          "Sport TV",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "ptliga1340712"
       ]
     ],
     [
@@ -28614,6 +29504,23 @@
       "2026-12-19",
       "09:00",
       "Futebol",
+      "2. Bundesliga",
+      "St. Pauli × Hertha Berlin",
+      [
+        [
+          "Sky",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dfb0912eve2"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "09:00",
+      "Futebol",
       "Coupe de France",
       "Les Ulis × Saint-Ouen-l'Aumône",
       [
@@ -28626,23 +29533,6 @@
       [
         "frcup0712pm",
         "frcup2pm"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "09:00",
-      "Futebol",
-      "2. Bundesliga",
-      "St. Pauli × Hertha Berlin",
-      [
-        [
-          "Sky",
-          "paid",
-          "DE"
-        ]
-      ],
-      [
-        "dfb0912eve2"
       ]
     ],
     [
@@ -28709,23 +29599,6 @@
       "2026-12-19",
       "09:30",
       "Futebol",
-      "League One",
-      "Barnsley × Huddersfield Town",
-      [
-        [
-          "Sky Sports+",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "09:30",
-      "Futebol",
       "Championship",
       "Birmingham City × West Ham United",
       [
@@ -28749,57 +29622,6 @@
         "gbsky0712",
         "skyefl812e",
         "skylive812e"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "09:30",
-      "Futebol",
-      "Premier League",
-      "Brentford × Newcastle",
-      [
-        [
-          "TNT Sports 1",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbtnt0612"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "09:30",
-      "Futebol",
-      "League Two",
-      "Northampton Town × Exeter City",
-      [
-        [
-          "Sky Sports+",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "09:30",
-      "Futebol",
-      "League One",
-      "Sheffield Wednesday × Luton Town",
-      [
-        [
-          "Sky Sports+",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712"
       ]
     ],
     [
@@ -28834,6 +29656,74 @@
       ],
       [
         "gbsky0712"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "09:30",
+      "Futebol",
+      "League One",
+      "Barnsley × Huddersfield Town",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "09:30",
+      "Futebol",
+      "League One",
+      "Sheffield Wednesday × Luton Town",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "09:30",
+      "Futebol",
+      "League Two",
+      "Northampton Town × Exeter City",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "09:30",
+      "Futebol",
+      "Premier League",
+      "Brentford × Newcastle",
+      [
+        [
+          "TNT Sports 1",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbtnt0612"
       ]
     ],
     [
@@ -28905,6 +29795,11 @@
           "RTVE Play",
           "free",
           "ES"
+        ],
+        [
+          "Stan Sport",
+          "paid",
+          "AU"
         ]
       ],
       [
@@ -28916,7 +29811,8 @@
         "floof812e",
         "uci812e",
         "cyc0912eve",
-        "cxes0912eve"
+        "cxes0912eve",
+        "stancx1012eve"
       ]
     ],
     [
@@ -29144,6 +30040,11 @@
           "RTVE Play",
           "free",
           "ES"
+        ],
+        [
+          "Stan Sport",
+          "paid",
+          "AU"
         ]
       ],
       [
@@ -29155,7 +30056,8 @@
         "floof812e",
         "uci812e",
         "cyc0912eve",
-        "cxes0912eve"
+        "cxes0912eve",
+        "stancx1012eve"
       ]
     ],
     [
@@ -29198,24 +30100,6 @@
       "2026-12-19",
       "11:30",
       "Futebol",
-      "Coupe de France",
-      "Chambly × Épinal",
-      [
-        [
-          "beIN Sports (multiplex)",
-          "paid",
-          "FR"
-        ]
-      ],
-      [
-        "frcup0712pm",
-        "frcup2pm"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "11:30",
-      "Futebol",
       "Bundesliga",
       "Elversberg × Hamburger SV",
       [
@@ -29234,8 +30118,26 @@
       "2026-12-19",
       "11:30",
       "Futebol",
+      "Bundesliga",
+      "Mainz × Köln",
+      [
+        [
+          "Sky",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "sk19eve",
+        "dfb0912eve2"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "11:30",
+      "Futebol",
       "Coupe de France",
-      "Limonest × Annecy",
+      "Chambly × Épinal",
       [
         [
           "beIN Sports (multiplex)",
@@ -29252,18 +30154,18 @@
       "2026-12-19",
       "11:30",
       "Futebol",
-      "Bundesliga",
-      "Mainz × Köln",
+      "Coupe de France",
+      "Limonest × Annecy",
       [
         [
-          "Sky",
+          "beIN Sports (multiplex)",
           "paid",
-          "DE"
+          "FR"
         ]
       ],
       [
-        "sk19eve",
-        "dfb0912eve2"
+        "frcup0712pm",
+        "frcup2pm"
       ]
     ],
     [
@@ -29342,12 +30244,12 @@
       "2026-12-19",
       "12:00",
       "Rúgbi",
-      "United Rugby Championship",
-      "Cardiff Rugby × Dragons",
+      "Celtic Challenge",
+      "Edinburgh Rugby Women × Glasgow Warriors Women",
       [
         [
-          "Premier Sports 2",
-          "paid",
+          "BBC iPlayer",
+          "free",
           "GB"
         ]
       ],
@@ -29359,12 +30261,12 @@
       "2026-12-19",
       "12:00",
       "Rúgbi",
-      "Celtic Challenge",
-      "Edinburgh Rugby Women × Glasgow Warriors Women",
+      "United Rugby Championship",
+      "Cardiff Rugby × Dragons",
       [
         [
-          "BBC iPlayer",
-          "free",
+          "Premier Sports 2",
+          "paid",
           "GB"
         ]
       ],
@@ -29608,24 +30510,6 @@
       "2026-12-19",
       "14:00",
       "Futebol",
-      "Serie A",
-      "Milan × Como",
-      [
-        [
-          "DAZN",
-          "paid",
-          "IT"
-        ]
-      ],
-      [
-        "itserieall0612",
-        "itserie0612"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "14:00",
-      "Futebol",
       "Coupe de France",
       "Racing Club de France × Le Havre",
       [
@@ -29656,6 +30540,24 @@
       [
         "frcup0712pm",
         "frcup2pm"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "14:00",
+      "Futebol",
+      "Serie A",
+      "Milan × Como",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "itserieall0612",
+        "itserie0612"
       ]
     ],
     [
@@ -29721,18 +30623,24 @@
       "2026-12-19",
       "14:30",
       "Futebol",
-      "Premier League",
-      "Liverpool × Tottenham",
+      "Bundesliga",
+      "RB Leipzig × Borussia Dortmund",
       [
         [
-          "Sky Sports",
+          "Sky Sports Football",
           "paid",
           "GB"
+        ],
+        [
+          "Sky",
+          "paid",
+          "DE"
         ]
       ],
       [
-        "gbpl0712",
-        "gbsky0712"
+        "gbsky0712",
+        "debl812",
+        "dfb812"
       ]
     ],
     [
@@ -29756,24 +30664,24 @@
       "2026-12-19",
       "14:30",
       "Futebol",
-      "Bundesliga",
-      "RB Leipzig × Borussia Dortmund",
+      "Premier League",
+      "Liverpool × Tottenham",
       [
         [
-          "Sky Sports Football",
+          "Sky Sports",
           "paid",
           "GB"
         ],
         [
-          "Sky",
+          "Disney+ Premium",
           "paid",
-          "DE"
+          "BR"
         ]
       ],
       [
+        "gbpl0712",
         "gbsky0712",
-        "debl812",
-        "dfb812"
+        "disney1012eve"
       ]
     ],
     [
@@ -29798,23 +30706,6 @@
       "2026-12-19",
       "15:00",
       "Futebol",
-      "Liga Portugal",
-      "Alverca × Gil Vicente",
-      [
-        [
-          "Sport TV",
-          "paid",
-          "PT"
-        ]
-      ],
-      [
-        "ptliga1290712"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "15:00",
-      "Futebol",
       "Copa de la Reina",
       "Argual × Real Madrid Feminino",
       [
@@ -29826,6 +30717,23 @@
       ],
       [
         "rfef1012am"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "15:00",
+      "Futebol",
+      "Liga Portugal",
+      "Alverca × Gil Vicente",
+      [
+        [
+          "Sport TV",
+          "paid",
+          "PT"
+        ]
+      ],
+      [
+        "ptliga1290712"
       ]
     ],
     [
@@ -29868,28 +30776,6 @@
       "2026-12-19",
       "15:30",
       "Basquete",
-      "NCAA Division I Masculina",
-      "Eastern Michigan × Louisville",
-      [
-        [
-          "CW",
-          "unknown",
-          "US"
-        ],
-        [
-          "ESPN Unlimited",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "acc812n"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "15:30",
-      "Basquete",
       "Liga Endesa",
       "Unicaja × Joventut",
       [
@@ -29910,6 +30796,46 @@
         "acb812e",
         "acbtv812e",
         "acbftv812e"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "15:30",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "Eastern Michigan × Louisville",
+      [
+        [
+          "CW",
+          "unknown",
+          "US"
+        ],
+        [
+          "ESPN Unlimited",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "acc812n"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "16:00",
+      "Basquete",
+      "Basketball Bundesliga",
+      "Würzburg Baskets × SYNTAINICS MBC",
+      [
+        [
+          "Dyn",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "bbl0712e",
+        "dynbbl0712e"
       ]
     ],
     [
@@ -29946,24 +30872,6 @@
       [
         "lba812e",
         "lbareg812e"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "16:00",
-      "Basquete",
-      "Basketball Bundesliga",
-      "Würzburg Baskets × SYNTAINICS MBC",
-      [
-        [
-          "Dyn",
-          "paid",
-          "DE"
-        ]
-      ],
-      [
-        "bbl0712e",
-        "dynbbl0712e"
       ]
     ],
     [
@@ -30099,6 +31007,25 @@
     ],
     [
       "2026-12-19",
+      "16:10",
+      "Tênis",
+      "One Last Backhand",
+      "Stan Wawrinka × Gaël Monfils — exibição",
+      [
+        [
+          "Sky Sports Tennis",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "waw1012eve",
+        "wawticket1012eve",
+        "wheretennis1012eve"
+      ]
+    ],
+    [
+      "2026-12-19",
       "16:30",
       "Basquete",
       "Serie A",
@@ -30206,28 +31133,17 @@
           "Sky Sport",
           "paid",
           "IT"
-        ]
-      ],
-      [
-        "itserieall0612",
-        "itserie0612"
-      ]
-    ],
-    [
-      "2026-12-19",
-      "17:00",
-      "Basquete",
-      "NBB",
-      "Caxias do Sul × São José",
-      [
+        ],
         [
-          "NBB (YouTube)",
-          "free",
+          "Disney+ Premium",
+          "paid",
           "BR"
         ]
       ],
       [
-        "lnb812n"
+        "itserieall0612",
+        "itserie0612",
+        "disney1012eve"
       ]
     ],
     [
@@ -30252,18 +31168,18 @@
     [
       "2026-12-19",
       "17:00",
-      "Futebol",
-      "LaLiga",
-      "Barcelona × Real Sociedad",
+      "Basquete",
+      "NBB",
+      "Caxias do Sul × São José",
       [
         [
-          "Movistar LaLiga",
-          "paid",
-          "ES"
+          "NBB (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
-        "laliga170712pm"
+        "lnb812n"
       ]
     ],
     [
@@ -30282,6 +31198,23 @@
       [
         "frcup0712pm",
         "frcup2pm"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "17:00",
+      "Futebol",
+      "LaLiga",
+      "Barcelona × Real Sociedad",
+      [
+        [
+          "Movistar LaLiga",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "laliga170712pm"
       ]
     ],
     [
@@ -30774,6 +31707,23 @@
       "2026-12-20",
       "09:00",
       "Futebol",
+      "Copa de la Reina",
+      "Eibar × Costa Adeje Tenerife Feminino",
+      [
+        [
+          "Televisión Canaria",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "rfef1012am"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "09:00",
+      "Futebol",
       "Scottish Premiership",
       "Aberdeen × Celtic",
       [
@@ -30802,23 +31752,6 @@
       ],
       [
         "gbsky0712"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "09:00",
-      "Futebol",
-      "Copa de la Reina",
-      "Eibar × Costa Adeje Tenerife Feminino",
-      [
-        [
-          "Televisión Canaria",
-          "free",
-          "ES"
-        ]
-      ],
-      [
-        "rfef1012am"
       ]
     ],
     [
@@ -31000,6 +31933,11 @@
           "RTVE Play",
           "free",
           "ES"
+        ],
+        [
+          "Stan Sport",
+          "paid",
+          "AU"
         ]
       ],
       [
@@ -31010,24 +31948,8 @@
         "floof812e",
         "uci812e",
         "cyc0912eve",
-        "cxes0912eve"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "10:00",
-      "Futebol",
-      "League Two",
-      "Colchester United × Fleetwood Town",
-      [
-        [
-          "Sky Sports+",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712"
+        "cxes0912eve",
+        "stancx1012eve"
       ]
     ],
     [
@@ -31045,6 +31967,23 @@
       ],
       [
         "laliga170712pm"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "10:00",
+      "Futebol",
+      "League Two",
+      "Colchester United × Fleetwood Town",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712"
       ]
     ],
     [
@@ -31177,28 +32116,6 @@
       "2026-12-20",
       "11:00",
       "Basquete",
-      "NBB",
-      "Sesi Franca × Basquete Cearense",
-      [
-        [
-          "NBB (YouTube)",
-          "free",
-          "BR"
-        ],
-        [
-          "TV Sesi Franca Basquete",
-          "free",
-          "BR"
-        ]
-      ],
-      [
-        "lnb812n"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "11:00",
-      "Basquete",
       "Basketball Bundesliga",
       "Telekom Baskets Bonn × Skyliners Frankfurt",
       [
@@ -31216,19 +32133,23 @@
     [
       "2026-12-20",
       "11:00",
-      "Futebol",
-      "Premier League",
-      "Brighton × Ipswich Town",
+      "Basquete",
+      "NBB",
+      "Sesi Franca × Basquete Cearense",
       [
         [
-          "Sky Sports",
-          "paid",
-          "GB"
+          "NBB (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "TV Sesi Franca Basquete",
+          "free",
+          "BR"
         ]
       ],
       [
-        "gbpl0712",
-        "gbsky0712"
+        "lnb812n"
       ]
     ],
     [
@@ -31252,23 +32173,18 @@
       "2026-12-20",
       "11:00",
       "Futebol",
-      "Women's Super League",
-      "Liverpool Women × Crystal Palace Women",
+      "Premier League",
+      "Brighton × Ipswich Town",
       [
         [
-          "Sky Sports+",
+          "Sky Sports",
           "paid",
-          "GB"
-        ],
-        [
-          "WSL YouTube",
-          "free",
           "GB"
         ]
       ],
       [
-        "gbsky0712",
-        "uk0912wsl"
+        "gbpl0712",
+        "gbsky0712"
       ]
     ],
     [
@@ -31330,6 +32246,29 @@
       "11:00",
       "Futebol",
       "Women's Super League",
+      "Liverpool Women × Crystal Palace Women",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ],
+        [
+          "WSL YouTube",
+          "free",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712",
+        "uk0912wsl"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "11:00",
+      "Futebol",
+      "Women's Super League",
       "West Ham Women × Birmingham City Women",
       [
         [
@@ -31370,8 +32309,8 @@
       "2026-12-20",
       "11:00",
       "Vôlei",
-      "Serie A2 Feminina",
-      "Altafratte Padova × Club Italia",
+      "Serie A1 Feminina",
+      "Busto Arsizio × Conegliano",
       [
         [
           "DAZN",
@@ -31392,8 +32331,8 @@
       "2026-12-20",
       "11:00",
       "Vôlei",
-      "Serie A1 Feminina",
-      "Busto Arsizio × Conegliano",
+      "Serie A2 Feminina",
+      "Altafratte Padova × Club Italia",
       [
         [
           "DAZN",
@@ -31500,6 +32439,11 @@
           "RTVE Play",
           "free",
           "ES"
+        ],
+        [
+          "Stan Sport",
+          "paid",
+          "AU"
         ]
       ],
       [
@@ -31510,7 +32454,8 @@
         "floof812e",
         "uci812e",
         "cyc0912eve",
-        "cxes0912eve"
+        "cxes0912eve",
+        "stancx1012eve"
       ]
     ],
     [
@@ -31528,6 +32473,23 @@
       ],
       [
         "ffbb0912"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "11:30",
+      "Futebol",
+      "Scottish Premiership",
+      "Rangers × Hearts",
+      [
+        [
+          "Sky Sports Football",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "gbsky0712"
       ]
     ],
     [
@@ -31556,23 +32518,6 @@
       [
         "gbsky0712",
         "uk0912wsl"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "11:30",
-      "Futebol",
-      "Scottish Premiership",
-      "Rangers × Hearts",
-      [
-        [
-          "Sky Sports Football",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbsky0712"
       ]
     ],
     [
@@ -31643,28 +32588,6 @@
       "2026-12-20",
       "12:00",
       "Vôlei",
-      "Serie A2 Feminina",
-      "Melendugno × Busto Arsizio",
-      [
-        [
-          "DAZN",
-          "unknown",
-          "IT"
-        ],
-        [
-          "Lega Volley Femminile (YouTube)",
-          "free",
-          "IT"
-        ]
-      ],
-      [
-        "lvf812n"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "12:00",
-      "Vôlei",
       "Serie A1 Feminina",
       "Milano × Macerata",
       [
@@ -31693,6 +32616,28 @@
         [
           "DAZN",
           "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "lvf812n"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "12:00",
+      "Vôlei",
+      "Serie A2 Feminina",
+      "Melendugno × Busto Arsizio",
+      [
+        [
+          "DAZN",
+          "unknown",
+          "IT"
+        ],
+        [
+          "Lega Volley Femminile (YouTube)",
+          "free",
           "IT"
         ]
       ],
@@ -31839,24 +32784,6 @@
       "2026-12-20",
       "13:00",
       "Basquete",
-      "Serie A",
-      "Maxima Roma × Trieste",
-      [
-        [
-          "LBATV",
-          "unknown",
-          "IT"
-        ]
-      ],
-      [
-        "lba812e",
-        "lbareg812e"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "13:00",
-      "Basquete",
       "Liga Endesa",
       "Surne Bilbao × Barcelona",
       [
@@ -31870,6 +32797,24 @@
         "acb812e",
         "acbtv812e",
         "acbftv812e"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "13:00",
+      "Basquete",
+      "Serie A",
+      "Maxima Roma × Trieste",
+      [
+        [
+          "LBATV",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "lba812e",
+        "lbareg812e"
       ]
     ],
     [
@@ -31894,8 +32839,30 @@
       "2026-12-20",
       "13:00",
       "Vôlei",
-      "Serie A2 Feminina",
-      "Altino × Trentino",
+      "Serie A1 Feminina",
+      "Cuneo × Talmassons",
+      [
+        [
+          "DAZN",
+          "unknown",
+          "IT"
+        ],
+        [
+          "Lega Volley Femminile (YouTube)",
+          "free",
+          "IT"
+        ]
+      ],
+      [
+        "lvf812n"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "13:00",
+      "Vôlei",
+      "Serie A1 Feminina",
+      "San Giovanni in Marignano × Firenze",
       [
         [
           "DAZN",
@@ -31911,17 +32878,12 @@
       "2026-12-20",
       "13:00",
       "Vôlei",
-      "Serie A1 Feminina",
-      "Cuneo × Talmassons",
+      "Serie A2 Feminina",
+      "Altino × Trentino",
       [
         [
           "DAZN",
           "unknown",
-          "IT"
-        ],
-        [
-          "Lega Volley Femminile (YouTube)",
-          "free",
           "IT"
         ]
       ],
@@ -31983,41 +32945,6 @@
       ],
       [
         "lvf812n"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "13:00",
-      "Vôlei",
-      "Serie A1 Feminina",
-      "San Giovanni in Marignano × Firenze",
-      [
-        [
-          "DAZN",
-          "unknown",
-          "IT"
-        ]
-      ],
-      [
-        "lvf812n"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "13:30",
-      "Futebol",
-      "Premier League",
-      "Arsenal × Manchester United",
-      [
-        [
-          "Sky Sports",
-          "paid",
-          "GB"
-        ]
-      ],
-      [
-        "gbpl0712",
-        "gbsky0712"
       ]
     ],
     [
@@ -32126,6 +33053,30 @@
       [
         "frcup0712pm",
         "frcup2pm"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "13:30",
+      "Futebol",
+      "Premier League",
+      "Arsenal × Manchester United",
+      [
+        [
+          "Sky Sports",
+          "paid",
+          "GB"
+        ],
+        [
+          "Disney+ Premium",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "gbpl0712",
+        "gbsky0712",
+        "disney1012eve"
       ]
     ],
     [
@@ -32369,23 +33320,6 @@
       "2026-12-20",
       "15:00",
       "Basquete",
-      "NCAA Division I Feminina",
-      "UConn Feminino × LSU Feminino",
-      [
-        [
-          "ABC",
-          "free",
-          "US"
-        ]
-      ],
-      [
-        "ncw812e"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "15:00",
-      "Basquete",
       "Liga Endesa",
       "Zaragoza × Real Madrid",
       [
@@ -32399,6 +33333,23 @@
         "acb812e",
         "acbtv812e",
         "acbftv812e"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "15:00",
+      "Basquete",
+      "NCAA Division I Feminina",
+      "UConn Feminino × LSU Feminino",
+      [
+        [
+          "ABC",
+          "free",
+          "US"
+        ]
+      ],
+      [
+        "ncw812e"
       ]
     ],
     [
@@ -32598,23 +33549,6 @@
       "2026-12-20",
       "16:00",
       "Basquete",
-      "NCAA Division I Masculina",
-      "Gardner-Webb × Georgia",
-      [
-        [
-          "SEC Network",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "ussec812"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "16:00",
-      "Basquete",
       "NCAA Division I Feminina",
       "Morgan State Feminino × Miami Feminino",
       [
@@ -32626,6 +33560,23 @@
       ],
       [
         "ncw812e"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "16:00",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "Gardner-Webb × Georgia",
+      [
+        [
+          "SEC Network",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "ussec812"
       ]
     ],
     [
@@ -32767,23 +33718,6 @@
       "2026-12-20",
       "17:00",
       "Futebol",
-      "LaLiga",
-      "Deportivo La Coruña × Real Madrid",
-      [
-        [
-          "DAZN",
-          "paid",
-          "ES"
-        ]
-      ],
-      [
-        "laliga170712pm"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "17:00",
-      "Futebol",
       "Coupe de France",
       "Reipertswiller × Lens",
       [
@@ -32796,6 +33730,23 @@
       [
         "frcup0712pm",
         "frcup2pm"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "17:00",
+      "Futebol",
+      "LaLiga",
+      "Deportivo La Coruña × Real Madrid",
+      [
+        [
+          "DAZN",
+          "paid",
+          "ES"
+        ]
+      ],
+      [
+        "laliga170712pm"
       ]
     ],
     [
@@ -32922,23 +33873,6 @@
       "2026-12-20",
       "18:00",
       "Basquete",
-      "NCAA Division I Masculina",
-      "Marist × Tennessee",
-      [
-        [
-          "SEC Network",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "ussec812"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "18:00",
-      "Basquete",
       "NCAA Division I Feminina",
       "UTSA Feminino × SMU Feminino",
       [
@@ -32950,6 +33884,23 @@
       ],
       [
         "ncw812e"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "18:00",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "Marist × Tennessee",
+      [
+        [
+          "SEC Network",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "ussec812"
       ]
     ],
     [
@@ -33058,23 +34009,6 @@
       "2026-12-20",
       "21:30",
       "Basquete",
-      "NCAA Division I Masculina",
-      "Illinois × Missouri",
-      [
-        [
-          "ESPN2",
-          "paid",
-          "US"
-        ]
-      ],
-      [
-        "ussec812"
-      ]
-    ],
-    [
-      "2026-12-20",
-      "21:30",
-      "Basquete",
       "NCAA Division I Feminina",
       "South Carolina Feminino × Notre Dame Feminino",
       [
@@ -33086,6 +34020,23 @@
       ],
       [
         "ncw812e"
+      ]
+    ],
+    [
+      "2026-12-20",
+      "21:30",
+      "Basquete",
+      "NCAA Division I Masculina",
+      "Illinois × Missouri",
+      [
+        [
+          "ESPN2",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "ussec812"
       ]
     ],
     [
@@ -33109,12 +34060,18 @@
           "Sky Sports NFL",
           "paid",
           "GB"
+        ],
+        [
+          "Sky Sport NFL",
+          "paid",
+          "DE"
         ]
       ],
       [
         "usnfl150712",
         "nfl0912eve",
-        "skynfl0912eve"
+        "skynfl0912eve",
+        "skydeplan1012eve"
       ]
     ],
     [
@@ -33423,11 +34380,22 @@
           "Sky Sports",
           "paid",
           "GB"
+        ],
+        [
+          "Sky Sports Main Event",
+          "paid",
+          "GB"
+        ],
+        [
+          "Sky Sports Football",
+          "paid",
+          "GB"
         ]
       ],
       [
         "gbpl0712",
-        "gbsky0712"
+        "gbsky0712",
+        "sky2212eve"
       ]
     ],
     [
@@ -34014,6 +34982,23 @@
       "2026-12-22",
       "15:00",
       "Handebol",
+      "2. Handball Bundesliga",
+      "VfL Eintracht Hagen × Eulen Ludwigshafen",
+      [
+        [
+          "Dyn",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dyn2VfL1500"
+      ]
+    ],
+    [
+      "2026-12-22",
+      "15:00",
+      "Handebol",
       "Handball Bundesliga",
       "HC Erlangen × SC Magdeburg",
       [
@@ -34062,23 +35047,6 @@
       [
         "hbl812n",
         "dyn812n"
-      ]
-    ],
-    [
-      "2026-12-22",
-      "15:00",
-      "Handebol",
-      "2. Handball Bundesliga",
-      "VfL Eintracht Hagen × Eulen Ludwigshafen",
-      [
-        [
-          "Dyn",
-          "paid",
-          "DE"
-        ]
-      ],
-      [
-        "dyn2VfL1500"
       ]
     ],
     [
@@ -34137,24 +35105,6 @@
       "2026-12-22",
       "16:00",
       "Basquete",
-      "Euroliga",
-      "ASVEL × Barcelona",
-      [
-        [
-          "MagentaSport",
-          "paid",
-          "DE"
-        ]
-      ],
-      [
-        "magent812e",
-        "skyeu812e"
-      ]
-    ],
-    [
-      "2026-12-22",
-      "16:00",
-      "Basquete",
       "Betclic Élite",
       "Pau-Orthez × Boulazac",
       [
@@ -34167,6 +35117,24 @@
       [
         "frpau812n",
         "frbasket812n"
+      ]
+    ],
+    [
+      "2026-12-22",
+      "16:00",
+      "Basquete",
+      "Euroliga",
+      "ASVEL × Barcelona",
+      [
+        [
+          "MagentaSport",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "magent812e",
+        "skyeu812e"
       ]
     ],
     [
@@ -34242,6 +35210,91 @@
     [
       "2026-12-22",
       "16:00",
+      "Futebol",
+      "EFL Trophy",
+      "Barnet × Leicester City",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "sky2212eve"
+      ]
+    ],
+    [
+      "2026-12-22",
+      "16:00",
+      "Futebol",
+      "EFL Trophy",
+      "Luton Town × Crystal Palace U21",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "sky2212eve"
+      ]
+    ],
+    [
+      "2026-12-22",
+      "16:00",
+      "Futebol",
+      "EFL Trophy",
+      "Notts County × Blackpool",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "sky2212eve"
+      ]
+    ],
+    [
+      "2026-12-22",
+      "16:00",
+      "Futebol",
+      "EFL Trophy",
+      "Wycombe Wanderers × Arsenal U21",
+      [
+        [
+          "Sky Sports+",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "sky2212eve"
+      ]
+    ],
+    [
+      "2026-12-22",
+      "16:00",
+      "Handebol",
+      "2. Handball Bundesliga",
+      "VfL Potsdam × ASV Hamm-Westfalen",
+      [
+        [
+          "Dyn",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dyn2VfL1600"
+      ]
+    ],
+    [
+      "2026-12-22",
+      "16:00",
       "Handebol",
       "Handball Bundesliga",
       "Gummersbach × Füchse Berlin",
@@ -34273,23 +35326,6 @@
       [
         "hbl812n",
         "dyn812n"
-      ]
-    ],
-    [
-      "2026-12-22",
-      "16:00",
-      "Handebol",
-      "2. Handball Bundesliga",
-      "VfL Potsdam × ASV Hamm-Westfalen",
-      [
-        [
-          "Dyn",
-          "paid",
-          "DE"
-        ]
-      ],
-      [
-        "dyn2VfL1600"
       ]
     ],
     [
@@ -34903,6 +35939,39 @@
       ],
       [
         "pt2312"
+      ]
+    ],
+    [
+      "2026-12-23",
+      "15:30",
+      "Futebol",
+      "Copa Maria Bonita Feminina",
+      "Final — equipes a definir",
+      [
+        [
+          "Globo (Nordeste)",
+          "free",
+          "BR"
+        ],
+        [
+          "Globoplay",
+          "unknown",
+          "BR"
+        ],
+        [
+          "SporTV",
+          "paid",
+          "BR"
+        ],
+        [
+          "ge TV",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "fpfmaria1012eve",
+        "maria1012eve"
       ]
     ],
     [
