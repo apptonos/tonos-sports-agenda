@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:08:18Z",
+  "updatedAt": "2026-12-10T15:12:19Z",
   "sources": {
     "ge": {
       "label": "ge — Agenda",
@@ -1860,6 +1860,162 @@
     "mxfinal31012am": {
       "label": "Vocero del Norte — canais da ida",
       "url": "https://www.vocerodelnorte.com/chivas-cruz-azul-donde-ver-final-ida-apertura-2026-horario/"
+    },
+    "oficina1012pm": {
+      "label": "Oficina da Net — agenda 10/12",
+      "url": "https://www.oficinadanet.com.br/entretenimento/74788-jogos-de-hoje-10-12-onde-assistir-futebol-ao-vivo"
+    },
+    "uefacl1012pm": {
+      "label": "UEFA — Conference League rodada 5",
+      "url": "https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/"
+    },
+    "saudi1012pm": {
+      "label": "Saudi Pro League — calendário oficial",
+      "url": "https://images.spl.com.sa/image/private/fl_attachment/prd/m54jmnwpd2embhoz8bvb.pdf#page=7"
+    },
+    "afa1012pm": {
+      "label": "Liga Profesional AFA — final Clausura",
+      "url": "https://www.ligaprofesional.ar/notas/primera/2026/12/07/rosario-central-river-la-gran-final"
+    },
+    "mls1012pm": {
+      "label": "MLS — finais de conferência, datas e canais",
+      "url": "https://www.mlssoccer.com/news/mls-announces-schedule-for-audi-2026-mls-cup-playoffs-conference-finals"
+    },
+    "egypt1012pm": {
+      "label": "AfricaSoccer — horários Campeonato Egípcio",
+      "url": "https://africasoccer.com/thursdays-football-schedule-al-ahly-visit-ghazl-el-mahalla-as-pyramids-face-petrojet/"
+    },
+    "jadwal1012pm": {
+      "label": "Jadwal — Petrojet × Pyramids",
+      "url": "https://jadwallive.com/pt/news/16726"
+    },
+    "islyt1012pm": {
+      "label": "Indian Super League — canal oficial",
+      "url": "https://www.youtube.com/channel/UCJk-aQ7NZtqYtpcqKDt_vZg"
+    },
+    "fnf1012pm": {
+      "label": "FNF — datas e transmissão do Potiguar Feminino",
+      "url": "https://fnf.org.br/fnf-define-datas-das-fases-semifinal-e-final-do-campeonato-potiguar-feminino"
+    },
+    "adez1012pm": {
+      "label": "A DEZ — Campeonato Potiguar Feminino",
+      "url": "https://www.adezfutebol.com.br/competicoes/potiguar-feminino"
+    },
+    "rtvehand1012pm": {
+      "label": "RTVE — horário e transmissão da Espanha no Euro feminino",
+      "url": "https://www.rtve.es/play/noticias/20261202/hora-donde-ver-gratis-tv-europeo-femenino-balonmano-2026/17340728.shtml"
+    },
+    "rtvecal1012pm": {
+      "label": "RTVE — calendário fase principal",
+      "url": "https://www.rtve.es/deportes/20261210/europeo-femenino-balonmano-main-round-previa-opciones-espana/17349337.shtml"
+    },
+    "dhb1012pm": {
+      "label": "DHB — calendário e transmissão da Alemanha",
+      "url": "https://dhb.de/news/hauptrundenauftakt-gegen-gastgeber-polen"
+    },
+    "ardhand1012pm": {
+      "label": "ARD — transmissão Euro feminino 11 e 13/12",
+      "url": "https://www.presseportal.de/pm/6694/6407758"
+    },
+    "espnbowl1012pm": {
+      "label": "ESPN — programação Bowl Season",
+      "url": "https://espnpressroom.com/press-release/espn-events-sets-2026-27-college-football-bowl-slate/"
+    },
+    "ncaam1012pm": {
+      "label": "NCAA — semifinalistas Men's College Cup",
+      "url": "https://www.ncaatickets.com/mens-college-cup-broadcast-info"
+    },
+    "fpv1012pm": {
+      "label": "FPV — jornada Liga Solverde e transmissões",
+      "url": "https://fpvoleibol.pt/fpv/2026/12/09/sc-braga-x-leixoes-sc-em-direto-na-rtp-2/"
+    },
+    "abola1012pm": {
+      "label": "A Bola — transmissão esportiva 10/12",
+      "url": "https://www.abola.pt/noticias/onde-da-a-bola-hoje-pode-ver-em-direto-na-tv-2026120918272081796"
+    },
+    "kiel1012pm": {
+      "label": "Dia de Jogo — Kielce × Sporting",
+      "url": "https://diadejogo.pt/noticias/andebol-industria-kielce-sporting-em-direto-2026-12-10"
+    },
+    "eflcup1012pm": {
+      "label": "EFL — programação das quartas da Carabao Cup",
+      "url": "https://www.efl.com/news/2026/november/04/carabao-cup-quarter-final-schedule-confirmed/"
+    },
+    "frfoot1012pm": {
+      "label": "Programme Foot — Manchester City × Bradford",
+      "url": "https://www.programmefoot.com/competition/angleterre/league-cup/manchester-city-vs-bradford-city-afc"
+    },
+    "frfoot21012pm": {
+      "label": "FootmatchTV — Manchester City × Bradford",
+      "url": "https://footmatchtv.com/match/manchester-city-vs-bradford-20261215"
+    },
+    "frguide1012pm": {
+      "label": "GoalSignal — programação francesa 16/12",
+      "url": "https://goalsignal.com/fr/tv-guide?date=2026-12-16"
+    },
+    "frliv1012pm": {
+      "label": "Sporting Calendar — Liverpool × Bournemouth França",
+      "url": "https://sporting-calendar.com/fr/football/teams/liverpool/"
+    },
+    "skyw1012pm": {
+      "label": "Sky Sports — Women's Super League",
+      "url": "https://www.skysports.com/watch/football-on-sky/competitions/womens-super-league"
+    },
+    "tissot1012pm": {
+      "label": "Tissot Timing — horários Track Cycling Challenge",
+      "url": "https://www.tissottiming.com/2026/ctrchallenge"
+    },
+    "tissotvel1012pm": {
+      "label": "Tissot Velodrome — programação e transmissão",
+      "url": "https://www.tissotvelodrome.ch/home/race-time-1/"
+    },
+    "tissotlive1012pm": {
+      "label": "Tissot Velodrome — transmissão oficial",
+      "url": "https://www.tissotvelodrome.ch/home/track-cycling-challenge-international-competition-uci-c1/live-stream-track-cycling-challenge/"
+    },
+    "spazioten1012pm": {
+      "label": "Spazio Tennis — horários das semifinais e SuperTennis",
+      "url": "https://www.spaziotennis.com/news/calendario-next-gen-atp-finals-2026-orari-diretta-tv-streaming/147837"
+    },
+    "lbf1012pm": {
+      "label": "Lega Basket Femminile — programação 10/12",
+      "url": "https://www.legabasketfemminile.it/it/news/serie-a1-credem-banca-la-presentazione-della-decima-giornata/"
+    },
+    "lbflima1012pm": {
+      "label": "Lega Basket Femminile — FLIMA acesso",
+      "url": "https://www.legabasketfemminile.it/it/news/tutto-il-basket-femminile-della-stagione-2026-2027-su-flima/"
+    },
+    "slalom1012pm": {
+      "label": "Lo Slalom — programação TV Itália 10/12",
+      "url": "https://www.loslalom.it/2026/12/sport-tv-oggi-giovedi-10-dicembre-guida-orari-programma-tv-streaming/"
+    },
+    "cev1012pm": {
+      "label": "CEV — Warszawa × Maaseik",
+      "url": "https://www-old.prod.cev.eu/Competition-Area/MatchPage.aspx?CID=13337&ID=1947&PID=3536&mID=87460&type=LegList"
+    },
+    "fis1012pm": {
+      "label": "FIS — Val Thorens, horários oficiais",
+      "url": "https://www.fis-ski.com/DB/general/event-details.html?eventid=62830&racecodex=8010&seasoncode=2027&sectorcode=FS"
+    },
+    "winter1012pm": {
+      "label": "Winter Club — horários e transmissão das duas provas",
+      "url": "https://winterclub.fr/2026/12/07/skicross-val-thorens-2026-horaires-tv/"
+    },
+    "lvfcal1012pm": {
+      "label": "Lega Volley Femminile — calendário atualizado",
+      "url": "https://www.legavolleyfemminile.it/calendario/?campionato=710272&giornata=0&stagione=0"
+    },
+    "lvfroma1012pm": {
+      "label": "Lega Volley Femminile — confirmação Roma × Melendugno",
+      "url": "https://www.legavolleyfemminile.it/successo-esterno-delle-wolves-a-fasano/"
+    },
+    "ligue1psg1012pm": {
+      "label": "Ligue 1 — PSG × Paris FC, canal exato",
+      "url": "https://ligue1.com/fr/articles/l1_article_6177-ou-et-quand-regarder-psg-paris-fc-j14-l1-2627"
+    },
+    "rtvelive1012pm": {
+      "label": "RTVE — programação de transmissões em direto",
+      "url": "https://www.rtve.es/play/teledeporte/directo/"
     }
   },
   "rows": [
@@ -9939,6 +10095,25 @@
     ],
     [
       "2026-12-10",
+      "08:00",
+      "Futebol",
+      "Campeonato Indiano",
+      "Kerala Blasters × Sporting Club Delhi",
+      [
+        [
+          "Indian Super League (YouTube)",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "gf1012am",
+        "oficina1012pm",
+        "islyt1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
       "08:10",
       "Patinação artística",
       "ISU Grand Prix Final — Chongqing",
@@ -10002,6 +10177,52 @@
         "nbcisu812n",
         "it10812n",
         "ardwinter1012am"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "08:30",
+      "Esqui freestyle",
+      "Copa do Mundo FIS — ski cross",
+      "Val Thorens — prova 1, fase final masculina",
+      [
+        [
+          "Eurosport 1",
+          "paid",
+          "FR"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "FR"
+        ]
+      ],
+      [
+        "fis1012pm",
+        "winter1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "08:54",
+      "Esqui freestyle",
+      "Copa do Mundo FIS — ski cross",
+      "Val Thorens — prova 1, fase final feminina",
+      [
+        [
+          "Eurosport 1",
+          "paid",
+          "FR"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "FR"
+        ]
+      ],
+      [
+        "fis1012pm",
+        "winter1012pm"
       ]
     ],
     [
@@ -10320,12 +10541,37 @@
           "ARD",
           "free",
           "DE"
+        ],
+        [
+          "Eurosport",
+          "paid",
+          "IT"
         ]
       ],
       [
         "biathlon812e",
         "winter812e",
-        "biatde812e"
+        "biatde812e",
+        "slalom1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "10:30",
+      "Futebol",
+      "Campeonato Indiano",
+      "Chennaiyin × Churchill Brothers",
+      [
+        [
+          "Indian Super League (YouTube)",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "gf1012am",
+        "oficina1012pm",
+        "islyt1012pm"
       ]
     ],
     [
@@ -10406,13 +10652,25 @@
           "RTP",
           "free",
           "PT"
+        ],
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
         ]
       ],
       [
         "ehfgroup1012am",
         "ehfcal1012am",
         "rtp1012am",
-        "zdf1012am"
+        "zdf1012am",
+        "rtvehand1012pm",
+        "rtvecal1012pm"
       ]
     ],
     [
@@ -10436,12 +10694,43 @@
           "Rai 2",
           "free",
           "IT"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
         ]
       ],
       [
         "gf1012am",
         "fifa1012am",
-        "figc1012am"
+        "figc1012am",
+        "rtvelive1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "12:00",
+      "Futebol",
+      "Campeonato Egípcio",
+      "Petrojet × Pyramids",
+      [
+        [
+          "Link Alviverde (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "On Sport Max",
+          "unknown",
+          "EG"
+        ]
+      ],
+      [
+        "gf1012am",
+        "oficina1012pm",
+        "egypt1012pm",
+        "jadwal1012pm"
       ]
     ],
     [
@@ -10455,10 +10744,16 @@
           "CazéTV",
           "unknown",
           "BR"
+        ],
+        [
+          "DAZN 1",
+          "paid",
+          "PT"
         ]
       ],
       [
-        "score10"
+        "score10",
+        "abola1012pm"
       ]
     ],
     [
@@ -10490,13 +10785,19 @@
           "RTP",
           "free",
           "PT"
+        ],
+        [
+          "ARD Mediathek",
+          "free",
+          "DE"
         ]
       ],
       [
         "ehfgroup1012am",
         "ehfcal1012am",
         "rtp1012am",
-        "zdf1012am"
+        "zdf1012am",
+        "ardhand1012pm"
       ]
     ],
     [
@@ -10515,11 +10816,17 @@
           "VBTV",
           "paid",
           "BR"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "IT"
         ]
       ],
       [
         "brmundvol0712",
-        "fivb0712"
+        "fivb0712",
+        "slalom1012pm"
       ]
     ],
     [
@@ -10538,6 +10845,31 @@
       [
         "vb812n",
         "it10812n"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "14:30",
+      "Futebol",
+      "Campeonato Saudita",
+      "Al Diriyah × Al Fayha",
+      [
+        [
+          "Canal GOAT (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "BandSports",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "gf1012am",
+        "oficina1012pm",
+        "saudi1012pm"
       ]
     ],
     [
@@ -10576,6 +10908,11 @@
           "WOW",
           "paid",
           "DE"
+        ],
+        [
+          "DAZN 4",
+          "paid",
+          "PT"
         ]
       ],
       [
@@ -10585,7 +10922,8 @@
         "deeuropa0712",
         "dedfb0712",
         "dertl0712",
-        "dfb0912eve"
+        "dfb0912eve",
+        "abola1012pm"
       ]
     ],
     [
@@ -10771,13 +11109,19 @@
           "CazéTV (YouTube)",
           "free",
           "BR"
+        ],
+        [
+          "DAZN 3",
+          "paid",
+          "PT"
         ]
       ],
       [
         "gbtnt0612",
         "espt0712",
         "itvir0712",
-        "caze0912eve"
+        "caze0912eve",
+        "abola1012pm"
       ]
     ],
     [
@@ -10796,11 +11140,17 @@
           "Sky Sport Calcio",
           "paid",
           "IT"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "espt0712",
-        "itvir0712"
+        "itvir0712",
+        "goal07"
       ]
     ],
     [
@@ -10834,6 +11184,11 @@
           "CazéTV (YouTube)",
           "free",
           "BR"
+        ],
+        [
+          "DAZN 2",
+          "paid",
+          "PT"
         ]
       ],
       [
@@ -10841,7 +11196,8 @@
         "espt0712",
         "itvir0712",
         "freuropa0712",
-        "caze0912eve"
+        "caze0912eve",
+        "abola1012pm"
       ]
     ],
     [
@@ -10865,12 +11221,18 @@
           "Sky",
           "paid",
           "IT"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "gbtnt0612",
         "espt0712",
-        "itvir0712"
+        "itvir0712",
+        "goal07"
       ]
     ],
     [
@@ -10900,6 +11262,54 @@
         "espt0712",
         "itvir0712",
         "freuropa0712"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "14:45",
+      "Futebol",
+      "UEFA Conference League",
+      "Riga × Atalanta",
+      [
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "Sky Sport",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "goal07",
+        "uefacl1012pm",
+        "slalom1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "15:00",
+      "Futebol",
+      "Campeonato Egípcio",
+      "Ghazl El Mahalla × Al Ahly",
+      [
+        [
+          "Link Alviverde (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "On Sport",
+          "unknown",
+          "EG"
+        ]
+      ],
+      [
+        "gf1012am",
+        "oficina1012pm",
+        "egypt1012pm"
       ]
     ],
     [
@@ -10959,6 +11369,24 @@
     [
       "2026-12-10",
       "15:30",
+      "Basquete",
+      "Serie A1 Feminina — Itália",
+      "Reyer Venezia × Panthers Roseto",
+      [
+        [
+          "FLIMA",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "lbf1012pm",
+        "lbflima1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "15:30",
       "Tênis",
       "Next Gen ATP Finals",
       "Fase de grupos — sessão noturna",
@@ -10997,6 +11425,11 @@
           "Sky Sport",
           "paid",
           "DE"
+        ],
+        [
+          "Sport TV 6",
+          "paid",
+          "PT"
         ]
       ],
       [
@@ -11012,7 +11445,8 @@
         "frten0712e",
         "frten2e",
         "atpde812e",
-        "atpof812e"
+        "atpof812e",
+        "abola1012pm"
       ]
     ],
     [
@@ -11107,6 +11541,24 @@
       "2026-12-10",
       "16:30",
       "Basquete",
+      "Serie A1 Feminina — Itália",
+      "San Martino di Lupari × Famila Schio",
+      [
+        [
+          "FLIMA",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "lbf1012pm",
+        "lbflima1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "16:30",
+      "Basquete",
       "Euroliga",
       "Valencia Basket × Estrela Vermelha",
       [
@@ -11114,11 +11566,35 @@
           "Movistar Plus+",
           "paid",
           "ES"
+        ],
+        [
+          "Sport TV 1",
+          "paid",
+          "PT"
         ]
       ],
       [
         "movbasket812",
-        "movbasket2812"
+        "movbasket2812",
+        "abola1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "16:30",
+      "Vôlei",
+      "CEV Champions League Masculina",
+      "Projekt Warszawa × Greenyard Maaseik",
+      [
+        [
+          "DAZN",
+          "paid",
+          "IT"
+        ]
+      ],
+      [
+        "cev1012pm",
+        "slalom1012pm"
       ]
     ],
     [
@@ -11152,6 +11628,24 @@
     ],
     [
       "2026-12-10",
+      "16:45",
+      "Handebol",
+      "EHF Champions League",
+      "Industria Kielce × Sporting",
+      [
+        [
+          "Sporting TV",
+          "unknown",
+          "PT"
+        ]
+      ],
+      [
+        "abola1012pm",
+        "kiel1012pm"
+      ]
+    ],
+    [
+      "2026-12-10",
       "17:00",
       "Basquete",
       "Liga Endesa",
@@ -11161,11 +11655,17 @@
           "Movistar Plus+",
           "paid",
           "ES"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "IT"
         ]
       ],
       [
         "movbasket812",
-        "acb812"
+        "acb812",
+        "slalom1012pm"
       ]
     ],
     [
@@ -11224,6 +11724,11 @@
           "TV8",
           "free",
           "IT"
+        ],
+        [
+          "DAZN 3",
+          "paid",
+          "PT"
         ]
       ],
       [
@@ -11235,7 +11740,8 @@
         "dertl0712",
         "dfb0912eve",
         "auvaro1012am",
-        "virg1012am"
+        "virg1012am",
+        "abola1012pm"
       ]
     ],
     [
@@ -11264,13 +11770,19 @@
           "Sport TV 5",
           "paid",
           "PT"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "gbtnt0612",
         "espt0712",
         "itvir0712",
-        "ptben0712"
+        "ptben0712",
+        "goal07"
       ]
     ],
     [
@@ -11318,11 +11830,17 @@
           "CazéTV (YouTube)",
           "free",
           "BR"
+        ],
+        [
+          "DAZN 4",
+          "paid",
+          "PT"
         ]
       ],
       [
         "freuropa0712",
-        "caze0912eve"
+        "caze0912eve",
+        "abola1012pm"
       ]
     ],
     [
@@ -11444,12 +11962,18 @@
           "CANAL+",
           "paid",
           "FR"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "espt0712",
         "itvir0712",
-        "freuropa0712"
+        "freuropa0712",
+        "goal07"
       ]
     ],
     [
@@ -11531,12 +12055,18 @@
           "DAZN 1",
           "paid",
           "PT"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "espt0712",
         "itvir0712",
-        "ptonde0712pm"
+        "ptonde0712pm",
+        "goal07"
       ]
     ],
     [
@@ -11577,11 +12107,17 @@
           "ge TV",
           "free",
           "BR"
+        ],
+        [
+          "DAZN",
+          "paid",
+          "IT"
         ]
       ],
       [
         "brmundvol0712",
-        "fivb0712"
+        "fivb0712",
+        "slalom1012pm"
       ]
     ],
     [
@@ -11639,6 +12175,25 @@
         "pal812",
         "gf1012am",
         "auvaro1012am"
+      ]
+    ],
+    [
+      "2026-12-10",
+      "19:00",
+      "Futebol",
+      "Campeonato Potiguar Feminino",
+      "União × Estrela Potiguar — semifinal",
+      [
+        [
+          "TV FNF (YouTube)",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "fnf1012pm",
+        "adez1012pm",
+        "oficina1012pm"
       ]
     ],
     [
@@ -12150,12 +12705,18 @@
           "NBA League Pass",
           "paid",
           "BR"
+        ],
+        [
+          "Sport TV 2",
+          "paid",
+          "PT"
         ]
       ],
       [
         "gf1012am",
         "nba1012am",
-        "cbsnba1012am"
+        "cbsnba1012am",
+        "abola1012pm"
       ]
     ],
     [
@@ -12273,6 +12834,11 @@
           "SporTV",
           "paid",
           "BR"
+        ],
+        [
+          "DAZN 1",
+          "paid",
+          "PT"
         ]
       ],
       [
@@ -12282,7 +12848,8 @@
         "skynfl0912eve",
         "rtl0912eve",
         "gf1012am",
-        "ant1012am"
+        "ant1012am",
+        "abola1012pm"
       ]
     ],
     [
@@ -12732,6 +13299,29 @@
     ],
     [
       "2026-12-11",
+      "07:30",
+      "Esqui freestyle",
+      "Copa do Mundo FIS — ski cross",
+      "Val Thorens — prova 2, fase final masculina",
+      [
+        [
+          "Eurosport 1",
+          "paid",
+          "FR"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "FR"
+        ]
+      ],
+      [
+        "fis1012pm",
+        "winter1012pm"
+      ]
+    ],
+    [
+      "2026-12-11",
       "07:40",
       "Patinação artística",
       "ISU Grand Prix Final — Chongqing",
@@ -12778,6 +13368,29 @@
         "isutv812n",
         "isuyt812n",
         "nbcisu812n"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "07:54",
+      "Esqui freestyle",
+      "Copa do Mundo FIS — ski cross",
+      "Val Thorens — prova 2, fase final feminina",
+      [
+        [
+          "Eurosport 1",
+          "paid",
+          "FR"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "FR"
+        ]
+      ],
+      [
+        "fis1012pm",
+        "winter1012pm"
       ]
     ],
     [
@@ -13097,6 +13710,25 @@
     ],
     [
       "2026-12-11",
+      "11:45",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Omnium feminino — tempo race",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-11",
       "11:50",
       "Futebol",
       "Campeonato Saudita",
@@ -13106,10 +13738,54 @@
           "XSports",
           "free",
           "BR"
+        ],
+        [
+          "Canal GOAT (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
-        "brxs0612"
+        "brxs0612",
+        "goal07"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "12:20",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Sprint feminino — quartas de final, corrida 1",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "12:35",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Scratch masculino",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
       ]
     ],
     [
@@ -13132,6 +13808,53 @@
       ],
       [
         "rtve0712pm"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:00",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Paraciclismo tandem masculino — finais, corrida 1",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "14:00",
+      "Handebol",
+      "EHF Euro feminino",
+      "Alemanha × Polônia",
+      [
+        [
+          "Das Erste",
+          "free",
+          "DE"
+        ],
+        [
+          "ARD Mediathek",
+          "free",
+          "DE"
+        ],
+        [
+          "Dyn",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dhb1012pm",
+        "ardhand1012pm"
       ]
     ],
     [
@@ -13172,6 +13895,25 @@
     ],
     [
       "2026-12-11",
+      "14:10",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Sprint feminino — semifinais, corrida 1",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-11",
       "14:30",
       "Futebol",
       "2. Liga Austríaca",
@@ -13198,10 +13940,16 @@
           "XSports",
           "free",
           "BR"
+        ],
+        [
+          "Canal GOAT (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
-        "brxs0612"
+        "brxs0612",
+        "goal07"
       ]
     ],
     [
@@ -13665,6 +14413,25 @@
     [
       "2026-12-11",
       "16:00",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Madison masculino",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "16:00",
       "Dardos",
       "PDC World Darts Championship",
       "Primeira rodada — sessão noturna",
@@ -13891,12 +14658,28 @@
           "Sky Sport Bundesliga Top Event",
           "paid",
           "DE"
+        ],
+        [
+          "SportyNet (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "SporTV",
+          "paid",
+          "BR"
+        ],
+        [
+          "OneFootball",
+          "unknown",
+          "BR"
         ]
       ],
       [
         "dewer0612",
         "defootball0612",
-        "dfb0912eve"
+        "dfb0912eve",
+        "goal07"
       ]
     ],
     [
@@ -13960,6 +14743,25 @@
     ],
     [
       "2026-12-11",
+      "16:40",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Sprint feminino — finais, corrida 1",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-11",
       "16:45",
       "Basquete",
       "Euroliga",
@@ -13992,11 +14794,17 @@
           "DAZN",
           "paid",
           "DE"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "frligue0612",
-        "defootball0612"
+        "defootball0612",
+        "goal07"
       ]
     ],
     [
@@ -14015,12 +14823,23 @@
           "DAZN",
           "paid",
           "DE"
+        ],
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
         "itserieall0612",
         "itserie0612",
-        "defootball0612"
+        "defootball0612",
+        "goal07"
       ]
     ],
     [
@@ -14038,6 +14857,25 @@
       ],
       [
         "gbrugby0612"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "16:50",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Omnium feminino — corrida por pontos",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
       ]
     ],
     [
@@ -14086,10 +14924,21 @@
           "Sky Sports Football",
           "paid",
           "GB"
+        ],
+        [
+          "ESPN",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
-        "gbsky0712"
+        "gbsky0712",
+        "goal07"
       ]
     ],
     [
@@ -14108,12 +14957,18 @@
           "DAZN",
           "paid",
           "DE"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "esmov0612",
         "defootball0612",
-        "laliga160712pm"
+        "laliga160712pm",
+        "goal07"
       ]
     ],
     [
@@ -14218,6 +15073,25 @@
       ],
       [
         "ptliga107"
+      ]
+    ],
+    [
+      "2026-12-11",
+      "17:30",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Keirin masculino — finais",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
       ]
     ],
     [
@@ -14407,7 +15281,7 @@
       "20:00",
       "Futebol",
       "NCAA Men's College Cup",
-      "Semifinal 1 — equipes a definir",
+      "Cornell × Marshall",
       [
         [
           "ESPNU",
@@ -14416,7 +15290,8 @@
         ]
       ],
       [
-        "ncaatv1012am"
+        "ncaatv1012am",
+        "ncaam1012pm"
       ]
     ],
     [
@@ -14625,7 +15500,7 @@
       "22:30",
       "Futebol",
       "NCAA Men's College Cup",
-      "Semifinal 2 — equipes a definir",
+      "Oregon State × SMU",
       [
         [
           "ESPNU",
@@ -14634,7 +15509,8 @@
         ]
       ],
       [
-        "ncaatv1012am"
+        "ncaatv1012am",
+        "ncaam1012pm"
       ]
     ],
     [
@@ -15564,10 +16440,21 @@
           "Sky Sports Main Event",
           "unknown",
           "GB"
+        ],
+        [
+          "ESPN",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
-        "uk12"
+        "uk12",
+        "goal07"
       ]
     ],
     [
@@ -15585,6 +16472,24 @@
       ],
       [
         "gbsky0712"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "09:40",
+      "Futebol",
+      "Campeonato Saudita",
+      "NEOM × Al Taawoun",
+      [
+        [
+          "Canal GOAT (YouTube)",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "saudi1012pm"
       ]
     ],
     [
@@ -15855,12 +16760,18 @@
           "DAZN",
           "paid",
           "IT"
+        ],
+        [
+          "ESPN 2",
+          "paid",
+          "BR"
         ]
       ],
       [
         "futebol12",
         "itserieall0612",
-        "itserie0612"
+        "itserie0612",
+        "goal07"
       ]
     ],
     [
@@ -15884,10 +16795,21 @@
           "Record News",
           "free",
           "BR"
+        ],
+        [
+          "SporTV 2",
+          "paid",
+          "BR"
+        ],
+        [
+          "HBO Max",
+          "paid",
+          "BR"
         ]
       ],
       [
-        "paulf0912"
+        "paulf0912",
+        "goal07"
       ]
     ],
     [
@@ -15980,6 +16902,48 @@
     ],
     [
       "2026-12-12",
+      "11:00",
+      "Handebol",
+      "EHF Euro feminino",
+      "Montenegro × Espanha",
+      [
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "rtvehand1012pm",
+        "rtvecal1012pm"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "11:30",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Omnium masculino — scratch",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-12",
       "11:30",
       "Futebol",
       "Bundesliga",
@@ -16004,13 +16968,29 @@
           "Sky Sport Bundesliga",
           "paid",
           "DE"
+        ],
+        [
+          "SportyNet",
+          "unknown",
+          "BR"
+        ],
+        [
+          "SportyNet (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "OneFootball",
+          "unknown",
+          "BR"
         ]
       ],
       [
         "dewer0612",
         "defootball0612",
         "itvir0712",
-        "dfb0912eve"
+        "dfb0912eve",
+        "goal07"
       ]
     ],
     [
@@ -16034,12 +17014,23 @@
           "Sky Sport Bundesliga",
           "paid",
           "DE"
+        ],
+        [
+          "SporTV",
+          "paid",
+          "BR"
+        ],
+        [
+          "OneFootball",
+          "unknown",
+          "BR"
         ]
       ],
       [
         "dewer0612",
         "defootball0612",
-        "dfb0912eve"
+        "dfb0912eve",
+        "goal07"
       ]
     ],
     [
@@ -16098,12 +17089,18 @@
           "Sky Sport Bundesliga",
           "paid",
           "DE"
+        ],
+        [
+          "OneFootball",
+          "unknown",
+          "BR"
         ]
       ],
       [
         "dewer0612",
         "defootball0612",
-        "dfb0912eve"
+        "dfb0912eve",
+        "goal07"
       ]
     ],
     [
@@ -16127,12 +17124,23 @@
           "Sky Sport Bundesliga",
           "paid",
           "DE"
+        ],
+        [
+          "Canal GOAT (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "OneFootball",
+          "unknown",
+          "BR"
         ]
       ],
       [
         "dewer0612",
         "defootball0612",
-        "dfb0912eve"
+        "dfb0912eve",
+        "goal07"
       ]
     ],
     [
@@ -16151,11 +17159,17 @@
           "Sky Sport Mix",
           "paid",
           "IT"
+        ],
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
         ]
       ],
       [
         "futebol12",
-        "itvir0712"
+        "itvir0712",
+        "goal07"
       ]
     ],
     [
@@ -16169,10 +17183,21 @@
           "Sky Sport 1",
           "paid",
           "IT"
+        ],
+        [
+          "ESPN",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
-        "itvir0712"
+        "itvir0712",
+        "goal07"
       ]
     ],
     [
@@ -16260,11 +17285,17 @@
           "Movistar LaLiga",
           "paid",
           "ES"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "esmov0612",
-        "laliga160712pm"
+        "laliga160712pm",
+        "goal07"
       ]
     ],
     [
@@ -16347,6 +17378,25 @@
       [
         "laligaval1212",
         "ligaf0912j14"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "12:35",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Scratch feminino",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
       ]
     ],
     [
@@ -16453,10 +17503,22 @@
           "Ligue 1+",
           "paid",
           "FR"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "Ligue 1+ 2",
+          "paid",
+          "FR"
         ]
       ],
       [
-        "frligue0612"
+        "frligue0612",
+        "goal07",
+        "ligue1psg1012pm"
       ]
     ],
     [
@@ -16531,6 +17593,25 @@
     [
       "2026-12-12",
       "14:00",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Sprint masculino — semifinais, corrida 1",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "14:00",
       "Futebol",
       "Serie A",
       "Lecce × Sassuolo",
@@ -16539,11 +17620,22 @@
           "DAZN",
           "paid",
           "IT"
+        ],
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
         "itserieall0612",
-        "itserie0612"
+        "itserie0612",
+        "goal07"
       ]
     ],
     [
@@ -16651,6 +17743,53 @@
     ],
     [
       "2026-12-12",
+      "14:10",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Paraciclismo masculino — contrarrelógio, final",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "14:30",
+      "Futebol",
+      "Campeonato Saudita",
+      "Al Nassr × Al Shabab",
+      [
+        [
+          "Canal GOAT (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "SporTV 2",
+          "paid",
+          "BR"
+        ],
+        [
+          "Band",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "goal07",
+        "saudi1012pm"
+      ]
+    ],
+    [
+      "2026-12-12",
       "14:30",
       "Futebol",
       "Bundesliga",
@@ -16675,13 +17814,24 @@
           "Sky Sport Bundesliga",
           "paid",
           "DE"
+        ],
+        [
+          "Jovem Pan Esportes (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "OneFootball",
+          "unknown",
+          "BR"
         ]
       ],
       [
         "dewer0612",
         "defootball0612",
         "gbsky0712",
-        "dfb0912eve"
+        "dfb0912eve",
+        "goal07"
       ]
     ],
     [
@@ -16695,11 +17845,17 @@
           "Movistar LaLiga",
           "paid",
           "ES"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "esmov0612",
-        "laliga160712pm"
+        "laliga160712pm",
+        "goal07"
       ]
     ],
     [
@@ -16718,11 +17874,22 @@
           "Sky Sport 1",
           "paid",
           "IT"
+        ],
+        [
+          "ESPN",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
         "uk12",
-        "itvir0712"
+        "itvir0712",
+        "goal07"
       ]
     ],
     [
@@ -17029,6 +18196,25 @@
     ],
     [
       "2026-12-12",
+      "15:55",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Madison feminino",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-12",
       "16:00",
       "Basquete",
       "NBB",
@@ -17317,6 +18503,25 @@
     [
       "2026-12-12",
       "16:30",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Sprint masculino — finais, corrida 1",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "16:30",
       "Futebol",
       "Liga F",
       "Alavés Feminino × Real Madrid Feminino",
@@ -17410,6 +18615,24 @@
     [
       "2026-12-12",
       "16:30",
+      "Tênis",
+      "Next Gen ATP Finals",
+      "Semifinal 2 — não antes de 16h30",
+      [
+        [
+          "SuperTennis",
+          "free",
+          "IT"
+        ]
+      ],
+      [
+        "spazioten1012pm",
+        "ittenoa0712"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "16:30",
       "Vôlei",
       "Saforelle VOLSTAR",
       "Bordeaux Mérignac × Béziers",
@@ -17449,6 +18672,25 @@
     ],
     [
       "2026-12-12",
+      "16:40",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Omnium masculino — corrida por pontos",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
+      ]
+    ],
+    [
+      "2026-12-12",
       "16:45",
       "Basquete",
       "Serie A",
@@ -17476,10 +18718,16 @@
           "Ligue 1+",
           "paid",
           "FR"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
-        "frligue0612"
+        "frligue0612",
+        "goal07"
       ]
     ],
     [
@@ -17493,10 +18741,16 @@
           "Ligue 1+",
           "paid",
           "FR"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
-        "frligue0612"
+        "frligue0612",
+        "goal07"
       ]
     ],
     [
@@ -17515,11 +18769,22 @@
           "Sky Sport",
           "paid",
           "IT"
+        ],
+        [
+          "ESPN",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
         "itserieall0612",
-        "itserie0612"
+        "itserie0612",
+        "goal07"
       ]
     ],
     [
@@ -17533,10 +18798,16 @@
           "Ligue 1+",
           "paid",
           "FR"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
-        "frligue0612"
+        "frligue0612",
+        "goal07"
       ]
     ],
     [
@@ -17550,10 +18821,16 @@
           "Ligue 1+",
           "paid",
           "FR"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
-        "frligue0612"
+        "frligue0612",
+        "goal07"
       ]
     ],
     [
@@ -17630,11 +18907,17 @@
           "DAZN",
           "paid",
           "ES"
+        ],
+        [
+          "CazéTV (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "esmov0612",
-        "laliga160712pm"
+        "laliga160712pm",
+        "goal07"
       ]
     ],
     [
@@ -17681,6 +18964,25 @@
       [
         "frugtv0712pm",
         "gbrug0712pm"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "17:20",
+      "Ciclismo",
+      "Track Cycling Challenge — Grenchen",
+      "Keirin feminino — finais",
+      [
+        [
+          "Tissot Velodrome (streaming oficial)",
+          "unknown",
+          "CH"
+        ]
+      ],
+      [
+        "tissot1012pm",
+        "tissotvel1012pm",
+        "tissotlive1012pm"
       ]
     ],
     [
@@ -17734,11 +19036,22 @@
           "Sport TV 1",
           "paid",
           "PT"
+        ],
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
         "ptliga107",
-        "ptonde0712pm"
+        "ptonde0712pm",
+        "goal07"
       ]
     ],
     [
@@ -17906,6 +19219,39 @@
     [
       "2026-12-12",
       "19:00",
+      "Futebol",
+      "Campeonato Argentino — Clausura",
+      "Rosario Central × River Plate",
+      [
+        [
+          "ESPN",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ],
+        [
+          "ESPN Premium",
+          "paid",
+          "AR"
+        ],
+        [
+          "TNT Sports",
+          "paid",
+          "AR"
+        ]
+      ],
+      [
+        "afa1012pm",
+        "goal07"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "19:00",
       "MMA",
       "UFC 335",
       "Card preliminar",
@@ -18029,6 +19375,29 @@
       ],
       [
         "cob0912"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "20:30",
+      "Futebol",
+      "MLS — final de conferência",
+      "New England Revolution × Charlotte FC",
+      [
+        [
+          "Apple TV",
+          "paid",
+          "BR"
+        ],
+        [
+          "Apple TV",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "goal07",
+        "mls1012pm"
       ]
     ],
     [
@@ -18188,6 +19557,34 @@
       ],
       [
         "usnbatv0612"
+      ]
+    ],
+    [
+      "2026-12-12",
+      "23:00",
+      "Futebol",
+      "MLS — final de conferência",
+      "Vancouver Whitecaps × St. Louis City",
+      [
+        [
+          "Apple TV",
+          "paid",
+          "BR"
+        ],
+        [
+          "Apple TV",
+          "paid",
+          "US"
+        ],
+        [
+          "Apple TV",
+          "paid",
+          "CA"
+        ]
+      ],
+      [
+        "goal07",
+        "mls1012pm"
       ]
     ],
     [
@@ -18724,6 +20121,24 @@
         "biathlon812e",
         "winter812e",
         "biatde812e"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "08:20",
+      "Futebol",
+      "Campeonato Potiguar Feminino",
+      "Final — Potyguar Seridoense × adversário a definir",
+      [
+        [
+          "TV FNF (YouTube)",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "fnf1012pm",
+        "adez1012pm"
       ]
     ],
     [
@@ -19869,11 +21284,17 @@
           "RTP Play",
           "free",
           "PT"
+        ],
+        [
+          "Volei TV",
+          "unknown",
+          "PT"
         ]
       ],
       [
         "rtp0912v",
-        "rtpbraga0912"
+        "rtpbraga0912",
+        "fpv1012pm"
       ]
     ],
     [
@@ -20286,23 +21707,6 @@
       "2026-12-13",
       "13:00",
       "Vôlei",
-      "Serie A2 Feminina",
-      "Roma Volley × Melendugno",
-      [
-        [
-          "DAZN",
-          "unknown",
-          "IT"
-        ]
-      ],
-      [
-        "lvf812n"
-      ]
-    ],
-    [
-      "2026-12-13",
-      "13:00",
-      "Vôlei",
       "Serie A1 Feminina",
       "Talmassons × Brescia",
       [
@@ -20577,11 +21981,28 @@
           "France 4",
           "free",
           "FR"
+        ],
+        [
+          "Das Erste",
+          "free",
+          "DE"
+        ],
+        [
+          "ARD Mediathek",
+          "free",
+          "DE"
+        ],
+        [
+          "Dyn",
+          "paid",
+          "DE"
         ]
       ],
       [
         "ffh1012am",
-        "ehffr1012am"
+        "ehffr1012am",
+        "dhb1012pm",
+        "ardhand1012pm"
       ]
     ],
     [
@@ -20618,6 +22039,25 @@
       [
         "hbl812n",
         "dyn812n"
+      ]
+    ],
+    [
+      "2026-12-13",
+      "14:00",
+      "Vôlei",
+      "Serie A2 Feminina",
+      "Roma Volley × Melendugno",
+      [
+        [
+          "DAZN",
+          "unknown",
+          "IT"
+        ]
+      ],
+      [
+        "lvf812n",
+        "lvfcal1012pm",
+        "lvfroma1012pm"
       ]
     ],
     [
@@ -21805,6 +23245,29 @@
     ],
     [
       "2026-12-14",
+      "13:30",
+      "Handebol",
+      "EHF Euro feminino",
+      "Noruega × Espanha",
+      [
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "rtvehand1012pm",
+        "rtvecal1012pm"
+      ]
+    ],
+    [
+      "2026-12-14",
       "14:00",
       "Futebol",
       "Frauen-Bundesliga",
@@ -22560,6 +24023,29 @@
     ],
     [
       "2026-12-15",
+      "11:00",
+      "Handebol",
+      "EHF Euro feminino",
+      "Romênia × Espanha",
+      [
+        [
+          "Teledeporte",
+          "free",
+          "ES"
+        ],
+        [
+          "RTVE Play",
+          "free",
+          "ES"
+        ]
+      ],
+      [
+        "rtvehand1012pm",
+        "rtvecal1012pm"
+      ]
+    ],
+    [
+      "2026-12-15",
       "14:00",
       "Handebol",
       "EHF Euro feminino",
@@ -22795,6 +24281,28 @@
     ],
     [
       "2026-12-15",
+      "16:30",
+      "Handebol",
+      "EHF Euro feminino",
+      "Alemanha × Croácia",
+      [
+        [
+          "ZDF",
+          "free",
+          "DE"
+        ],
+        [
+          "Dyn",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dhb1012pm"
+      ]
+    ],
+    [
+      "2026-12-15",
       "16:45",
       "Basquete",
       "Euroliga",
@@ -22959,10 +24467,18 @@
           "Sky Sports Football",
           "paid",
           "GB"
+        ],
+        [
+          "beIN Sports 2",
+          "paid",
+          "FR"
         ]
       ],
       [
-        "gbsky0712"
+        "gbsky0712",
+        "eflcup1012pm",
+        "frfoot1012pm",
+        "frfoot21012pm"
       ]
     ],
     [
@@ -23462,6 +24978,16 @@
           "CazéTV",
           "free",
           "BR"
+        ],
+        [
+          "M6",
+          "free",
+          "FR"
+        ],
+        [
+          "beIN Sports 1",
+          "paid",
+          "FR"
         ]
       ],
       [
@@ -23469,7 +24995,8 @@
         "globodec0712",
         "brfifa0712",
         "bein0912eve",
-        "caze0912eve"
+        "caze0912eve",
+        "frguide1012pm"
       ]
     ],
     [
@@ -23487,6 +25014,28 @@
       ],
       [
         "acmilan0912eve"
+      ]
+    ],
+    [
+      "2026-12-16",
+      "14:00",
+      "Handebol",
+      "EHF Euro feminino",
+      "Alemanha × Países Baixos",
+      [
+        [
+          "ZDF",
+          "free",
+          "DE"
+        ],
+        [
+          "Dyn",
+          "paid",
+          "DE"
+        ]
+      ],
+      [
+        "dhb1012pm"
       ]
     ],
     [
@@ -23732,10 +25281,17 @@
           "Sky Sports+",
           "paid",
           "GB"
+        ],
+        [
+          "beIN Sports Max 4",
+          "paid",
+          "FR"
         ]
       ],
       [
-        "gbsky0712"
+        "gbsky0712",
+        "eflcup1012pm",
+        "frguide1012pm"
       ]
     ],
     [
@@ -24070,10 +25626,29 @@
           "ITV1",
           "free",
           "GB"
+        ],
+        [
+          "Sky Sports Main Event",
+          "paid",
+          "GB"
+        ],
+        [
+          "Sky Sports Football",
+          "paid",
+          "GB"
+        ],
+        [
+          "beIN Sports",
+          "paid",
+          "FR"
         ]
       ],
       [
-        "gbsky0712"
+        "gbsky0712",
+        "eflcup1012pm",
+        "skylive812e",
+        "frguide1012pm",
+        "frliv1012pm"
       ]
     ],
     [
@@ -25363,10 +26938,17 @@
           "ITV1",
           "free",
           "GB"
+        ],
+        [
+          "Sky Sports Main Event",
+          "paid",
+          "GB"
         ]
       ],
       [
-        "gbsky0712"
+        "gbsky0712",
+        "skylive812e",
+        "eflcup1012pm"
       ]
     ],
     [
@@ -27358,6 +28940,24 @@
       [
         "gbsky0712",
         "uk0912wsl"
+      ]
+    ],
+    [
+      "2026-12-19",
+      "09:45",
+      "Futebol",
+      "Women's Super League",
+      "Brighton Women × Chelsea Women",
+      [
+        [
+          "Sky Sports",
+          "paid",
+          "GB"
+        ]
+      ],
+      [
+        "skyw1012pm",
+        "skylive812e"
       ]
     ],
     [
@@ -33533,6 +35133,24 @@
     ],
     [
       "2026-12-23",
+      "16:00",
+      "Futebol americano",
+      "New Orleans Bowl",
+      "Jacksonville State × Louisiana",
+      [
+        [
+          "ESPN",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "bowl812n",
+        "espnbowl1012pm"
+      ]
+    ],
+    [
+      "2026-12-23",
       "16:05",
       "Basquete",
       "Euroliga",
@@ -33640,6 +35258,24 @@
       ],
       [
         "lnb2312"
+      ]
+    ],
+    [
+      "2026-12-23",
+      "19:30",
+      "Futebol americano",
+      "Armed Forces Bowl",
+      "UTSA × Air Force",
+      [
+        [
+          "ESPN",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "bowl812n",
+        "espnbowl1012pm"
       ]
     ],
     [
@@ -33781,6 +35417,24 @@
     ],
     [
       "2026-12-23",
+      "21:30",
+      "Futebol americano",
+      "Poinsettia Bowl",
+      "Stanford × Oregon State",
+      [
+        [
+          "CW Network",
+          "unknown",
+          "US"
+        ]
+      ],
+      [
+        "bowl812n",
+        "espnbowl1012pm"
+      ]
+    ],
+    [
+      "2026-12-23",
       "22:00",
       "Basquete",
       "NCAA Division I Masculina",
@@ -33813,6 +35467,60 @@
       [
         "ncaa2312",
         "ncaa2312b"
+      ]
+    ],
+    [
+      "2026-12-23",
+      "23:00",
+      "Futebol americano",
+      "Frisco Bowl",
+      "Liberty × New Mexico",
+      [
+        [
+          "ESPN",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "bowl812n",
+        "espnbowl1012pm"
+      ]
+    ],
+    [
+      "2026-12-24",
+      "16:30",
+      "Futebol americano",
+      "New Mexico Bowl",
+      "Wyoming × Tulane",
+      [
+        [
+          "ESPN",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "bowl812n",
+        "espnbowl1012pm"
+      ]
+    ],
+    [
+      "2026-12-24",
+      "21:00",
+      "Futebol americano",
+      "Hawai'i Bowl",
+      "UNLV × San Diego State",
+      [
+        [
+          "ESPN",
+          "paid",
+          "US"
+        ]
+      ],
+      [
+        "bowl812n",
+        "espnbowl1012pm"
       ]
     ],
     [
