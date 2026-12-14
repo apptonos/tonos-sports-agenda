@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:07:45Z",
+  "updatedAt": "2026-12-14T18:56:28Z",
   "sources": {
     "ge": {
       "label": "ge — Agenda",
@@ -2176,6 +2176,46 @@
     "skydeplan1012eve": {
       "label": "Sky Deutschland — calendário NFL 17–20/12",
       "url": "https://www.sky.de/sport/nfl/sendeplan"
+    },
+    "opovo141226br": {
+      "label": "O POVO — Futebol na TV, 14/12/2026",
+      "url": "https://www.opovo.com.br/esportes/futebol/jogos-de-hoje/2026/12/14/jogos-hoje-14-12-26-ao-vivo-de-futebol-onde-assistir-e-horario.html"
+    },
+    "nbanet1412": {
+      "label": "Oficina da Net — NBA, 14/12/2026",
+      "url": "https://www.oficinadanet.com.br/entretenimento/74868-nba-jogos-hoje-14-12-2026-onde-assistir"
+    },
+    "espn41412": {
+      "label": "TV Plus — ESPN 4, 14/12/2026",
+      "url": "https://tvplus.com.br/sinopse/0001630973/FSP/21h00/2026-12-14/nba-philadelphia-76ers-x-orlando-magic-ao-vivo"
+    },
+    "nfldown1412": {
+      "label": "First Down Brasil — NFL",
+      "url": "https://www.firstdownbrasil.com/jogos"
+    },
+    "nflda1412": {
+      "label": "Sportune — NFL, onde assistir",
+      "url": "https://sportune.com.br/onde-assistir/nfl"
+    },
+    "geclub1412": {
+      "label": "ge — Mundial de Clubes de vôlei masculino",
+      "url": "https://ge.globo.com/volei/noticia/2026/12/14/de-53h-de-viagem-a-guerra-na-neve-campinas-e-cruzeiro-chegam-a-polonia-para-o-mundial-de-clubes.ghtml"
+    },
+    "cnninter1412": {
+      "label": "CNN Brasil — Final da Copa Intercontinental",
+      "url": "https://simnoticias.com.br/cnn-brasil/psg-x-mamelodi-sundowns-horario-e-onde-assistir-final-do-intercontinental/"
+    },
+    "psginter1412": {
+      "label": "PSG — Final da Copa Intercontinental",
+      "url": "https://www.psg.fr/en/content/squad-paris-saint-germain-mamelodi-sundowns-fc-road-to-the-final-by-visit-qatar-coupe-intercontinentale-de-la-fifa-2026"
+    },
+    "goalbr1412": {
+      "label": "GOAL Brasil — Futebol na TV, 14 a 16/12/2026",
+      "url": "https://www.goal.com/br/listas/futebol-programacao-jogos-tv-aberta-fechada-onde-assistir-online-app/bltc0a7361374657315"
+    },
+    "gesport1412": {
+      "label": "ge — Sport e CRB, Copa Maria Bonita",
+      "url": "https://ge.globo.com/pe/futebol/futebol-feminino/noticia/2026/12/14/copa-maria-bonita-comeca-nesta-segunda-com-sport-x-crb-na-ilha-do-retiro-veja-detalhes.ghtml"
     }
   },
   "rows": [
@@ -24120,6 +24160,23 @@
     ],
     [
       "2026-12-14",
+      "14:00",
+      "Futebol",
+      "Süper Lig",
+      "Gaziantep × Beşiktaş",
+      [
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "opovo141226br"
+      ]
+    ],
+    [
+      "2026-12-14",
       "14:30",
       "Futebol",
       "Serie A",
@@ -24139,13 +24196,25 @@
           "DAZN",
           "paid",
           "DE"
+        ],
+        [
+          "SportyNet",
+          "paid",
+          "BR"
+        ],
+        [
+          "SportyNet (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "itserieall0612",
         "itserie0612",
         "brscore140712",
-        "flashde140712pm"
+        "flashde140712pm",
+        "opovo141226br",
+        "goalbr1412"
       ]
     ],
     [
@@ -24173,7 +24242,7 @@
       "Sport Feminino × CRB Feminino",
       [
         [
-          "Globo (Nordeste)",
+          "Globo (regional)",
           "free",
           "BR"
         ],
@@ -24181,11 +24250,28 @@
           "Globoplay",
           "unknown",
           "BR"
+        ],
+        [
+          "FPF TV (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "Canal Gol Brasil (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "Canal GOAT",
+          "free",
+          "BR"
         ]
       ],
       [
         "fpfcup0712pm",
-        "gecup0712pm"
+        "gecup0712pm",
+        "opovo141226br",
+        "gesport1412"
       ]
     ],
     [
@@ -24439,6 +24525,11 @@
           "IT"
         ],
         [
+          "CazéTV",
+          "free",
+          "BR"
+        ],
+        [
           "Disney+",
           "paid",
           "BR"
@@ -24453,7 +24544,9 @@
         "itserieall0612",
         "itserie0612",
         "brscore140712",
-        "flashde140712pm"
+        "flashde140712pm",
+        "opovo141226br",
+        "goalbr1412"
       ]
     ],
     [
@@ -24477,12 +24570,19 @@
           "DAZN",
           "paid",
           "ES"
+        ],
+        [
+          "CazéTV",
+          "free",
+          "BR"
         ]
       ],
       [
         "esmov0612",
         "flashde140712pm",
-        "laliga160712pm"
+        "laliga160712pm",
+        "opovo141226br",
+        "goalbr1412"
       ]
     ],
     [
@@ -24492,6 +24592,11 @@
       "Premier League",
       "Hull City × Tottenham",
       [
+        [
+          "ESPN",
+          "paid",
+          "BR"
+        ],
         [
           "Disney+",
           "paid",
@@ -24518,7 +24623,9 @@
         "gbpl0712",
         "gbsky0712",
         "flashde140712pm",
-        "canal812"
+        "canal812",
+        "opovo141226br",
+        "goalbr1412"
       ]
     ],
     [
@@ -24537,11 +24644,23 @@
           "Sportdigital Fussball",
           "paid",
           "DE"
+        ],
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
         "ptliga107",
-        "flashde140712pm"
+        "flashde140712pm",
+        "opovo141226br",
+        "goalbr1412"
       ]
     ],
     [
@@ -24613,12 +24732,24 @@
           "Peacock",
           "paid",
           "US"
+        ],
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
+        ],
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
         ]
       ],
       [
         "disney1012eve",
         "magic1012eve",
-        "nbasbugle1012eve"
+        "nbasbugle1012eve",
+        "nbanet1412",
+        "espn41412"
       ]
     ],
     [
@@ -24657,6 +24788,40 @@
     ],
     [
       "2026-12-14",
+      "21:00",
+      "Basquete",
+      "NBA",
+      "Toronto Raptors × Charlotte Hornets",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "nbanet1412"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "21:00",
+      "Basquete",
+      "NBA",
+      "Brooklyn Nets × Detroit Pistons",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "nbanet1412"
+      ]
+    ],
+    [
+      "2026-12-14",
       "21:10",
       "Basquete",
       "Basketball Champions League Americas",
@@ -24671,6 +24836,74 @@
       [
         "bcla0912",
         "bclayt0912"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "21:30",
+      "Basquete",
+      "NBA",
+      "Washington Wizards × Boston Celtics",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "nbanet1412"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "22:00",
+      "Basquete",
+      "NBA",
+      "Miami Heat × Chicago Bulls",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "nbanet1412"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "22:00",
+      "Basquete",
+      "NBA",
+      "Golden State Warriors × Memphis Grizzlies",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "nbanet1412"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "22:00",
+      "Basquete",
+      "NBA",
+      "Milwaukee Bucks × Dallas Mavericks",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "nbanet1412"
       ]
     ],
     [
@@ -24709,13 +24942,98 @@
           "RTL",
           "free",
           "DE"
+        ],
+        [
+          "ESPN 2",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
+        ],
+        [
+          "NFL Game Pass (DAZN)",
+          "paid",
+          "BR"
         ]
       ],
       [
         "nfl14",
         "nfl0912eve",
         "skynfl0912eve",
-        "skynfl1012eve"
+        "skynfl1012eve",
+        "nfldown1412",
+        "nflda1412"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "22:30",
+      "Basquete",
+      "NBA",
+      "New York Knicks × Houston Rockets",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "nbanet1412"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "23:00",
+      "Basquete",
+      "NBA",
+      "Atlanta Hawks × Phoenix Suns",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "nbanet1412"
+      ]
+    ],
+    [
+      "2026-12-14",
+      "23:00",
+      "Basquete",
+      "NBA",
+      "Minnesota Timberwolves × Utah Jazz",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "nbanet1412"
+      ]
+    ],
+    [
+      "2026-12-15",
+      "00:00",
+      "Basquete",
+      "NBA",
+      "New Orleans Pelicans × Los Angeles Lakers",
+      [
+        [
+          "NBA League Pass",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "nbanet1412"
       ]
     ],
     [
@@ -24906,6 +25224,45 @@
     ],
     [
       "2026-12-15",
+      "11:50",
+      "Futebol",
+      "Campeonato Saudita",
+      "Al Hazem × Al Qadsiah",
+      [
+        [
+          "Canal GOAT",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "goalbr1412"
+      ]
+    ],
+    [
+      "2026-12-15",
+      "12:00",
+      "Vôlei",
+      "Mundial de Clubes Masculino",
+      "Vôlei Renata Campinas × Ziraat Bankkart",
+      [
+        [
+          "ge TV",
+          "free",
+          "BR"
+        ],
+        [
+          "SporTV 2",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "geclub1412"
+      ]
+    ],
+    [
+      "2026-12-15",
       "14:00",
       "Handebol",
       "EHF Euro feminino",
@@ -24947,6 +25304,28 @@
     ],
     [
       "2026-12-15",
+      "14:30",
+      "Futebol",
+      "Campeonato Saudita",
+      "Al Ahli × Al Ettifaq",
+      [
+        [
+          "Canal GOAT",
+          "free",
+          "BR"
+        ],
+        [
+          "SporTV",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "goalbr1412"
+      ]
+    ],
+    [
+      "2026-12-15",
       "15:00",
       "Futebol",
       "Copa do Rei",
@@ -24978,11 +25357,22 @@
           "Premier Sports 2",
           "paid",
           "GB"
+        ],
+        [
+          "ESPN 2",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
         "rfef812",
-        "gbfoot812"
+        "gbfoot812",
+        "goalbr1412"
       ]
     ],
     [
@@ -25163,6 +25553,28 @@
     ],
     [
       "2026-12-15",
+      "16:30",
+      "Vôlei",
+      "Mundial de Clubes Masculino",
+      "Perugia × Sada Cruzeiro",
+      [
+        [
+          "ge TV",
+          "free",
+          "BR"
+        ],
+        [
+          "SporTV 2",
+          "paid",
+          "BR"
+        ]
+      ],
+      [
+        "geclub1412"
+      ]
+    ],
+    [
+      "2026-12-15",
       "16:45",
       "Basquete",
       "Euroliga",
@@ -25263,13 +25675,24 @@
           "beIN Sports 2",
           "paid",
           "FR"
+        ],
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
         "gbsky0712",
         "eflcup1012pm",
         "frfoot1012pm",
-        "frfoot21012pm"
+        "frfoot21012pm",
+        "goalbr1412"
       ]
     ],
     [
@@ -25333,11 +25756,22 @@
           "Premier Sports 1",
           "paid",
           "GB"
+        ],
+        [
+          "ESPN",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
         "rfef812",
-        "gbfoot812"
+        "gbfoot812",
+        "goalbr1412"
       ]
     ],
     [
@@ -25361,12 +25795,23 @@
           "Premier Player",
           "paid",
           "GB"
+        ],
+        [
+          "SportyNet",
+          "paid",
+          "BR"
+        ],
+        [
+          "SportyNet (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "itcup812",
         "itcup2812",
-        "gbfoot812"
+        "gbfoot812",
+        "goalbr1412"
       ]
     ],
     [
@@ -25814,10 +26259,27 @@
     ],
     [
       "2026-12-16",
+      "11:45",
+      "Futebol",
+      "Campeonato Saudita",
+      "Al Shabab × Neom",
+      [
+        [
+          "Canal GOAT",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "goalbr1412"
+      ]
+    ],
+    [
+      "2026-12-16",
       "13:00",
       "Futebol",
       "Copa Intercontinental",
-      "Paris Saint-Germain × vencedor da Copa Challenger",
+      "Paris Saint-Germain × Mamelodi Sundowns",
       [
         [
           "Globo",
@@ -25848,6 +26310,21 @@
           "beIN Sports 1",
           "paid",
           "FR"
+        ],
+        [
+          "SporTV",
+          "paid",
+          "BR"
+        ],
+        [
+          "ge TV",
+          "free",
+          "BR"
+        ],
+        [
+          "Globoplay",
+          "unknown",
+          "BR"
         ]
       ],
       [
@@ -25856,7 +26333,10 @@
         "brfifa0712",
         "bein0912eve",
         "caze0912eve",
-        "frguide1012pm"
+        "frguide1012pm",
+        "psginter1412",
+        "cnninter1412",
+        "goalbr1412"
       ]
     ],
     [
@@ -25936,6 +26416,28 @@
       [
         "dyntt0712pm",
         "ttbl0712pm"
+      ]
+    ],
+    [
+      "2026-12-16",
+      "14:30",
+      "Futebol",
+      "Campeonato Saudita",
+      "Al Fayha × Al Nassr",
+      [
+        [
+          "Canal GOAT",
+          "free",
+          "BR"
+        ],
+        [
+          "XSports",
+          "free",
+          "BR"
+        ]
+      ],
+      [
+        "goalbr1412"
       ]
     ],
     [
@@ -26293,6 +26795,16 @@
           "beIN Sports",
           "paid",
           "FR"
+        ],
+        [
+          "ESPN",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
@@ -26300,7 +26812,8 @@
         "eflcup1012pm",
         "skylive812e",
         "frguide1012pm",
-        "frliv1012pm"
+        "frliv1012pm",
+        "goalbr1412"
       ]
     ],
     [
@@ -26319,11 +26832,22 @@
           "Premier Sports 1",
           "paid",
           "GB"
+        ],
+        [
+          "ESPN 4",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
         "rfef812",
-        "gbfoot812"
+        "gbfoot812",
+        "goalbr1412"
       ]
     ],
     [
@@ -26398,12 +26922,23 @@
           "Premier Sports 2",
           "paid",
           "GB"
+        ],
+        [
+          "SportyNet",
+          "paid",
+          "BR"
+        ],
+        [
+          "SportyNet (YouTube)",
+          "free",
+          "BR"
         ]
       ],
       [
         "itcup812",
         "itcup2812",
-        "gbfoot812"
+        "gbfoot812",
+        "goalbr1412"
       ]
     ],
     [
@@ -26452,6 +26987,16 @@
           "Paramount+",
           "paid",
           "US"
+        ],
+        [
+          "ESPN 2",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
@@ -26465,7 +27010,8 @@
         "uwclpt812",
         "uwclde812",
         "cbsuwcl0912eve",
-        "paramountuwcl0912eve"
+        "paramountuwcl0912eve",
+        "goalbr1412"
       ]
     ],
     [
@@ -26519,6 +27065,11 @@
           "RTP",
           "free",
           "PT"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
@@ -26532,7 +27083,8 @@
         "uwclpt812",
         "uwclus812",
         "rtpfut1012am",
-        "uefapt1012am"
+        "uefapt1012am",
+        "goalbr1412"
       ]
     ],
     [
@@ -26576,6 +27128,11 @@
           "Paramount+",
           "paid",
           "US"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
@@ -26588,7 +27145,8 @@
         "uwclfr2812",
         "uwclpt812",
         "cbsuwcl0912eve",
-        "paramountuwcl0912eve"
+        "paramountuwcl0912eve",
+        "goalbr1412"
       ]
     ],
     [
@@ -26632,6 +27190,11 @@
           "Paramount+",
           "paid",
           "US"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
@@ -26644,7 +27207,8 @@
         "uwclfr2812",
         "uwclpt812",
         "cbsuwcl0912eve",
-        "paramountuwcl0912eve"
+        "paramountuwcl0912eve",
+        "goalbr1412"
       ]
     ],
     [
@@ -26688,6 +27252,11 @@
           "Paramount+",
           "paid",
           "US"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
@@ -26700,7 +27269,8 @@
         "uwclfr2812",
         "uwclpt812",
         "cbsuwcl0912eve",
-        "paramountuwcl0912eve"
+        "paramountuwcl0912eve",
+        "goalbr1412"
       ]
     ],
     [
@@ -26744,6 +27314,16 @@
           "Paramount+",
           "paid",
           "US"
+        ],
+        [
+          "ESPN Brasil (YouTube)",
+          "free",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
@@ -26756,7 +27336,8 @@
         "uwclfr2812",
         "uwclpt812",
         "cbsuwcl0912eve",
-        "paramountuwcl0912eve"
+        "paramountuwcl0912eve",
+        "goalbr1412"
       ]
     ],
     [
@@ -26805,6 +27386,11 @@
           "Paramount+",
           "paid",
           "US"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
@@ -26817,7 +27403,8 @@
         "uwclfr2812",
         "uwclpt812",
         "cbsuwcl0912eve",
-        "paramountuwcl0912eve"
+        "paramountuwcl0912eve",
+        "goalbr1412"
       ]
     ],
     [
@@ -26861,6 +27448,16 @@
           "Paramount+",
           "paid",
           "US"
+        ],
+        [
+          "ESPN 3",
+          "paid",
+          "BR"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
@@ -26873,7 +27470,8 @@
         "uwclfr2812",
         "uwclpt812",
         "cbsuwcl0912eve",
-        "paramountuwcl0912eve"
+        "paramountuwcl0912eve",
+        "goalbr1412"
       ]
     ],
     [
@@ -26917,6 +27515,11 @@
           "Paramount+",
           "paid",
           "US"
+        ],
+        [
+          "Disney+",
+          "paid",
+          "BR"
         ]
       ],
       [
@@ -26929,7 +27532,8 @@
         "uwclfr2812",
         "uwclpt812",
         "cbsuwcl0912eve",
-        "paramountuwcl0912eve"
+        "paramountuwcl0912eve",
+        "goalbr1412"
       ]
     ],
     [
